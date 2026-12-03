@@ -62,8 +62,8 @@ export function InstallSection() {
           <CodeBlock
             code={
               runtime === 'node'
-                ? 'git clone https://github.com/UwUhq/public.git\ncd public\nnpm install'
-                : 'git clone https://github.com/UwUhq/public.git\ncd public'
+                ? 'git clone https://github.com/UwUhq/Discord-Bot.git\ncd Discord-Bot\nnpm install'
+                : 'git clone https://github.com/UwUhq/Discord-Bot.git\ncd Discord-Bot'
             }
             copyLabel={t.copy}
             copiedLabel={t.copied}

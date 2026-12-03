@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import { HeroOverview } from '@/components/HeroOverview';
 
 export const metadata: Metadata = {
-  title: 'Overview',
+  title: 'UwUhq — Documentation',
   description:
-    'UwUhq Public documentation overview: open-source Discord bot for server management, anti-raid protection, moderation, and temporary voice channels.',
+    'Official UwUhq documentation covering server management, anti-raid security, moderation, temporary voice channels, and the public open-source release.',
 };
 
 export default function HomePage() {

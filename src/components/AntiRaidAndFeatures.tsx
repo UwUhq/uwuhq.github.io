@@ -93,7 +93,7 @@ export function ArchitectureSection() {
       <p className="text-dc-muted mb-4 max-w-2xl">{t.archDesc}</p>
       <div className="rounded-lg border border-[var(--dc-border-subtle)] bg-dc-lowest p-4 overflow-x-auto">
         <pre className="font-mono text-xs text-dc-text leading-relaxed">
-          <code>{`UwUhq-Public/
+          <code>{`Discord-Bot/               # Public open-source release of UwUhq
 ├── index.js                 # Entry point: .env, DatabaseService, BotClient, CommandRegistry
 ├── assets/
 │   ├── emojis/              # 67 PNG/GIF custom emoji assets + manifest.json

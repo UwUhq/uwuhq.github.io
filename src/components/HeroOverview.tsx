@@ -39,7 +39,10 @@ export function HeroOverview() {
               APP
             </span>
             <span className="rounded bg-dc-surface border border-[var(--dc-border-subtle)] text-dc-text px-2.5 py-0.5 text-xs font-medium">
-              MIT Open Source
+              Discord Bot
+            </span>
+            <span className="rounded bg-dc-surface border border-[var(--dc-border-subtle)] text-dc-text px-2.5 py-0.5 text-xs font-medium">
+              Public Edition (MIT)
             </span>
             <span className="rounded bg-dc-surface border border-[var(--dc-border-subtle)] text-dc-text px-2.5 py-0.5 text-xs font-medium">
               discord.js v14
@@ -49,7 +52,7 @@ export function HeroOverview() {
             </span>
           </div>
           <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-[var(--dc-header-primary)] mb-2">
-            UwUhq Public
+            UwUhq
           </h1>
           <p className="text-dc-text text-base max-w-2xl leading-relaxed">{t.heroSubtitle}</p>
         </div>

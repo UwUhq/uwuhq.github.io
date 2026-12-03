@@ -14,11 +14,11 @@ import { DocsShell } from '@/components/DocsShell';
 
 export const metadata: Metadata = {
   title: {
-    default: 'UwUhq Public — Documentation',
-    template: '%s — UwUhq Public',
+    default: 'UwUhq — Documentation',
+    template: '%s — UwUhq',
   },
   description:
-    'Official documentation for UwUhq Public: open-source Discord bot for server management, anti-raid security, moderation, and temporary voice channels.',
+    'Official documentation for UwUhq: Discord bot for server management, anti-raid security, moderation, and temporary voice channels, including its open-source public release.',
   icons: {
     icon: '/images/bot-avatar.png',
   },

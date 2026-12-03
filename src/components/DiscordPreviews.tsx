@@ -415,7 +415,7 @@ export function DiscordPreviews() {
             </span>
             <span className="hidden sm:inline-block mx-3 h-4 w-[1px] bg-[var(--dc-border-subtle)]" />
             <span className="hidden sm:inline-block text-xs text-dc-muted truncate">
-              UwUhq Public · Interactive Live Preview ({discordTheme === 'onyx' ? 'Onyx' : 'Ash'})
+              UwUhq · Interactive Live Preview ({discordTheme === 'onyx' ? 'Onyx' : 'Ash'})
             </span>
           </div>
           {activeTab === 'tempvoc' && (

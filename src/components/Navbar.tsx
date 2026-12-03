@@ -135,7 +135,7 @@ export function Navbar({
         </a>
 
         <a
-          href="https://github.com/UwUhq/public"
+          href="https://github.com/UwUhq/Discord-Bot"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-1.5 rounded bg-dc-blurple hover:bg-dc-blurpleHover px-3 py-1.5 text-xs font-semibold text-white transition"

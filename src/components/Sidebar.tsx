@@ -109,9 +109,9 @@ export function Sidebar({ t, isOpen, onClose }: SidebarProps) {
           </div>
           <div className="min-w-0 flex-1">
             <div className="text-xs font-semibold text-[var(--dc-header-primary)] truncate">
-              UwUhq Public
+              UwUhq
             </div>
-            <div className="text-[11px] text-dc-muted truncate">MIT · discord.js v14</div>
+            <div className="text-[11px] text-dc-muted truncate">discord.js v14 · Public MIT</div>
           </div>
         </div>
       </aside>

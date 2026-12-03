@@ -48,14 +48,14 @@ export function DocsShell({ children }: { children: React.ReactNode }) {
           <PagePager />
 
           <footer className="mt-8 pt-6 border-t border-[var(--dc-border-subtle)] text-center text-xs text-dc-muted">
-            UwUhq Public · MIT License ·{' '}
+            UwUhq · Public Edition (MIT) ·{' '}
             <a
-              href="https://github.com/UwUhq/public"
+              href="https://github.com/UwUhq/Discord-Bot"
               target="_blank"
               rel="noopener noreferrer"
               className="text-dc-link hover:underline"
             >
-              github.com/UwUhq/public
+              github.com/UwUhq/Discord-Bot
             </a>
           </footer>
         </main>
