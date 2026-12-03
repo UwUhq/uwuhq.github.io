@@ -18,7 +18,11 @@ export function CommandExplorer({ lang, searchQuery, onSearchChange, t }: Comman
   const filtered = botData.commands.filter((cmd) => {
     if (category !== 'all' && cmd.category !== category) return false;
     if (!q) return true;
-    const desc = ((cmd.descriptions as Record<string, string>)[lang] || cmd.descriptions.en || '').toLowerCase();
+    const desc = (
+      (cmd.descriptions as Record<string, string>)[lang] ||
+      cmd.descriptions.en ||
+      ''
+    ).toLowerCase();
     return (
       cmd.name.toLowerCase().includes(q) ||
       cmd.usage.toLowerCase().includes(q) ||
@@ -37,13 +41,15 @@ export function CommandExplorer({ lang, searchQuery, onSearchChange, t }: Comman
   ];
 
   return (
-    <section id="commands" className="py-12 border-b border-white/10">
+    <section id="commands" className="py-12 border-b border-[var(--dc-border-subtle)]">
       <div className="flex flex-wrap items-end justify-between gap-4 mb-5">
         <div>
-          <h2 className="text-2xl font-bold text-white mb-1.5">{t.commandsTitle}</h2>
-          <p className="text-slate-400 text-sm">{t.commandsDesc}</p>
+          <h2 className="text-2xl font-bold text-[var(--dc-header-primary)] mb-1.5">
+            {t.commandsTitle}
+          </h2>
+          <p className="text-dc-muted text-sm">{t.commandsDesc}</p>
         </div>
-        <span className="rounded-full bg-uwu-gold/15 px-3 py-1 text-xs font-bold text-uwu-gold">
+        <span className="rounded bg-dc-blurple/20 px-3 py-1 text-xs font-bold text-dc-blurpleSoft">
           {filtered.length} / {botData.commands.length}
         </span>
       </div>
@@ -55,10 +61,10 @@ export function CommandExplorer({ lang, searchQuery, onSearchChange, t }: Comman
               key={cat.id}
               type="button"
               onClick={() => setCategory(cat.id)}
-              className={`rounded-lg px-3 py-1.5 text-xs font-semibold border transition ${
+              className={`rounded px-3 py-1.5 text-xs font-semibold border transition ${
                 category === cat.id
-                  ? 'bg-uwu-gold text-black border-uwu-gold'
-                  : 'bg-uwu-surface text-slate-300 border-white/10 hover:text-white'
+                  ? 'bg-dc-blurple text-white border-dc-blurple'
+                  : 'bg-dc-lower text-dc-text border-[var(--dc-border-subtle)] hover:bg-[var(--dc-mod-hover)]'
               }`}
             >
               {cat.label}
@@ -71,41 +77,43 @@ export function CommandExplorer({ lang, searchQuery, onSearchChange, t }: Comman
           value={searchQuery}
           onChange={(e) => onSearchChange(e.target.value)}
           placeholder={t.filterPlaceholder}
-          className="w-full sm:w-64 rounded-lg border border-white/10 bg-uwu-surface px-3 py-1.5 text-sm text-slate-100 placeholder:text-slate-400 focus:outline-none focus:border-uwu-gold"
+          className="w-full sm:w-64 rounded border border-[var(--dc-border-subtle)] bg-dc-lowest px-3 py-1.5 text-sm text-[var(--dc-header-primary)] placeholder:text-dc-muted focus:outline-none focus:border-dc-blurple"
         />
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5">
         {filtered.length === 0 ? (
-          <div className="col-span-full rounded-xl border border-dashed border-white/15 bg-uwu-card p-8 text-center text-sm text-slate-400">
+          <div className="col-span-full rounded-lg border border-dashed border-[var(--dc-border-subtle)] bg-dc-surface p-8 text-center text-sm text-dc-muted">
             No matching commands found.
           </div>
         ) : (
           filtered.map((cmd) => (
             <div
               key={cmd.name}
-              className="rounded-xl border border-white/10 bg-uwu-card p-4 flex flex-col gap-2 hover:border-uwu-gold/45 transition"
+              className="rounded-lg border border-[var(--dc-border-subtle)] bg-dc-surface p-4 flex flex-col gap-2 hover:border-dc-blurple/60 transition"
             >
               <div className="flex items-center justify-between gap-2">
-                <span className="font-mono font-bold text-uwu-gold">/{cmd.name}</span>
-                <span className="rounded bg-white/10 px-2 py-0.5 text-[11px] font-semibold uppercase text-slate-300">
+                <span className="discord-slash-command-name font-mono text-xs font-semibold">
+                  /{cmd.name}
+                </span>
+                <span className="rounded bg-dc-lowest px-2 py-0.5 text-[11px] font-semibold uppercase text-dc-muted">
                   {cmd.category}
                 </span>
               </div>
-              <p className="text-sm text-slate-200">
+              <p className="text-sm text-dc-text">
                 {(cmd.descriptions as Record<string, string>)[lang] || cmd.descriptions.en}
               </p>
               <div className="flex flex-wrap gap-1.5 pt-2 mt-auto">
-                <span className="rounded bg-white/5 px-2 py-0.5 font-mono text-[11px] text-slate-400">
+                <span className="rounded bg-dc-lowest px-2 py-0.5 font-mono text-[11px] text-dc-muted">
                   {cmd.usage}
                 </span>
                 {cmd.context && (
-                  <span className="rounded bg-uwu-blurple/20 px-2 py-0.5 text-[11px] font-semibold text-indigo-300">
+                  <span className="rounded bg-dc-blurple/20 px-2 py-0.5 text-[11px] font-semibold text-dc-blurpleSoft">
                     Context Menu
                   </span>
                 )}
                 {cmd.dm && (
-                  <span className="rounded bg-emerald-500/15 px-2 py-0.5 text-[11px] font-semibold text-emerald-300">
+                  <span className="rounded bg-dc-green/15 px-2 py-0.5 text-[11px] font-semibold text-emerald-300">
                     DM
                   </span>
                 )}

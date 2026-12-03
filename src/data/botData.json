@@ -2045,7 +2045,24 @@
         "ja": "メンバーバン",
         "zh": "禁赛成员",
         "ar": "حظر عضو"
-      }
+      },
+      "actions": [
+        "NONE",
+        "UNBAN"
+      ],
+      "react": "UNBAN",
+      "destined": "TARGET",
+      "defaultType": "DERANK",
+      "duration": 7200000,
+      "time": 600000,
+      "count": 5,
+      "hasPermission": true,
+      "sanctions": [
+        "NONE",
+        "BAN",
+        "KICK",
+        "DERANK"
+      ]
     },
     {
       "id": "antibot",
@@ -2060,7 +2077,23 @@
         "ja": "ボットの追加",
         "zh": "添加一个机器人",
         "ar": "إضافة بوت"
-      }
+      },
+      "actions": [
+        "NONE",
+        "BAN",
+        "KICK"
+      ],
+      "react": "KICK",
+      "destined": "BOT",
+      "defaultType": "KICK",
+      "duration": 604800000,
+      "hasPermission": true,
+      "sanctions": [
+        "NONE",
+        "BAN",
+        "KICK",
+        "DERANK"
+      ]
     },
     {
       "id": "antichannelcreate",
@@ -2075,7 +2108,18 @@
         "ja": "チャンネルの作成",
         "zh": "创建频道",
         "ar": "إنشاء قناة"
-      }
+      },
+      "react": "DELETE",
+      "destined": "CHANNEL",
+      "defaultType": "DERANK",
+      "duration": 86400000,
+      "hasPermission": true,
+      "sanctions": [
+        "NONE",
+        "BAN",
+        "KICK",
+        "DERANK"
+      ]
     },
     {
       "id": "antichanneldelete",
@@ -2090,7 +2134,18 @@
         "ja": "チャンネルの削除",
         "zh": "删除频道",
         "ar": "حذف قناة"
-      }
+      },
+      "react": "CREATE",
+      "destined": "CHANNEL",
+      "defaultType": "DERANK",
+      "duration": 86400000,
+      "hasPermission": true,
+      "sanctions": [
+        "NONE",
+        "BAN",
+        "KICK",
+        "DERANK"
+      ]
     },
     {
       "id": "antichannelupdate",
@@ -2105,7 +2160,18 @@
         "ja": "チャンネルの変更",
         "zh": "频道修改",
         "ar": "تعديل قناة"
-      }
+      },
+      "react": "RESTORE",
+      "destined": "CHANNEL",
+      "defaultType": "DERANK",
+      "duration": 86400000,
+      "hasPermission": true,
+      "sanctions": [
+        "NONE",
+        "BAN",
+        "KICK",
+        "DERANK"
+      ]
     },
     {
       "id": "antichannelupdatepermission",
@@ -2120,7 +2186,18 @@
         "ja": "チャンネルの権限の変更",
         "zh": "修改频道权限",
         "ar": "تعديل أذونات القناة"
-      }
+      },
+      "react": "RESTORE",
+      "destined": "CHANNEL",
+      "defaultType": "DERANK",
+      "duration": 86400000,
+      "hasPermission": true,
+      "sanctions": [
+        "NONE",
+        "BAN",
+        "KICK",
+        "DERANK"
+      ]
     },
     {
       "id": "antideafen",
@@ -2135,7 +2212,26 @@
         "ja": "メンバーをミュート",
         "zh": "成员静音",
         "ar": "كتم عضو"
-      }
+      },
+      "actions": [
+        "NONE",
+        "UNDEAFEN"
+      ],
+      "react": "UNDEAFEN",
+      "destined": "TARGET",
+      "defaultType": "WARN",
+      "duration": 600000,
+      "time": 600000,
+      "count": 5,
+      "hasPermission": true,
+      "sanctions": [
+        "NONE",
+        "BAN",
+        "KICK",
+        "TIMEOUT",
+        "DERANK",
+        "WARN"
+      ]
     },
     {
       "id": "antideco",
@@ -2150,7 +2246,20 @@
         "ja": "メンバーの切断",
         "zh": "成员断开连接",
         "ar": "فصل عضو"
-      }
+      },
+      "defaultType": "WARN",
+      "duration": 600000,
+      "time": 600000,
+      "count": 5,
+      "hasPermission": true,
+      "sanctions": [
+        "NONE",
+        "BAN",
+        "KICK",
+        "TIMEOUT",
+        "DERANK",
+        "WARN"
+      ]
     },
     {
       "id": "antiguild",
@@ -2165,7 +2274,15 @@
         "ja": "antiguild",
         "zh": "antiguild",
         "ar": "antiguild"
-      }
+      },
+      "defaultType": "DERANK",
+      "hasPermission": true,
+      "sanctions": [
+        "NONE",
+        "BAN",
+        "KICK",
+        "DERANK"
+      ]
     },
     {
       "id": "antikick",
@@ -2180,7 +2297,18 @@
         "ja": "メンバーキック",
         "zh": "踢出成员",
         "ar": "طرد عضو"
-      }
+      },
+      "defaultType": "DERANK",
+      "duration": 7200000,
+      "time": 600000,
+      "count": 5,
+      "hasPermission": true,
+      "sanctions": [
+        "NONE",
+        "BAN",
+        "KICK",
+        "DERANK"
+      ]
     },
     {
       "id": "antilink",
@@ -2195,7 +2323,31 @@
         "ja": "リンクを含むメッセージ",
         "zh": "包含链接的消息",
         "ar": "رسالة تحتوي على رابط"
-      }
+      },
+      "actions": [
+        "NONE",
+        "DELETE"
+      ],
+      "react": "DELETE",
+      "destined": "MESSAGE",
+      "defaultType": "TIMEOUT",
+      "duration": 600000,
+      "hasIgnored": true,
+      "hasAutomod": true,
+      "hasLink": true,
+      "linkOptions": [
+        "DISCORD",
+        "OTHER",
+        "IMAGE"
+      ],
+      "sanctions": [
+        "NONE",
+        "BAN",
+        "KICK",
+        "TIMEOUT",
+        "DERANK",
+        "WARN"
+      ]
     },
     {
       "id": "antimove",
@@ -2210,7 +2362,26 @@
         "ja": "メンバー移動",
         "zh": "成员移动",
         "ar": "نقل عضو"
-      }
+      },
+      "actions": [
+        "NONE",
+        "MOVE"
+      ],
+      "react": "MOVE",
+      "destined": "TARGET",
+      "defaultType": "WARN",
+      "duration": 600000,
+      "time": 600000,
+      "count": 5,
+      "hasPermission": true,
+      "sanctions": [
+        "NONE",
+        "BAN",
+        "KICK",
+        "TIMEOUT",
+        "DERANK",
+        "WARN"
+      ]
     },
     {
       "id": "antimute",
@@ -2225,7 +2396,26 @@
         "ja": "メンバーをミュート",
         "zh": "成员禁音",
         "ar": "كتم عضو"
-      }
+      },
+      "actions": [
+        "NONE",
+        "UNMUTE"
+      ],
+      "react": "UNMUTE",
+      "destined": "TARGET",
+      "defaultType": "WARN",
+      "duration": 600000,
+      "time": 600000,
+      "count": 5,
+      "hasPermission": true,
+      "sanctions": [
+        "NONE",
+        "BAN",
+        "KICK",
+        "TIMEOUT",
+        "DERANK",
+        "WARN"
+      ]
     },
     {
       "id": "antiroleadd",
@@ -2240,7 +2430,24 @@
         "ja": "メンバーに役職を追加",
         "zh": "为成员添加角色",
         "ar": "إضافة دور إلى عضو"
-      }
+      },
+      "actions": [
+        "NONE",
+        "REMOVE"
+      ],
+      "react": "REMOVE",
+      "destined": "ROLE",
+      "defaultType": "DERANK",
+      "duration": 7200000,
+      "hasPermission": true,
+      "sanctions": [
+        "NONE",
+        "BAN",
+        "KICK",
+        "TIMEOUT",
+        "DERANK",
+        "WARN"
+      ]
     },
     {
       "id": "antirolecreate",
@@ -2255,7 +2462,22 @@
         "ja": "役職の作成",
         "zh": "创建角色",
         "ar": "إنشاء دور"
-      }
+      },
+      "actions": [
+        "NONE",
+        "DELETE"
+      ],
+      "react": "DELETE",
+      "destined": "ROLE",
+      "defaultType": "DERANK",
+      "duration": 86400000,
+      "hasPermission": true,
+      "sanctions": [
+        "NONE",
+        "BAN",
+        "KICK",
+        "DERANK"
+      ]
     },
     {
       "id": "antiroledelete",
@@ -2270,7 +2492,18 @@
         "ja": "役職の削除",
         "zh": "删除角色",
         "ar": "حذف دور"
-      }
+      },
+      "react": "CREATE",
+      "destined": "ROLE",
+      "defaultType": "DERANK",
+      "duration": 86400000,
+      "hasPermission": true,
+      "sanctions": [
+        "NONE",
+        "BAN",
+        "KICK",
+        "DERANK"
+      ]
     },
     {
       "id": "antiroleremove",
@@ -2285,7 +2518,24 @@
         "ja": "メンバーから役職を削除",
         "zh": "从成员删除角色",
         "ar": "إزالة دور من عضو"
-      }
+      },
+      "actions": [
+        "NONE",
+        "ADD"
+      ],
+      "react": "ADD",
+      "destined": "ROLE",
+      "defaultType": "DERANK",
+      "duration": 7200000,
+      "hasPermission": true,
+      "sanctions": [
+        "NONE",
+        "BAN",
+        "KICK",
+        "TIMEOUT",
+        "DERANK",
+        "WARN"
+      ]
     },
     {
       "id": "antiroleupdate",
@@ -2300,7 +2550,22 @@
         "ja": "役職の変更",
         "zh": "角色修改",
         "ar": "تعديل دور"
-      }
+      },
+      "actions": [
+        "NONE",
+        "RESTORE"
+      ],
+      "react": "RESTORE",
+      "destined": "ROLE",
+      "defaultType": "DERANK",
+      "duration": 86400000,
+      "hasPermission": true,
+      "sanctions": [
+        "NONE",
+        "BAN",
+        "KICK",
+        "DERANK"
+      ]
     },
     {
       "id": "antispam",
@@ -2315,7 +2580,27 @@
         "ja": "メッセージが速すぎる",
         "zh": "消息发送过快",
         "ar": "الرسائل المرسلة بسرعة كبيرة"
-      }
+      },
+      "actions": [
+        "NONE",
+        "DELETE"
+      ],
+      "react": "DELETE",
+      "destined": "MESSAGE",
+      "defaultType": "TIMEOUT",
+      "duration": 600000,
+      "time": 3000,
+      "count": 3,
+      "hasIgnored": true,
+      "hasAutomod": true,
+      "sanctions": [
+        "NONE",
+        "BAN",
+        "KICK",
+        "TIMEOUT",
+        "DERANK",
+        "WARN"
+      ]
     },
     {
       "id": "antithreadcreate",
@@ -2330,7 +2615,16 @@
         "ja": "スレッドの作成",
         "zh": "创建话题",
         "ar": "إنشاء موضوع"
-      }
+      },
+      "defaultType": "DERANK",
+      "duration": 86400000,
+      "hasPermission": true,
+      "sanctions": [
+        "NONE",
+        "BAN",
+        "KICK",
+        "DERANK"
+      ]
     },
     {
       "id": "antithreaddelete",
@@ -2345,7 +2639,16 @@
         "ja": "スレッドの削除",
         "zh": "删除话题",
         "ar": "حذف موضوع"
-      }
+      },
+      "defaultType": "DERANK",
+      "duration": 86400000,
+      "hasPermission": true,
+      "sanctions": [
+        "NONE",
+        "BAN",
+        "KICK",
+        "DERANK"
+      ]
     },
     {
       "id": "antitimeout",
@@ -2360,7 +2663,24 @@
         "ja": "メンバータイムアウト",
         "zh": "成员超时",
         "ar": "إيقاف مؤقت للعضو"
-      }
+      },
+      "actions": [
+        "NONE",
+        "UNTIMEOUT"
+      ],
+      "react": "UNTIMEOUT",
+      "destined": "TARGET",
+      "defaultType": "DERANK",
+      "duration": 7200000,
+      "time": 600000,
+      "count": 5,
+      "hasPermission": true,
+      "sanctions": [
+        "NONE",
+        "BAN",
+        "KICK",
+        "DERANK"
+      ]
     },
     {
       "id": "antiunban",
@@ -2375,7 +2695,22 @@
         "ja": "ユーザーのアンバン",
         "zh": "解除用户禁令",
         "ar": "إلغاء حظر المستخدم"
-      }
+      },
+      "actions": [
+        "NONE",
+        "BAN"
+      ],
+      "react": "BAN",
+      "destined": "TARGET",
+      "defaultType": "DERANK",
+      "duration": 7200000,
+      "hasPermission": true,
+      "sanctions": [
+        "NONE",
+        "BAN",
+        "KICK",
+        "DERANK"
+      ]
     },
     {
       "id": "antiwebhook",
@@ -2390,7 +2725,15 @@
         "ja": "antiwebhook",
         "zh": "antiwebhook",
         "ar": "antiwebhook"
-      }
+      },
+      "defaultType": "DERANK",
+      "hasPermission": true,
+      "sanctions": [
+        "NONE",
+        "BAN",
+        "KICK",
+        "DERANK"
+      ]
     },
     {
       "id": "blacklist",
@@ -2405,7 +2748,15 @@
         "ja": "blacklist",
         "zh": "blacklist",
         "ar": "blacklist"
-      }
+      },
+      "defaultType": "DERANK",
+      "hasPermission": true,
+      "sanctions": [
+        "NONE",
+        "BAN",
+        "KICK",
+        "DERANK"
+      ]
     },
     {
       "id": "blacklistrank",
@@ -2420,7 +2771,15 @@
         "ja": "blacklistrank",
         "zh": "blacklistrank",
         "ar": "blacklistrank"
-      }
+      },
+      "defaultType": "DERANK",
+      "hasPermission": true,
+      "sanctions": [
+        "NONE",
+        "BAN",
+        "KICK",
+        "DERANK"
+      ]
     }
   ],
   "tempVoice": {
@@ -2611,7 +2970,132 @@
         "ManageEvents": "manage events",
         "ModerateMembers": "moderate members",
         "ViewGuildInsights": "view server insights"
-      }
+      },
+      "panelAction": {
+        "BOT": "of the bot",
+        "MESSAGE": "of the message(s)",
+        "ROLE": "of the role(s)",
+        "CHANNEL": "of the channel(s)",
+        "TARGET": "of the target",
+        "ADD": "Add",
+        "REMOVE": "Remove",
+        "CLONE": "Cloning",
+        "RESTORE": "Restoration",
+        "DELETE": "Deletion",
+        "CREATE": "Creation",
+        "KICK": "Kick",
+        "BAN": "Ban",
+        "UNBAN": "Unban",
+        "MOVE": "Move",
+        "UNMUTE": "Unmute",
+        "UNDEAFEN": "Undeafen",
+        "TIMEOUT": "Timeout",
+        "UNTIMEOUT": "Removal of the timeout",
+        "NONE": "None",
+        "WEBHOOK": "of the webhook"
+      },
+      "panelEmbed": {
+        "settingName": "・Setting",
+        "logsName": "・Logs",
+        "notConfigured": "Not Configured",
+        "channelNameMap": {
+          "antibot": "botadd",
+          "antiguildupdate": "guildupdate",
+          "antiroleupdate": "roleupdate",
+          "antiroledelete": "roledelete",
+          "antirolecreate": "rolecreate",
+          "antichannelupdate": "channelupdate",
+          "antichanneldelete": "channeldelete",
+          "antichannelcreate": "channelcreate",
+          "antithreaddelete": "threaddelete",
+          "antithreadcreate": "threadcreate",
+          "antitimeout": "timeout",
+          "antikick": "kick",
+          "antiban": "ban",
+          "antiunban": "unban",
+          "antideco": "deco",
+          "antimove": "move",
+          "antideafen": "deafen",
+          "antimute": "mute",
+          "antiwebhookupdate": "webhookupdate",
+          "antiroleadd": "roleadd",
+          "antiroleremove": "roleremove",
+          "antilink": "link",
+          "antispam": "spam",
+          "antiping": "ping"
+        }
+      },
+      "panelComponents": {
+        "modulePlaceholder": "Select a module",
+        "sanctionsPlaceholder": "Select a sanction",
+        "actionsPlaceholder": "Select an action",
+        "bypassPlaceholder": "Authorized user(s)",
+        "independentLabel": "Independent",
+        "channelLabel": "Channel",
+        "includedLabel": "Included",
+        "automodLabel": "Automod",
+        "timeLabel": "Interval",
+        "countLabel": "Maximum",
+        "ignoredLabel": "Ignore"
+      },
+      "tempvocConfig": {
+        "title": "Temporary voice channels",
+        "description": "You can manage temporary voice channels. It is possible to set the name of the voice channel as well as all the minimum parameters related to its creation or management by the owner during its creation.",
+        "fields": {
+          "style": "The creator of the channel can",
+          "role": "role",
+          "parent": "Category",
+          "channel": "Channel",
+          "member": "member(s)",
+          "state": "State",
+          "name": "Channel names",
+          "limit": "Member limit",
+          "prohibited": "Banned",
+          "required": "Required",
+          "manage": "The creator can manage permissions",
+          "move": "The creator can move members",
+          "invisible": "The channel is invisible by default"
+        },
+        "style": {
+          "panel": "Manage with an interactive menu",
+          "command": "Manage with commands using a prefix"
+        },
+        "components": {
+          "add": "Add a configuration",
+          "placeholder": "Select a configuration",
+          "selectMenu": "Select an action",
+          "channelMenu": "Select a channel",
+          "delete": "Delete the configuration",
+          "move": "The creator can move members",
+          "permissions": "The creator can manage permissions",
+          "invisible": "The channel is invisible by default",
+          "setup": "Configure channels and categories"
+        },
+        "creatorReply": {
+          "error": "An error occurred while modifying the channel.",
+          "add": "is allowed to join the channel",
+          "remove": "is not allowed to join the channel",
+          "transfer": "is now the owner of the channel",
+          "claim": "is now the owner of the channel",
+          "owner": "You are not the owner of the channel.",
+          "channel": "You are not in a temporary channel. Please create a voice channel.",
+          "owneralready": "The owner is still in the voice channel.",
+          "user": "Invalid user. Please check the information or try again later.",
+          "member": "Unable to find the user in the server.",
+          "voice": "is not in a temporary channel.",
+          "integer": "Please enter a valid limit.",
+          "limit": "The member limit of the temporary voice channel has been set to",
+          "string": "Please enter a valid name.",
+          "name": "The temporary voice channel name has been set to",
+          "block": "The channel is now locked, no one can join it anymore.",
+          "unblock": "The channel is now unlocked, everyone can join it.",
+          "private": "The channel is now invisible, no one can see it.",
+          "public": "The channel is now visible, everyone can see it.",
+          "disconnect": "has been disconnected from the channel"
+        }
+      },
+      "idLabel": "ID",
+      "noneLabel": "None"
     },
     "fr": {
       "helpCategories": {
@@ -2782,7 +3266,132 @@
         "ManageEvents": "gérer les événements",
         "ModerateMembers": "modérer les membres",
         "ViewGuildInsights": "voir l'aperçu du serveur"
-      }
+      },
+      "panelAction": {
+        "BOT": "du bot",
+        "MESSAGE": "du/des message(s)",
+        "ROLE": "du/des rôle(s)",
+        "CHANNEL": "du/des salon(s)",
+        "TARGET": "de la cible",
+        "ADD": "Ajout",
+        "REMOVE": "Retrait",
+        "CLONE": "Clonage",
+        "RESTORE": "Restauration",
+        "DELETE": "Suppression",
+        "CREATE": "Création",
+        "KICK": "Expulsion",
+        "BAN": "Bannissement",
+        "UNBAN": "Débannissement",
+        "MOVE": "Déplacement",
+        "UNMUTE": "Retrait d'un mute",
+        "UNDEAFEN": "Retrait d'une sourdine",
+        "TIMEOUT": "Exclusion temporaire",
+        "UNTIMEOUT": "Retrait de l'exclusion temporaire",
+        "NONE": "Aucune",
+        "WEBHOOK": "du webhook"
+      },
+      "panelEmbed": {
+        "settingName": "・Réglage",
+        "logsName": "・Logs",
+        "notConfigured": "Non Configurer",
+        "channelNameMap": {
+          "antibot": "botadd",
+          "antiguildupdate": "guildupdate",
+          "antiroleupdate": "roleupdate",
+          "antiroledelete": "roledelete",
+          "antirolecreate": "rolecreate",
+          "antichannelupdate": "channelupdate",
+          "antichanneldelete": "channeldelete",
+          "antichannelcreate": "channelcreate",
+          "antithreaddelete": "threaddelete",
+          "antithreadcreate": "threadcreate",
+          "antitimeout": "timeout",
+          "antikick": "kick",
+          "antiban": "ban",
+          "antiunban": "unban",
+          "antideco": "deco",
+          "antimove": "move",
+          "antideafen": "deafen",
+          "antimute": "mute",
+          "antiwebhookupdate": "webhookupdate",
+          "antiroleadd": "roleadd",
+          "antiroleremove": "roleremove",
+          "antilink": "link",
+          "antispam": "spam",
+          "antiping": "ping"
+        }
+      },
+      "panelComponents": {
+        "modulePlaceholder": "Sélectionnez un module",
+        "sanctionsPlaceholder": "Sélectionnez une sanction",
+        "actionsPlaceholder": "Sélectionnez une action",
+        "bypassPlaceholder": "Utilisateur(s) ayant l'autorisation",
+        "independentLabel": "Indépendant",
+        "channelLabel": "Salon",
+        "includedLabel": "Inclus",
+        "automodLabel": "Automod",
+        "timeLabel": "Intervalle",
+        "countLabel": "Maximum",
+        "ignoredLabel": "Ignorer"
+      },
+      "tempvocConfig": {
+        "title": "Vocaux temporaires",
+        "description": "Vous pouvez gérer les salons vocaux temporaires. Il est possible de définir le nom du salon vocal ainsi que tous les paramètres minimaux liés à sa création ou à sa gestion par le propriétaire lors de sa création.",
+        "fields": {
+          "style": "Le créateur du salon peut",
+          "role": "rôle",
+          "parent": "Catégorie",
+          "channel": "Salon",
+          "member": "membre(s)",
+          "state": "État",
+          "name": "Nom des salons",
+          "limit": "Limite de membres",
+          "prohibited": "Interdits",
+          "required": "Requis",
+          "manage": "Le créateur peut gérer les permissions",
+          "move": "Le créateur peut déplacer les membres",
+          "invisible": "Le salon est invisible par défaut"
+        },
+        "style": {
+          "panel": "Gérer à l'aide d'un menu interactif",
+          "command": "Gérer à l'aide de commandes avec un préfixe"
+        },
+        "components": {
+          "add": "Ajouter une configuration",
+          "placeholder": "Sélectionnez une configuration",
+          "selectMenu": "Sélectionnez une action",
+          "channelMenu": "Sélectionnez un salon",
+          "delete": "Supprimer la configuration",
+          "move": "Le créateur peut déplacer les membres",
+          "permissions": "Le créateur peut gérer les permissions",
+          "invisible": "Le salon est invisible par défaut",
+          "setup": "Configurer les salons et catégories"
+        },
+        "creatorReply": {
+          "error": "Une erreur est survenue lors de la modification du salon.",
+          "add": "est autorisé à rejoindre le salon",
+          "remove": "n'est pas autorisé à rejoindre le salon",
+          "transfer": "est maintenant le propriétaire du salon",
+          "claim": "est maintenant le propriétaire du salon",
+          "owner": "Vous n'êtes pas le propriétaire du salon.",
+          "channel": "Vous n'êtes pas dans un salon temporaire. Veuillez créer un salon vocal.",
+          "owneralready": "Le propriétaire est encore dans le salon vocal.",
+          "user": "Utilisateur invalide. Veuillez vérifier les informations ou réessayer plus tard.",
+          "member": "Impossible de trouver l'utilisateur dans le serveur.",
+          "voice": "n'est pas dans un salon temporaire.",
+          "integer": "Veuillez entrer une limite valide.",
+          "limit": "La limite de membres du salon vocal temporaire a été mise à",
+          "string": "Veuillez entrer un nom valide.",
+          "name": "Le nom du salon du vocal temporaire a été mis à",
+          "block": "Le salon est désormais verrouillé, plus personne ne peut le rejoindre.",
+          "unblock": "Le salon est désormais déverrouillé, tout le monde peut le rejoindre.",
+          "private": "Le salon est désormais invisible, plus personne ne peut le voir.",
+          "public": "Le salon est désormais visible, tout le monde peut le voir.",
+          "disconnect": "a été déconnecté du salon"
+        }
+      },
+      "idLabel": "ID",
+      "noneLabel": "Aucun"
     },
     "es": {
       "helpCategories": {
@@ -2953,7 +3562,132 @@
         "ManageEvents": "gestionar eventos",
         "ModerateMembers": "moderar miembros",
         "ViewGuildInsights": "ver estadísticas del servidor"
-      }
+      },
+      "panelAction": {
+        "BOT": "del bot",
+        "MESSAGE": "del/los mensaje(s)",
+        "ROLE": "del/los rol(es)",
+        "CHANNEL": "del/los canal(es)",
+        "TARGET": "del objetivo",
+        "ADD": "Agregar",
+        "REMOVE": "Eliminar",
+        "CLONE": "Clonación",
+        "RESTORE": "Restauración",
+        "DELETE": "Eliminación",
+        "CREATE": "Creación",
+        "KICK": "Expulsión",
+        "BAN": "Baneo",
+        "UNBAN": "Desbanear",
+        "MOVE": "Mover",
+        "UNMUTE": "Desmutear",
+        "UNDEAFEN": "Quitar ensordecimiento",
+        "TIMEOUT": "Tiempo de espera",
+        "UNTIMEOUT": "Eliminación del tiempo de espera",
+        "NONE": "Ninguno",
+        "WEBHOOK": "del webhook"
+      },
+      "panelEmbed": {
+        "settingName": "・Configuración",
+        "logsName": "・Registros",
+        "notConfigured": "No Configurado",
+        "channelNameMap": {
+          "antibot": "botadd",
+          "antiguildupdate": "guildupdate",
+          "antiroleupdate": "roleupdate",
+          "antiroledelete": "roledelete",
+          "antirolecreate": "rolecreate",
+          "antichannelupdate": "channelupdate",
+          "antichanneldelete": "channeldelete",
+          "antichannelcreate": "channelcreate",
+          "antithreaddelete": "threaddelete",
+          "antithreadcreate": "threadcreate",
+          "antitimeout": "timeout",
+          "antikick": "kick",
+          "antiban": "ban",
+          "antiunban": "unban",
+          "antideco": "deco",
+          "antimove": "move",
+          "antideafen": "deafen",
+          "antimute": "mute",
+          "antiwebhookupdate": "webhookupdate",
+          "antiroleadd": "roleadd",
+          "antiroleremove": "roleremove",
+          "antilink": "link",
+          "antispam": "spam",
+          "antiping": "ping"
+        }
+      },
+      "panelComponents": {
+        "modulePlaceholder": "Seleccione un módulo",
+        "sanctionsPlaceholder": "Seleccione una sanción",
+        "actionsPlaceholder": "Selecciona una acción",
+        "bypassPlaceholder": "Usuario(s) autorizado(s)",
+        "independentLabel": "Independiente",
+        "channelLabel": "Canal",
+        "includedLabel": "Incluido",
+        "automodLabel": "Automod",
+        "timeLabel": "Intervalo",
+        "countLabel": "Máximo",
+        "ignoredLabel": "Ignorar"
+      },
+      "tempvocConfig": {
+        "title": "Canales de voz temporales",
+        "description": "Puedes gestionar los canales de voz temporales. Es posible definir el nombre del canal de voz y todos los parámetros mínimos relacionados con su creación o gestión por parte del propietario durante su creación.",
+        "fields": {
+          "style": "El creador del canal puede",
+          "role": "rol",
+          "parent": "Categoría",
+          "channel": "Canal",
+          "member": "miembro(s)",
+          "state": "Estado",
+          "name": "Nombres de canales",
+          "limit": "Límite de miembros",
+          "prohibited": "Prohibidos",
+          "required": "Requerido",
+          "manage": "El creador puede gestionar los permisos",
+          "move": "El creador puede mover a los miembros",
+          "invisible": "El canal es invisible por defecto"
+        },
+        "style": {
+          "panel": "Gestionar con un menú interactivo",
+          "command": "Gestionar con comandos usando un prefijo"
+        },
+        "components": {
+          "add": "Agregar una configuración",
+          "placeholder": "Seleccionar una configuración",
+          "selectMenu": "Seleccione una acción",
+          "channelMenu": "Seleccione un canal",
+          "delete": "Eliminar la configuración",
+          "move": "El creador puede mover miembros",
+          "permissions": "El creador puede gestionar permisos",
+          "invisible": "El canal es invisible por defecto",
+          "setup": "Configurar canales y categorías"
+        },
+        "creatorReply": {
+          "error": "Se produjo un error al modificar el canal.",
+          "add": "tiene permiso para unirse al canal",
+          "remove": "no tiene permiso para unirse al canal",
+          "transfer": "ahora es el propietario del canal",
+          "claim": "ahora es el propietario del canal",
+          "owner": "No eres el propietario del canal.",
+          "channel": "No estás en un canal temporal. Por favor, crea un canal de voz.",
+          "owneralready": "El propietario aún está en el canal de voz.",
+          "user": "Usuario no válido. Verifica la información o intenta de nuevo más tarde.",
+          "member": "No se pudo encontrar al usuario en el servidor.",
+          "voice": "no está en un canal temporal.",
+          "integer": "Por favor, introduzca un límite válido.",
+          "limit": "El límite de miembros del canal de voz temporal se ha establecido en",
+          "string": "Por favor, ingrese un nombre válido.",
+          "name": "El nombre del canal de voz temporal se ha establecido en",
+          "block": "El canal ahora está bloqueado, nadie puede unirse más.",
+          "unblock": "El canal ahora está desbloqueado, todos pueden unirse.",
+          "private": "El canal ahora es invisible, nadie puede verlo.",
+          "public": "El canal ahora es visible, todos pueden verlo.",
+          "disconnect": "ha sido desconectado del canal"
+        }
+      },
+      "idLabel": "ID",
+      "noneLabel": "Ninguno"
     },
     "de": {
       "helpCategories": {
@@ -3124,7 +3858,132 @@
         "ManageEvents": "Veranstaltungen verwalten",
         "ModerateMembers": "Mitglieder moderieren",
         "ViewGuildInsights": "server-einblicke anzeigen"
-      }
+      },
+      "panelAction": {
+        "BOT": "des Bots",
+        "MESSAGE": "der Nachricht(en)",
+        "ROLE": "der Rolle(n)",
+        "CHANNEL": "des Kanals/Kanäle",
+        "TARGET": "des Ziels",
+        "ADD": "Hinzufügen",
+        "REMOVE": "Entfernen",
+        "CLONE": "Klonen",
+        "RESTORE": "Wiederherstellung",
+        "DELETE": "Löschung",
+        "CREATE": "Erstellung",
+        "KICK": "Kicken",
+        "BAN": "Bann",
+        "UNBAN": "Entbannung",
+        "MOVE": "Verschieben",
+        "UNMUTE": "Stummschaltung aufheben",
+        "UNDEAFEN": "Taubheit aufheben",
+        "TIMEOUT": "Timeout",
+        "UNTIMEOUT": "Entfernung des Timeouts",
+        "NONE": "Keine",
+        "WEBHOOK": "des Webhooks"
+      },
+      "panelEmbed": {
+        "settingName": "・Einstellung",
+        "logsName": "・Protokolle",
+        "notConfigured": "Nicht konfiguriert",
+        "channelNameMap": {
+          "antibot": "botadd",
+          "antiguildupdate": "guildupdate",
+          "antiroleupdate": "roleupdate",
+          "antiroledelete": "roledelete",
+          "antirolecreate": "rolecreate",
+          "antichannelupdate": "channelupdate",
+          "antichanneldelete": "channeldelete",
+          "antichannelcreate": "channelcreate",
+          "antithreaddelete": "threaddelete",
+          "antithreadcreate": "threadcreate",
+          "antitimeout": "timeout",
+          "antikick": "kick",
+          "antiban": "ban",
+          "antiunban": "unban",
+          "antideco": "deco",
+          "antimove": "move",
+          "antideafen": "deafen",
+          "antimute": "mute",
+          "antiwebhookupdate": "webhookupdate",
+          "antiroleadd": "roleadd",
+          "antiroleremove": "roleremove",
+          "antilink": "link",
+          "antispam": "spam",
+          "antiping": "ping"
+        }
+      },
+      "panelComponents": {
+        "modulePlaceholder": "Wählen Sie ein Modul",
+        "sanctionsPlaceholder": "Wählen Sie eine Sanktion",
+        "actionsPlaceholder": "Wählen Sie eine Aktion",
+        "bypassPlaceholder": "Berechtigte(r) Benutzer(in)",
+        "independentLabel": "Unabhängig",
+        "channelLabel": "Kanal",
+        "includedLabel": "Inklusive",
+        "automodLabel": "Automod",
+        "timeLabel": "Intervall",
+        "countLabel": "Maximum",
+        "ignoredLabel": "Ignorieren"
+      },
+      "tempvocConfig": {
+        "title": "Temporäre Sprachkanäle",
+        "description": "Sie können temporäre Sprachkanäle verwalten. Es ist möglich, den Namen des Sprachkanals sowie alle Mindestparameter im Zusammenhang mit seiner Erstellung oder Verwaltung durch den Besitzer bei seiner Erstellung festzulegen.",
+        "fields": {
+          "style": "Der Ersteller des Kanals kann",
+          "role": "rolle",
+          "parent": "Kategorie",
+          "channel": "Kanal",
+          "member": "mitglied(er)",
+          "state": "Status",
+          "name": "Kanalnamen",
+          "limit": "Mitgliederlimit",
+          "prohibited": "Verboten",
+          "required": "Erforderlich",
+          "manage": "Der Ersteller kann Berechtigungen verwalten",
+          "move": "Der Ersteller kann Mitglieder verschieben",
+          "invisible": "Der Kanal ist standardmäßig unsichtbar"
+        },
+        "style": {
+          "panel": "Verwalten mit einem interaktiven Menü",
+          "command": "Verwalten mit Befehlen unter Verwendung eines Präfixes"
+        },
+        "components": {
+          "add": "Eine Konfiguration hinzufügen",
+          "placeholder": "Wählen Sie eine Konfiguration aus",
+          "selectMenu": "Wählen Sie eine Aktion",
+          "channelMenu": "Wählen Sie einen Kanal",
+          "delete": "Konfiguration löschen",
+          "move": "Der Ersteller kann Mitglieder verschieben",
+          "permissions": "Der Ersteller kann Berechtigungen verwalten",
+          "invisible": "Der Kanal ist standardmäßig unsichtbar",
+          "setup": "Kanäle und Kategorien konfigurieren"
+        },
+        "creatorReply": {
+          "error": "Beim Ändern des Kanals ist ein Fehler aufgetreten.",
+          "add": "darf dem Kanal beitreten",
+          "remove": "darf dem Kanal nicht beitreten",
+          "transfer": "ist jetzt der Besitzer des Kanals",
+          "claim": "ist jetzt der Besitzer des Kanals",
+          "owner": "Sie sind nicht der Eigentümer des Kanals.",
+          "channel": "Sie befinden sich nicht in einem temporären Kanal. Bitte erstellen Sie einen Sprachkanal.",
+          "owneralready": "Der Eigentümer ist noch im Sprachkanal.",
+          "user": "Ungültiger Benutzer. Bitte überprüfen Sie die Informationen oder versuchen Sie es später noch einmal.",
+          "member": "Benutzer konnte auf dem Server nicht gefunden werden.",
+          "voice": "befindet sich nicht in einem temporären Kanal.",
+          "integer": "Bitte geben Sie ein gültiges Limit ein.",
+          "limit": "Das Mitgliederlimit des temporären Sprachkanals wurde auf festgelegt",
+          "string": "Bitte geben Sie einen gültigen Namen ein.",
+          "name": "Der Name des temporären Sprachkanals wurde auf gesetzt",
+          "block": "Der Kanal ist jetzt gesperrt, niemand kann mehr beitreten.",
+          "unblock": "Der Kanal ist jetzt entsperrt, jeder kann beitreten.",
+          "private": "Der Kanal ist jetzt unsichtbar, niemand kann ihn sehen.",
+          "public": "Der Kanal ist jetzt sichtbar, jeder kann ihn sehen.",
+          "disconnect": "wurde vom Kanal getrennt"
+        }
+      },
+      "idLabel": "ID",
+      "noneLabel": "Keiner"
     },
     "it": {
       "helpCategories": {
@@ -3295,7 +4154,132 @@
         "ManageEvents": "gestire gli eventi",
         "ModerateMembers": "moderare i membri",
         "ViewGuildInsights": "visualizza le statistiche del server"
-      }
+      },
+      "panelAction": {
+        "BOT": "del bot",
+        "MESSAGE": "del/i messaggio/i",
+        "ROLE": "del/i ruolo/i",
+        "CHANNEL": "del/i canale/i",
+        "TARGET": "del bersaglio",
+        "ADD": "Aggiungi",
+        "REMOVE": "Rimuovere",
+        "CLONE": "Clonazione",
+        "RESTORE": "Restaurazione",
+        "DELETE": "Eliminazione",
+        "CREATE": "Creazione",
+        "KICK": "Espulsione",
+        "BAN": "Bannimento",
+        "UNBAN": "Sbloccare",
+        "MOVE": "Spostare",
+        "UNMUTE": "Rimuovere il mute",
+        "UNDEAFEN": "Rimuovere la sordità",
+        "TIMEOUT": "Timeout",
+        "UNTIMEOUT": "Rimozione del timeout",
+        "NONE": "Nessuna",
+        "WEBHOOK": "del webhook"
+      },
+      "panelEmbed": {
+        "settingName": "・Impostazione",
+        "logsName": "・Registri",
+        "notConfigured": "Non Configurato",
+        "channelNameMap": {
+          "antibot": "botadd",
+          "antiguildupdate": "guildupdate",
+          "antiroleupdate": "roleupdate",
+          "antiroledelete": "roledelete",
+          "antirolecreate": "rolecreate",
+          "antichannelupdate": "channelupdate",
+          "antichanneldelete": "channeldelete",
+          "antichannelcreate": "channelcreate",
+          "antithreaddelete": "threaddelete",
+          "antithreadcreate": "threadcreate",
+          "antitimeout": "timeout",
+          "antikick": "kick",
+          "antiban": "ban",
+          "antiunban": "unban",
+          "antideco": "deco",
+          "antimove": "move",
+          "antideafen": "deafen",
+          "antimute": "mute",
+          "antiwebhookupdate": "webhookupdate",
+          "antiroleadd": "roleadd",
+          "antiroleremove": "roleremove",
+          "antilink": "link",
+          "antispam": "spam",
+          "antiping": "ping"
+        }
+      },
+      "panelComponents": {
+        "modulePlaceholder": "Seleziona un modulo",
+        "sanctionsPlaceholder": "Seleziona una sanzione",
+        "actionsPlaceholder": "Seleziona un'azione",
+        "bypassPlaceholder": "Utente(i) autorizzato(i)",
+        "independentLabel": "Indipendente",
+        "channelLabel": "Canale",
+        "includedLabel": "Incluso",
+        "automodLabel": "Automod",
+        "timeLabel": "Intervallo",
+        "countLabel": "Massimo",
+        "ignoredLabel": "Ignorare"
+      },
+      "tempvocConfig": {
+        "title": "Canali vocali temporanei",
+        "description": "Puoi gestire i canali vocali temporanei. È possibile impostare il nome del canale vocale e tutti i parametri minimi relativi alla sua creazione o gestione da parte del proprietario durante la creazione.",
+        "fields": {
+          "style": "Il creatore del canale può",
+          "role": "ruolo",
+          "parent": "Categoria",
+          "channel": "Canale",
+          "member": "membro(i)",
+          "state": "Stato",
+          "name": "Nomi dei canali",
+          "limit": "Limite di membri",
+          "prohibited": "Banniti",
+          "required": "Richiesto",
+          "manage": "Il creatore può gestire i permessi",
+          "move": "Il creatore può spostare i membri",
+          "invisible": "Il canale è invisibile per impostazione predefinita"
+        },
+        "style": {
+          "panel": "Gestisci con un menu interattivo",
+          "command": "Gestisci con comandi utilizzando un prefisso"
+        },
+        "components": {
+          "add": "Aggiungere una configurazione",
+          "placeholder": "Seleziona una configurazione",
+          "selectMenu": "Seleziona un'azione",
+          "channelMenu": "Seleziona un canale",
+          "delete": "Eliminare la configurazione",
+          "move": "Il creatore può spostare i membri",
+          "permissions": "Il creatore può gestire le autorizzazioni",
+          "invisible": "Il canale è invisibile per impostazione predefinita",
+          "setup": "Configura canali e categorie"
+        },
+        "creatorReply": {
+          "error": "Si è verificato un errore durante la modifica del canale.",
+          "add": "è autorizzato a entrare nel canale",
+          "remove": "non è autorizzato a entrare nel canale",
+          "transfer": "è ora il proprietario del canale",
+          "claim": "è ora il proprietario del canale",
+          "owner": "Non sei il proprietario del canale.",
+          "channel": "Non sei in un canale temporaneo. Per favore, crea un canale vocale.",
+          "owneralready": "Il proprietario è ancora nel canale vocale.",
+          "user": "Utente non valido. Verifica le informazioni o riprova più tardi.",
+          "member": "Impossibile trovare l'utente nel server.",
+          "voice": "non è in un canale temporaneo.",
+          "integer": "Si prega di inserire un limite valido.",
+          "limit": "Il limite di membri del canale vocale temporaneo è stato impostato a",
+          "string": "Per favore, inserisci un nome valido.",
+          "name": "Il nome del canale vocale temporaneo è stato impostato su",
+          "block": "Il canale è ora bloccato, nessuno può più unirsi.",
+          "unblock": "Il canale è ora sbloccato, tutti possono unirsi.",
+          "private": "Il canale è ora invisibile, nessuno può vederlo.",
+          "public": "Il canale è ora visibile, tutti possono vederlo.",
+          "disconnect": "è stato disconnesso dal canale"
+        }
+      },
+      "idLabel": "ID",
+      "noneLabel": "Nessuno"
     },
     "pt": {
       "helpCategories": {
@@ -3466,7 +4450,132 @@
         "ManageEvents": "gerenciar eventos",
         "ModerateMembers": "moderar membros",
         "ViewGuildInsights": "ver informações do servidor"
-      }
+      },
+      "panelAction": {
+        "BOT": "do bot",
+        "MESSAGE": "da(s) mensagem(ns)",
+        "ROLE": "do(s) papel(is)",
+        "CHANNEL": "do(s) canal(is)",
+        "TARGET": "do alvo",
+        "ADD": "Adicionar",
+        "REMOVE": "Remover",
+        "CLONE": "Clonagem",
+        "RESTORE": "Restauração",
+        "DELETE": "Exclusão",
+        "CREATE": "Criação",
+        "KICK": "Expulsão",
+        "BAN": "Banimento",
+        "UNBAN": "Desbanir",
+        "MOVE": "Mover",
+        "UNMUTE": "Desmutar",
+        "UNDEAFEN": "Desensurdecer",
+        "TIMEOUT": "Timeout",
+        "UNTIMEOUT": "Remoção do timeout",
+        "NONE": "Nenhuma",
+        "WEBHOOK": "do webhook"
+      },
+      "panelEmbed": {
+        "settingName": "・Configuração",
+        "logsName": "・Registros",
+        "notConfigured": "Não Configurado",
+        "channelNameMap": {
+          "antibot": "botadd",
+          "antiguildupdate": "guildupdate",
+          "antiroleupdate": "roleupdate",
+          "antiroledelete": "roledelete",
+          "antirolecreate": "rolecreate",
+          "antichannelupdate": "channelupdate",
+          "antichanneldelete": "channeldelete",
+          "antichannelcreate": "channelcreate",
+          "antithreaddelete": "threaddelete",
+          "antithreadcreate": "threadcreate",
+          "antitimeout": "timeout",
+          "antikick": "kick",
+          "antiban": "ban",
+          "antiunban": "unban",
+          "antideco": "deco",
+          "antimove": "move",
+          "antideafen": "deafen",
+          "antimute": "mute",
+          "antiwebhookupdate": "webhookupdate",
+          "antiroleadd": "roleadd",
+          "antiroleremove": "roleremove",
+          "antilink": "link",
+          "antispam": "spam",
+          "antiping": "ping"
+        }
+      },
+      "panelComponents": {
+        "modulePlaceholder": "Selecione um módulo",
+        "sanctionsPlaceholder": "Selecione uma sanção",
+        "actionsPlaceholder": "Selecione uma ação",
+        "bypassPlaceholder": "Usuário(s) autorizado(s)",
+        "independentLabel": "Independente",
+        "channelLabel": "Canal",
+        "includedLabel": "Incluído",
+        "automodLabel": "Automod",
+        "timeLabel": "Intervalo",
+        "countLabel": "Máximo",
+        "ignoredLabel": "Ignorar"
+      },
+      "tempvocConfig": {
+        "title": "Canais de voz temporários",
+        "description": "Você pode gerenciar canais de voz temporários. É possível definir o nome do canal de voz e todos os parâmetros mínimos relacionados à sua criação ou gerenciamento pelo proprietário durante a criação.",
+        "fields": {
+          "style": "O criador do canal pode",
+          "role": "função",
+          "parent": "Categoria",
+          "channel": "Canal",
+          "member": "membro(s)",
+          "state": "Estado",
+          "name": "Nomes dos canais",
+          "limit": "Limite de membros",
+          "prohibited": "Proibidos",
+          "required": "Requerido",
+          "manage": "O criador pode gerenciar permissões",
+          "move": "O criador pode mover membros",
+          "invisible": "O canal é invisível por padrão"
+        },
+        "style": {
+          "panel": "Gerenciar com um menu interativo",
+          "command": "Gerenciar com comandos usando um prefixo"
+        },
+        "components": {
+          "add": "Adicionar uma configuração",
+          "placeholder": "Selecione uma configuração",
+          "selectMenu": "Selecione uma ação",
+          "channelMenu": "Selecione um canal",
+          "delete": "Excluir a configuração",
+          "move": "O criador pode mover membros",
+          "permissions": "O criador pode gerenciar permissões",
+          "invisible": "O canal é invisível por padrão",
+          "setup": "Configurar canais e categorias"
+        },
+        "creatorReply": {
+          "error": "Ocorreu um erro ao modificar o canal.",
+          "add": "está autorizado a entrar no canal",
+          "remove": "não está autorizado a entrar no canal",
+          "transfer": "agora é o proprietário do canal",
+          "claim": "agora é o proprietário do canal",
+          "owner": "Você não é o proprietário do canal.",
+          "channel": "Você não está em um canal temporário. Por favor, crie um canal de voz.",
+          "owneralready": "O proprietário ainda está no canal de voz.",
+          "user": "Usuário inválido. Verifique as informações ou tente novamente mais tarde.",
+          "member": "Não foi possível encontrar o usuário no servidor.",
+          "voice": "não está em um canal temporário.",
+          "integer": "Por favor, insira um limite válido.",
+          "limit": "O limite de membros do canal de voz temporário foi definido para",
+          "string": "Por favor, insira um nome válido.",
+          "name": "O nome do canal de voz temporário foi definido como",
+          "block": "O canal agora está bloqueado, ninguém pode mais entrar.",
+          "unblock": "O canal agora está desbloqueado, todos podem entrar.",
+          "private": "O canal agora está invisível, ninguém pode vê-lo.",
+          "public": "O canal agora está visível, todos podem vê-lo.",
+          "disconnect": "foi desconectado do canal"
+        }
+      },
+      "idLabel": "ID",
+      "noneLabel": "Nenhum"
     },
     "ru": {
       "helpCategories": {
@@ -3637,7 +4746,132 @@
         "ManageEvents": "управлять событиями",
         "ModerateMembers": "модерировать участников",
         "ViewGuildInsights": "просмотр аналитики сервера"
-      }
+      },
+      "panelAction": {
+        "BOT": "бота",
+        "MESSAGE": "сообщений",
+        "ROLE": "роли/ролей",
+        "CHANNEL": "канала/каналов",
+        "TARGET": "цели",
+        "ADD": "Добавить",
+        "REMOVE": "Удалить",
+        "CLONE": "Клонирование",
+        "RESTORE": "Восстановление",
+        "DELETE": "Удаление",
+        "CREATE": "Создание",
+        "KICK": "Изгнание",
+        "BAN": "Бан",
+        "UNBAN": "Разбан",
+        "MOVE": "Перемещение",
+        "UNMUTE": "Снять мут",
+        "UNDEAFEN": "Снять глухоту",
+        "TIMEOUT": "Тайм-аут",
+        "UNTIMEOUT": "Снятие таймаута",
+        "NONE": "Нет",
+        "WEBHOOK": "вебхука"
+      },
+      "panelEmbed": {
+        "settingName": "・Настройка",
+        "logsName": "・Логи",
+        "notConfigured": "Не настроено",
+        "channelNameMap": {
+          "antibot": "ботдобавить",
+          "antiguildupdate": "обновлениегруппы",
+          "antiroleupdate": "обновление роли",
+          "antiroledelete": "удалениероли",
+          "antirolecreate": "созданиероли",
+          "antichannelupdate": "обновлениеканала",
+          "antichanneldelete": "удалениеканала",
+          "antichannelcreate": "созданиеканала",
+          "antithreaddelete": "удалениетреда",
+          "antithreadcreate": "созданиетреда",
+          "antitimeout": "тайм-аут",
+          "antikick": "кик",
+          "antiban": "бан",
+          "antiunban": "разбанить",
+          "antideco": "деактивировать",
+          "antimove": "переместить",
+          "antideafen": "оглушить",
+          "antimute": "мут",
+          "antiwebhookupdate": "обновлениевебхука",
+          "antiroleadd": "добавлениероли",
+          "antiroleremove": "удалениероли",
+          "antilink": "ссылка",
+          "antispam": "спам",
+          "antiping": "пинг"
+        }
+      },
+      "panelComponents": {
+        "modulePlaceholder": "Выберите модуль",
+        "sanctionsPlaceholder": "Выберите санкцию",
+        "actionsPlaceholder": "Выберите действие",
+        "bypassPlaceholder": "Авторизованный(е) пользователь(и)",
+        "independentLabel": "Независимый",
+        "channelLabel": "Канал",
+        "includedLabel": "Включено",
+        "automodLabel": "Автономод",
+        "timeLabel": "Интервал",
+        "countLabel": "Максимум",
+        "ignoredLabel": "Игнорировать"
+      },
+      "tempvocConfig": {
+        "title": "Временные голосовые каналы",
+        "description": "Вы можете управлять временными голосовыми каналами. Возможно установить название голосового канала, а также все минимальные параметры, связанные с его созданием или управлением владельцем при его создании.",
+        "fields": {
+          "style": "Создатель канала может",
+          "role": "роль",
+          "parent": "Категория",
+          "channel": "Канал",
+          "member": "участник(и)",
+          "state": "Состояние",
+          "name": "Названия каналов",
+          "limit": "Лимит участников",
+          "prohibited": "Заблокированные",
+          "required": "Необходимый",
+          "manage": "Создатель может управлять разрешениями",
+          "move": "Создатель может перемещать участников",
+          "invisible": "Канал по умолчанию невидим"
+        },
+        "style": {
+          "panel": "Управление с помощью интерактивного меню",
+          "command": "Управление с помощью команд с префиксом"
+        },
+        "components": {
+          "add": "Добавить конфигурацию",
+          "placeholder": "Выберите конфигурацию",
+          "selectMenu": "Выберите действие",
+          "channelMenu": "Выберите канал",
+          "delete": "Удалить конфигурацию",
+          "move": "Создатель может перемещать участников",
+          "permissions": "Создатель может управлять разрешениями",
+          "invisible": "Канал по умолчанию невидим",
+          "setup": "Настроить каналы и категории"
+        },
+        "creatorReply": {
+          "error": "Произошла ошибка при изменении канала.",
+          "add": "разрешено присоединиться к каналу",
+          "remove": "не разрешено присоединяться к каналу",
+          "transfer": "теперь является владельцем канала",
+          "claim": "теперь является владельцем канала",
+          "owner": "Вы не являетесь владельцем канала.",
+          "channel": "Вы не находитесь в временном канале. Пожалуйста, создайте голосовой канал.",
+          "owneralready": "Владелец все еще в голосовом канале.",
+          "user": "Неверный пользователь. Пожалуйста, проверьте информацию или попробуйте позже.",
+          "member": "Не удалось найти пользователя на сервере.",
+          "voice": "не находится в временном канале.",
+          "integer": "Пожалуйста, введите допустимый лимит.",
+          "limit": "Лимит участников временного голосового канала установлен на",
+          "string": "Пожалуйста, введите действительное имя.",
+          "name": "Имя временного голосового канала было установлено на",
+          "block": "Канал теперь заблокирован, больше никто не может присоединиться.",
+          "unblock": "Канал теперь разблокирован, любой может присоединиться.",
+          "private": "Канал теперь невидим, никто не может его увидеть.",
+          "public": "Канал теперь видим, все могут его видеть.",
+          "disconnect": "был отключен от канала"
+        }
+      },
+      "idLabel": "ИД",
+      "noneLabel": "Нет"
     },
     "ja": {
       "helpCategories": {
@@ -3808,7 +5042,132 @@
         "ManageEvents": "イベントを管理する",
         "ModerateMembers": "メンバーをモデレートする",
         "ViewGuildInsights": "サーバーインサイトを見る"
-      }
+      },
+      "panelAction": {
+        "BOT": "ボットの",
+        "MESSAGE": "メッセージの",
+        "ROLE": "役割の",
+        "CHANNEL": "チャンネルの",
+        "TARGET": "ターゲットの",
+        "ADD": "追加",
+        "REMOVE": "削除",
+        "CLONE": "クローン作成",
+        "RESTORE": "復元",
+        "DELETE": "削除",
+        "CREATE": "作成",
+        "KICK": "キック",
+        "BAN": "バン",
+        "UNBAN": "BAN解除",
+        "MOVE": "移動",
+        "UNMUTE": "ミュート解除",
+        "UNDEAFEN": "スピーカーミュート解除",
+        "TIMEOUT": "タイムアウト",
+        "UNTIMEOUT": "タイムアウトの解除",
+        "NONE": "なし",
+        "WEBHOOK": "ウェブフックの"
+      },
+      "panelEmbed": {
+        "settingName": "・設定",
+        "logsName": "・ログ",
+        "notConfigured": "未設定",
+        "channelNameMap": {
+          "antibot": "ボット追加",
+          "antiguildupdate": "ギルド更新",
+          "antiroleupdate": "ロール更新",
+          "antiroledelete": "ロール削除",
+          "antirolecreate": "ロール作成",
+          "antichannelupdate": "チャンネル更新",
+          "antichanneldelete": "チャンネル削除",
+          "antichannelcreate": "チャンネル作成",
+          "antithreaddelete": "スレッド削除",
+          "antithreadcreate": "スレッド作成",
+          "antitimeout": "タイムアウト",
+          "antikick": "キック",
+          "antiban": "バン",
+          "antiunban": "アンバン",
+          "antideco": "デコ",
+          "antimove": "ムーブ",
+          "antideafen": "ミュート",
+          "antimute": "ミュート",
+          "antiwebhookupdate": "ウェブフック更新",
+          "antiroleadd": "ロール追加",
+          "antiroleremove": "ロール削除",
+          "antilink": "リンク",
+          "antispam": "スパム",
+          "antiping": "ピング"
+        }
+      },
+      "panelComponents": {
+        "modulePlaceholder": "モジュールを選択してください",
+        "sanctionsPlaceholder": "制裁を選択してください",
+        "actionsPlaceholder": "アクションを選択してください",
+        "bypassPlaceholder": "認証されたユーザー",
+        "independentLabel": "独立",
+        "channelLabel": "チャンネル",
+        "includedLabel": "含まれる",
+        "automodLabel": "オートモッド",
+        "timeLabel": "インターバル",
+        "countLabel": "最大",
+        "ignoredLabel": "無視する"
+      },
+      "tempvocConfig": {
+        "title": "一時的なボイスチャンネル",
+        "description": "一時的なボイスチャンネルを管理できます。ボイスチャンネルの名前と、その作成時に所有者によって管理される作成に関連するすべての最小パラメーターを設定することができます。",
+        "fields": {
+          "style": "チャンネルの作成者はできます",
+          "role": "役割",
+          "parent": "カテゴリー",
+          "channel": "チャンネル",
+          "member": "メンバー",
+          "state": "状態",
+          "name": "チャンネル名",
+          "limit": "メンバー制限",
+          "prohibited": "禁止された",
+          "required": "必要",
+          "manage": "作成者は権限を管理できます",
+          "move": "作成者はメンバーを移動できます",
+          "invisible": "チャンネルはデフォルトで非表示です"
+        },
+        "style": {
+          "panel": "インタラクティブメニューで管理する",
+          "command": "プレフィックスを使用してコマンドで管理する"
+        },
+        "components": {
+          "add": "設定を追加",
+          "placeholder": "設定を選択",
+          "selectMenu": "アクションを選択",
+          "channelMenu": "チャンネルを選択",
+          "delete": "設定を削除",
+          "move": "作成者はメンバーを移動できます",
+          "permissions": "作成者は権限を管理できます",
+          "invisible": "チャンネルはデフォルトで非表示です",
+          "setup": "チャンネルとカテゴリーを設定する"
+        },
+        "creatorReply": {
+          "error": "チャンネルの変更中にエラーが発生しました。",
+          "add": "チャンネルに参加することが許可されています",
+          "remove": "チャンネルに参加することは許可されていません",
+          "transfer": "現在、チャンネルの所有者です",
+          "claim": "現在、チャンネルの所有者です",
+          "owner": "あなたはチャンネルの所有者ではありません。",
+          "channel": "一時的なチャンネルにいません。音声チャンネルを作成してください。",
+          "owneralready": "オーナーはまだボイスチャンネルにいます。",
+          "user": "無効なユーザーです。情報を確認するか、後で再試行してください。",
+          "member": "サーバー内でユーザーを見つけられませんでした。",
+          "voice": "一時的なチャンネルにはいません。",
+          "integer": "有効な制限を入力してください。",
+          "limit": "一時的なボイスチャンネルのメンバー制限が設定されました:",
+          "string": "有効な名前を入力してください。",
+          "name": "一時的なボイスチャンネルの名前が設定されました",
+          "block": "チャンネルはロックされました。これ以上誰も参加できません。",
+          "unblock": "チャンネルは現在ロック解除され、誰でも参加できます。",
+          "private": "チャンネルは現在非表示で、誰も見ることができません。",
+          "public": "チャンネルは現在表示され、誰でも見ることができます。",
+          "disconnect": "チャンネルから切断されました"
+        }
+      },
+      "idLabel": "ID",
+      "noneLabel": "なし"
     },
     "zh": {
       "helpCategories": {
@@ -3979,7 +5338,132 @@
         "ManageEvents": "管理活动",
         "ModerateMembers": "管理成员",
         "ViewGuildInsights": "查看服务器分析"
-      }
+      },
+      "panelAction": {
+        "BOT": "机器人的",
+        "MESSAGE": "消息的",
+        "ROLE": "角色的",
+        "CHANNEL": "频道的",
+        "TARGET": "目标的",
+        "ADD": "添加",
+        "REMOVE": "移除",
+        "CLONE": "克隆",
+        "RESTORE": "恢复",
+        "DELETE": "删除",
+        "CREATE": "创建",
+        "KICK": "踢出",
+        "BAN": "封禁",
+        "UNBAN": "解除封禁",
+        "MOVE": "移动",
+        "UNMUTE": "解除静音",
+        "UNDEAFEN": "解除禁听",
+        "TIMEOUT": "超时",
+        "UNTIMEOUT": "移除超时",
+        "NONE": "无",
+        "WEBHOOK": "webhook的"
+      },
+      "panelEmbed": {
+        "settingName": "・设置",
+        "logsName": "・日志",
+        "notConfigured": "未配置",
+        "channelNameMap": {
+          "antibot": "添加机器人",
+          "antiguildupdate": "公会更新",
+          "antiroleupdate": "角色更新",
+          "antiroledelete": "删除角色",
+          "antirolecreate": "创建角色",
+          "antichannelupdate": "频道更新",
+          "antichanneldelete": "删除频道",
+          "antichannelcreate": "创建频道",
+          "antithreaddelete": "删除线程",
+          "antithreadcreate": "创建线程",
+          "antitimeout": "超时",
+          "antikick": "踢出",
+          "antiban": "封禁",
+          "antiunban": "解除封禁",
+          "antideco": "下线",
+          "antimove": "移动",
+          "antideafen": "静音",
+          "antimute": "禁言",
+          "antiwebhookupdate": "更新WebHook",
+          "antiroleadd": "添加角色",
+          "antiroleremove": "移除角色",
+          "antilink": "链接",
+          "antispam": "垃圾邮件",
+          "antiping": "ping"
+        }
+      },
+      "panelComponents": {
+        "modulePlaceholder": "选择一个模块",
+        "sanctionsPlaceholder": "选择一个处罚",
+        "actionsPlaceholder": "选择一个操作",
+        "bypassPlaceholder": "授权的用户",
+        "independentLabel": "独立",
+        "channelLabel": "频道",
+        "includedLabel": "包含",
+        "automodLabel": "自动模式",
+        "timeLabel": "间隔",
+        "countLabel": "最大值",
+        "ignoredLabel": "忽略"
+      },
+      "tempvocConfig": {
+        "title": "临时语音频道",
+        "description": "您可以管理临时语音频道。可以设置语音频道的名称，以及与其创建或所有者在创建时进行管理的所有最小参数。",
+        "fields": {
+          "style": "频道的创建者可以",
+          "role": "角色",
+          "parent": "类别",
+          "channel": "频道",
+          "member": "成员",
+          "state": "状态",
+          "name": "频道名称",
+          "limit": "成员限制",
+          "prohibited": "禁止",
+          "required": "必需",
+          "manage": "创建者可以管理权限",
+          "move": "创建者可以移动成员",
+          "invisible": "频道默认不可见"
+        },
+        "style": {
+          "panel": "使用交互式菜单进行管理",
+          "command": "使用带前缀的命令进行管理"
+        },
+        "components": {
+          "add": "添加配置",
+          "placeholder": "选择一个配置",
+          "selectMenu": "选择一个操作",
+          "channelMenu": "选择一个频道",
+          "delete": "删除配置",
+          "move": "创建者可以移动成员",
+          "permissions": "创建者可以管理权限",
+          "invisible": "频道默认是不可见的",
+          "setup": "配置频道和类别"
+        },
+        "creatorReply": {
+          "error": "修改频道时发生错误。",
+          "add": "被允许加入频道",
+          "remove": "不允许加入频道",
+          "transfer": "现在是频道的所有者",
+          "claim": "现在是频道的所有者",
+          "owner": "您不是该频道的所有者。",
+          "channel": "您不在临时频道中。请创建一个语音频道。",
+          "owneralready": "所有者仍在语音频道中。",
+          "user": "无效的用户。请检查信息或稍后再试。",
+          "member": "无法在服务器中找到该用户。",
+          "voice": "不在临时频道。",
+          "integer": "请输入有效的限制。",
+          "limit": "临时语音频道的成员限制已设置为",
+          "string": "请输入有效的名称。",
+          "name": "临时语音频道的名称已设置为",
+          "block": "频道现在已锁定，其他人无法再加入。",
+          "unblock": "频道现在已解锁，任何人都可以加入。",
+          "private": "频道现在不可见，任何人都无法看到它。",
+          "public": "频道现在可见，任何人都可以看到它。",
+          "disconnect": "已从频道中断开"
+        }
+      },
+      "idLabel": "ID",
+      "noneLabel": "无"
     },
     "ar": {
       "helpCategories": {
@@ -4150,7 +5634,132 @@
         "ManageEvents": "إدارة الأحداث",
         "ModerateMembers": "مراقبة الأعضاء",
         "ViewGuildInsights": "عرض تحليلات الخادم"
-      }
+      },
+      "panelAction": {
+        "BOT": "للبوت",
+        "MESSAGE": "الرسالة/الرسائل",
+        "ROLE": "الدور/الأدوار",
+        "CHANNEL": "القناة/القنوات",
+        "TARGET": "للهدف",
+        "ADD": "إضافة",
+        "REMOVE": "إزالة",
+        "CLONE": "استنساخ",
+        "RESTORE": "استعادة",
+        "DELETE": "حذف",
+        "CREATE": "إنشاء",
+        "KICK": "طرد",
+        "BAN": "حظر",
+        "UNBAN": "إلغاء الحظر",
+        "MOVE": "نقل",
+        "UNMUTE": "إلغاء كتم الصوت",
+        "UNDEAFEN": "إلغاء الصمم",
+        "TIMEOUT": "إيقاف مؤقت",
+        "UNTIMEOUT": "إزالة التوقيت المؤقت",
+        "NONE": "لا شيء",
+        "WEBHOOK": "الويب هوك"
+      },
+      "panelEmbed": {
+        "settingName": "・الإعداد",
+        "logsName": "・السجلات",
+        "notConfigured": "غير مُكوَّن",
+        "channelNameMap": {
+          "antibot": "إضافة بوت",
+          "antiguildupdate": "تحديث الجيلد",
+          "antiroleupdate": "تحديث الدور",
+          "antiroledelete": "حذف الدور",
+          "antirolecreate": "إنشاء دور",
+          "antichannelupdate": "تحديث القناة",
+          "antichanneldelete": "حذف القناة",
+          "antichannelcreate": "إنشاء قناة",
+          "antithreaddelete": "حذف الموضوع",
+          "antithreadcreate": "إنشاء الموضوع",
+          "antitimeout": "مهلة",
+          "antikick": "طرد",
+          "antiban": "حظر",
+          "antiunban": "إلغاء الحظر",
+          "antideco": "فصل",
+          "antimove": "نقل",
+          "antideafen": "تخويف",
+          "antimute": "كتم",
+          "antiwebhookupdate": "تحديثWebhook",
+          "antiroleadd": "إضافة دور",
+          "antiroleremove": "إزالة دور",
+          "antilink": "رابط",
+          "antispam": "سبام",
+          "antiping": "بينغ"
+        }
+      },
+      "panelComponents": {
+        "modulePlaceholder": "حدد وحدة",
+        "sanctionsPlaceholder": "حدد عقوبة",
+        "actionsPlaceholder": "حدد إجراءً",
+        "bypassPlaceholder": "المستخدم(ين) المصرح لهم",
+        "independentLabel": "مستقل",
+        "channelLabel": "قناة",
+        "includedLabel": "مضمن",
+        "automodLabel": "أوتومود",
+        "timeLabel": "فترة",
+        "countLabel": "الحد الأقصى",
+        "ignoredLabel": "تجاهل"
+      },
+      "tempvocConfig": {
+        "title": "قنوات صوتية مؤقتة",
+        "description": "يمكنك إدارة قنوات الصوت المؤقتة. من الممكن تحديد اسم قناة الصوت وجميع المعلمات الأساسية المتعلقة بإنشائها أو إدارتها من قبل المالك عند إنشائها.",
+        "fields": {
+          "style": "يمكن لمنشئ القناة",
+          "role": "دور",
+          "parent": "فئة",
+          "channel": "قناة",
+          "member": "عضو(أعضاء)",
+          "state": "الحالة",
+          "name": "أسماء القنوات",
+          "limit": "حد الأعضاء",
+          "prohibited": "محظور",
+          "required": "مطلوب",
+          "manage": "المنشئ يمكنه إدارة الأذونات",
+          "move": "المنشئ يمكنه نقل الأعضاء",
+          "invisible": "القناة غير مرئية بشكل افتراضي"
+        },
+        "style": {
+          "panel": "إدارة باستخدام قائمة تفاعلية",
+          "command": "إدارة باستخدام أوامر مع بادئة"
+        },
+        "components": {
+          "add": "إضافة تكوين",
+          "placeholder": "حدد تكوينًا",
+          "selectMenu": "اختر إجراء",
+          "channelMenu": "اختر قناة",
+          "delete": "حذف الإعدادات",
+          "move": "يمكن للمبدع نقل الأعضاء",
+          "permissions": "المنشئ يمكنه إدارة الأذونات",
+          "invisible": "القناة غير مرئية بشكل افتراضي",
+          "setup": "تكوين القنوات والفئات"
+        },
+        "creatorReply": {
+          "error": "حدث خطأ أثناء تعديل القناة.",
+          "add": "مسموح له بالانضمام إلى القناة",
+          "remove": "غير مسموح له بالانضمام إلى القناة",
+          "transfer": "أصبح الآن مالك القناة",
+          "claim": "أصبح الآن مالك القناة",
+          "owner": "أنت لست مالك القناة.",
+          "channel": "أنت لست في قناة مؤقتة. يرجى إنشاء قناة صوتية.",
+          "owneralready": "المالك لا يزال في قناة الصوت.",
+          "user": "مستخدم غير صالح. يرجى التحقق من المعلومات أو المحاولة مرة أخرى لاحقاً.",
+          "member": "تعذر العثور على المستخدم في الخادم.",
+          "voice": "ليس في قناة مؤقتة.",
+          "integer": "يرجى إدخال حد صالح.",
+          "limit": "تم تعيين حد الأعضاء للقناة الصوتية المؤقتة إلى",
+          "string": "يرجى إدخال اسم صالح.",
+          "name": "تم تعيين اسم قناة الصوت المؤقت إلى",
+          "block": "تم قفل القناة الآن، لا يمكن لأحد الانضمام إليها بعد الآن.",
+          "unblock": "تم إلغاء قفل القناة الآن، يمكن للجميع الانضمام إليها.",
+          "private": "القناة الآن غير مرئية، لا أحد يمكنه رؤيتها.",
+          "public": "القناة الآن مرئية، يمكن للجميع رؤيتها.",
+          "disconnect": "تم فصله من القناة"
+        }
+      },
+      "idLabel": "المعرف",
+      "noneLabel": "لا شيء"
     }
   }
 }

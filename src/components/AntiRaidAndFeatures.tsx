@@ -6,18 +6,20 @@ import { LANGUAGES, LangCode, UiStrings } from '@/i18n/uiTranslations';
 export function AntiRaidAndFeatures({ lang, t }: { lang: LangCode; t: UiStrings }) {
   return (
     <>
-      <section id="antiraid" className="py-12 border-b border-white/10">
-        <h2 className="text-2xl font-bold text-white mb-2">{t.antiraidTitle}</h2>
-        <p className="text-slate-400 mb-6 max-w-3xl">{t.antiraidDesc}</p>
+      <section id="antiraid" className="py-12 border-b border-[var(--dc-border-subtle)]">
+        <h2 className="text-2xl font-bold text-[var(--dc-header-primary)] mb-2">
+          {t.antiraidTitle}
+        </h2>
+        <p className="text-dc-muted mb-6 max-w-3xl">{t.antiraidDesc}</p>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
           {botData.modules.map((mod) => (
             <div
               key={mod.id}
-              className="rounded-xl border border-white/10 bg-uwu-card p-3.5 hover:border-uwu-gold/40 transition"
+              className="rounded-lg border border-[var(--dc-border-subtle)] bg-dc-surface p-3.5 hover:border-dc-blurple/60 transition"
             >
-              <div className="font-mono text-xs font-bold text-uwu-gold mb-1">{mod.id}</div>
-              <div className="text-xs text-slate-300">
+              <div className="font-mono text-xs font-bold text-dc-blurpleSoft mb-1">{mod.id}</div>
+              <div className="text-xs text-dc-text">
                 {(mod.labels as Record<string, string>)[lang] || mod.labels.en}
               </div>
             </div>
@@ -25,31 +27,37 @@ export function AntiRaidAndFeatures({ lang, t }: { lang: LangCode; t: UiStrings 
         </div>
       </section>
 
-      <section id="tempvoice" className="py-12 border-b border-white/10">
-        <h2 className="text-2xl font-bold text-white mb-2">{t.tempvoiceTitle}</h2>
-        <p className="text-slate-400 mb-6 max-w-3xl">{t.tempvoiceDesc}</p>
+      <section id="tempvoice" className="py-12 border-b border-[var(--dc-border-subtle)]">
+        <h2 className="text-2xl font-bold text-[var(--dc-header-primary)] mb-2">
+          {t.tempvoiceTitle}
+        </h2>
+        <p className="text-dc-muted mb-6 max-w-3xl">{t.tempvoiceDesc}</p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <div className="rounded-xl border border-white/10 bg-uwu-card p-5">
-            <h3 className="font-semibold text-white mb-3">{t.channelControls}</h3>
+          <div className="rounded-lg border border-[var(--dc-border-subtle)] bg-dc-surface p-5">
+            <h3 className="font-semibold text-[var(--dc-header-primary)] mb-3">
+              {t.channelControls}
+            </h3>
             <div className="flex flex-wrap gap-2">
               {botData.tempVoice.channel.map((ctrl) => (
                 <span
                   key={ctrl}
-                  className="rounded-lg border border-white/10 bg-uwu-surface px-3 py-1 font-mono text-xs text-amber-200"
+                  className="rounded border border-[var(--dc-border-subtle)] bg-dc-lowest px-3 py-1 font-mono text-xs text-dc-blurpleSoft"
                 >
                   {ctrl}
                 </span>
               ))}
             </div>
           </div>
-          <div className="rounded-xl border border-white/10 bg-uwu-card p-5">
-            <h3 className="font-semibold text-white mb-3">{t.userControls}</h3>
+          <div className="rounded-lg border border-[var(--dc-border-subtle)] bg-dc-surface p-5">
+            <h3 className="font-semibold text-[var(--dc-header-primary)] mb-3">
+              {t.userControls}
+            </h3>
             <div className="flex flex-wrap gap-2">
               {botData.tempVoice.user.map((ctrl) => (
                 <span
                   key={ctrl}
-                  className="rounded-lg border border-white/10 bg-uwu-surface px-3 py-1 font-mono text-xs text-amber-200"
+                  className="rounded border border-[var(--dc-border-subtle)] bg-dc-lowest px-3 py-1 font-mono text-xs text-dc-blurpleSoft"
                 >
                   {ctrl}
                 </span>
@@ -59,11 +67,13 @@ export function AntiRaidAndFeatures({ lang, t }: { lang: LangCode; t: UiStrings 
         </div>
       </section>
 
-      <section id="architecture" className="py-12 border-b border-white/10">
-        <h2 className="text-2xl font-bold text-white mb-2">{t.archTitle}</h2>
-        <p className="text-slate-400 mb-4 max-w-2xl">{t.archDesc}</p>
-        <div className="rounded-xl border border-white/10 bg-[#080a0f] p-4 overflow-x-auto">
-          <pre className="font-mono text-xs text-slate-200 leading-relaxed">
+      <section id="architecture" className="py-12 border-b border-[var(--dc-border-subtle)]">
+        <h2 className="text-2xl font-bold text-[var(--dc-header-primary)] mb-2">
+          {t.archTitle}
+        </h2>
+        <p className="text-dc-muted mb-4 max-w-2xl">{t.archDesc}</p>
+        <div className="rounded-lg border border-[var(--dc-border-subtle)] bg-dc-lowest p-4 overflow-x-auto">
+          <pre className="font-mono text-xs text-dc-text leading-relaxed">
             <code>{`UwUhq-Public/
 ├── index.js                 # Entry point: .env, DatabaseService, BotClient, CommandRegistry
 ├── assets/
@@ -86,13 +96,15 @@ export function AntiRaidAndFeatures({ lang, t }: { lang: LangCode; t: UiStrings 
       </section>
 
       <section id="localization" className="py-12">
-        <h2 className="text-2xl font-bold text-white mb-2">{t.i18nTitle}</h2>
-        <p className="text-slate-400 mb-5 max-w-2xl">{t.i18nDesc}</p>
+        <h2 className="text-2xl font-bold text-[var(--dc-header-primary)] mb-2">
+          {t.i18nTitle}
+        </h2>
+        <p className="text-dc-muted mb-5 max-w-2xl">{t.i18nDesc}</p>
         <div className="flex flex-wrap gap-2">
           {LANGUAGES.map((item) => (
             <span
               key={item.code}
-              className="rounded-lg border border-white/10 bg-uwu-card px-3 py-1.5 text-sm font-medium text-slate-200"
+              className="rounded border border-[var(--dc-border-subtle)] bg-dc-surface px-3 py-1.5 text-sm font-medium text-dc-text"
             >
               {item.flag} {item.label} ({item.code.toUpperCase()})
             </span>
