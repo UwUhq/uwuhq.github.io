@@ -32,7 +32,7 @@ const config = {
       fontFamily: {
         sans: [
           '"gg sans"',
-          'var(--font-noto)',
+          '"Noto Sans"',
           'Whitney',
           '"Helvetica Neue"',
           'Helvetica',
@@ -40,7 +40,7 @@ const config = {
           'sans-serif',
         ],
         mono: [
-          'var(--font-mono)',
+          '"JetBrains Mono"',
           'Consolas',
           '"Andale Mono"',
           '"Courier New"',

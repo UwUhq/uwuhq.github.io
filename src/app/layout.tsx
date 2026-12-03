@@ -1,20 +1,16 @@
 import type { Metadata } from 'next';
-import { Noto_Sans, JetBrains_Mono } from 'next/font/google';
+import '@fontsource/noto-sans/400.css';
+import '@fontsource/noto-sans/500.css';
+import '@fontsource/noto-sans/600.css';
+import '@fontsource/noto-sans/700.css';
+import '@fontsource/noto-sans/800.css';
+import '@fontsource/jetbrains-mono/400.css';
+import '@fontsource/jetbrains-mono/500.css';
+import '@fontsource/jetbrains-mono/600.css';
+import '@fontsource/jetbrains-mono/700.css';
 import './globals.css';
 import { DocsProvider } from '@/context/DocsContext';
 import { DocsShell } from '@/components/DocsShell';
-
-const notoSans = Noto_Sans({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700', '800'],
-  variable: '--font-noto',
-});
-
-const jetbrains = JetBrains_Mono({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
-  variable: '--font-mono',
-});
 
 export const metadata: Metadata = {
   title: {
@@ -30,7 +26,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${notoSans.variable} ${jetbrains.variable}`}>
+    <html lang="en">
       <body className="antialiased">
         <DocsProvider>
           <DocsShell>{children}</DocsShell>
