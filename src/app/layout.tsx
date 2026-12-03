@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import { Noto_Sans, JetBrains_Mono } from 'next/font/google';
 import './globals.css';
+import { DocsProvider } from '@/context/DocsContext';
+import { DocsShell } from '@/components/DocsShell';
 
 const notoSans = Noto_Sans({
   subsets: ['latin'],
@@ -15,7 +17,10 @@ const jetbrains = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'UwUhq Public — Documentation',
+  title: {
+    default: 'UwUhq Public — Documentation',
+    template: '%s — UwUhq Public',
+  },
   description:
     'Official documentation for UwUhq Public: open-source Discord bot for server management, anti-raid security, moderation, and temporary voice channels.',
   icons: {
@@ -26,7 +31,11 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${notoSans.variable} ${jetbrains.variable}`}>
-      <body className="antialiased">{children}</body>
+      <body className="antialiased">
+        <DocsProvider>
+          <DocsShell>{children}</DocsShell>
+        </DocsProvider>
+      </body>
     </html>
   );
 }

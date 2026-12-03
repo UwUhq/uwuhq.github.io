@@ -2,16 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import botData from '@/data/botData.json';
-import { LangCode, UiStrings } from '@/i18n/uiTranslations';
-
-export type DiscordThemeMode = 'onyx' | 'ash';
-
-interface DiscordPreviewsProps {
-  lang: LangCode;
-  t: UiStrings;
-  discordTheme: DiscordThemeMode;
-  onThemeChange: (mode: DiscordThemeMode) => void;
-}
+import { useDocs } from '@/context/DocsContext';
 
 interface SelectOption {
   value: string;
@@ -237,7 +228,8 @@ function CssLine({ label, value }: { label: string; value: string }) {
   );
 }
 
-export function DiscordPreviews({ lang, t, discordTheme, onThemeChange }: DiscordPreviewsProps) {
+export function DiscordPreviews() {
+  const { lang, t, discordTheme, setDiscordTheme } = useDocs();
   const [activeTab, setActiveTab] = useState<'panel' | 'help' | 'tempvoc'>('panel');
 
   // /panel interactive state
@@ -356,19 +348,19 @@ export function DiscordPreviews({ lang, t, discordTheme, onThemeChange }: Discor
     activeTab === 'panel' ? 'anti-raid' : activeTab === 'help' ? 'commands' : 'temp-voice';
 
   return (
-    <section id="previews" className="py-12 border-b border-[var(--dc-border-subtle)]">
+    <section>
       <div className="flex flex-wrap items-end justify-between gap-4 mb-5">
         <div>
-          <h2 className="text-2xl font-bold text-[var(--dc-header-primary)] mb-1.5">
+          <h1 className="text-3xl font-extrabold text-[var(--dc-header-primary)] mb-1.5">
             {t.previewsTitle}
-          </h2>
+          </h1>
           <p className="text-dc-muted text-sm max-w-2xl">{t.previewsDesc}</p>
         </div>
 
         <div className="inline-flex items-center rounded-lg border border-[var(--dc-border-subtle)] bg-dc-lowest p-1 text-xs">
           <button
             type="button"
-            onClick={() => onThemeChange('onyx')}
+            onClick={() => setDiscordTheme('onyx')}
             className={`rounded-md px-3 py-1 font-medium transition ${
               discordTheme === 'onyx'
                 ? 'bg-dc-blurple text-white'
@@ -379,7 +371,7 @@ export function DiscordPreviews({ lang, t, discordTheme, onThemeChange }: Discor
           </button>
           <button
             type="button"
-            onClick={() => onThemeChange('ash')}
+            onClick={() => setDiscordTheme('ash')}
             className={`rounded-md px-3 py-1 font-medium transition ${
               discordTheme === 'ash'
                 ? 'bg-dc-blurple text-white'

@@ -1,9 +1,12 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
+import Link from 'next/link';
+import { usePathname, useRouter } from 'next/navigation';
 import { ExternalLink, Globe, Menu, Search } from 'lucide-react';
 import { LANGUAGES, LangCode, UiStrings } from '@/i18n/uiTranslations';
-import type { DiscordThemeMode } from './DiscordPreviews';
+import { normalizePathname } from '@/config/routes';
+import type { DiscordThemeMode } from '@/context/DocsContext';
 
 interface NavbarProps {
   lang: LangCode;
@@ -27,6 +30,8 @@ export function Navbar({
   t,
 }: NavbarProps) {
   const inputRef = useRef<HTMLInputElement>(null);
+  const router = useRouter();
+  const pathname = normalizePathname(usePathname());
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
@@ -50,13 +55,13 @@ export function Navbar({
         >
           <Menu className="w-5 h-5" />
         </button>
-        <a href="#overview" className="flex items-center gap-2.5 font-bold text-base text-[var(--dc-header-primary)]">
+        <Link href="/" className="flex items-center gap-2.5 font-bold text-base text-[var(--dc-header-primary)]">
           <img src="/images/bot-avatar.png" alt="UwUhq" className="w-8 h-8 rounded-full" />
           <span>UwUhq</span>
           <span className="hidden sm:inline-flex items-center rounded bg-dc-blurple/20 text-dc-blurpleSoft px-2 py-0.5 text-[11px] font-semibold">
             DOCS
           </span>
-        </a>
+        </Link>
       </div>
 
       <div className="hidden md:flex flex-1 max-w-md relative items-center">
@@ -66,9 +71,10 @@ export function Navbar({
           type="search"
           value={searchQuery}
           onChange={(e) => {
-            onSearchChange(e.target.value);
-            if (e.target.value.trim()) {
-              document.getElementById('commands')?.scrollIntoView({ behavior: 'smooth' });
+            const val = e.target.value;
+            onSearchChange(val);
+            if (val.trim() && pathname !== '/commands') {
+              router.push('/commands/');
             }
           }}
           placeholder={t.searchPlaceholder}

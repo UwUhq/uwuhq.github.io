@@ -1,5 +1,8 @@
 'use client';
 
+import Link from 'next/link';
+import { usePathname } from 'next/navigation';
+import { DOC_ROUTES, normalizePathname } from '@/config/routes';
 import { UiStrings } from '@/i18n/uiTranslations';
 
 interface SidebarProps {
@@ -8,10 +11,12 @@ interface SidebarProps {
   onClose: () => void;
 }
 
-function SidebarHashIcon() {
+function SidebarHashIcon({ active }: { active: boolean }) {
   return (
     <svg
-      className="w-4 h-4 text-dc-muted shrink-0 group-hover:text-dc-text"
+      className={`w-4 h-4 shrink-0 transition-colors ${
+        active ? 'text-[var(--dc-header-primary)]' : 'text-dc-muted group-hover:text-dc-text'
+      }`}
       viewBox="0 0 24 24"
       xmlns="http://www.w3.org/2000/svg"
     >
@@ -26,31 +31,12 @@ function SidebarHashIcon() {
 }
 
 export function Sidebar({ t, isOpen, onClose }: SidebarProps) {
-  const groups = [
-    {
-      title: t.sidebarGettingStarted,
-      links: [
-        { href: '#overview', label: t.sidebarOverview },
-        { href: '#installation', label: t.sidebarInstall },
-        { href: '#emojis', label: t.sidebarEmojis, badge: '67' },
-      ],
-    },
-    {
-      title: t.sidebarFeatures,
-      links: [
-        { href: '#previews', label: t.sidebarPreviews, badge: 'LIVE' },
-        { href: '#commands', label: t.sidebarCommands, badge: '59' },
-        { href: '#antiraid', label: t.sidebarAntiraid, badge: '26' },
-        { href: '#tempvoice', label: t.sidebarTempvoice, badge: '12' },
-      ],
-    },
-    {
-      title: t.sidebarDevelopers,
-      links: [
-        { href: '#architecture', label: t.sidebarArch },
-        { href: '#localization', label: t.sidebarI18n, badge: 'i18n' },
-      ],
-    },
+  const currentPath = normalizePathname(usePathname());
+
+  const groups: { title: string; key: 'start' | 'features' | 'dev' }[] = [
+    { title: t.sidebarGettingStarted, key: 'start' },
+    { title: t.sidebarFeatures, key: 'features' },
+    { title: t.sidebarDevelopers, key: 'dev' },
   ];
 
   return (
@@ -67,39 +53,52 @@ export function Sidebar({ t, isOpen, onClose }: SidebarProps) {
         }`}
       >
         <div className="px-3 py-5 overflow-y-auto">
-          {groups.map((group) => (
-            <div key={group.title} className="mb-5">
-              <div className="px-2 pb-1.5 text-[11px] font-bold uppercase tracking-wider text-dc-muted">
-                {group.title}
-              </div>
-              <div className="space-y-0.5">
-                {group.links.map((link) => (
-                  <a
-                    key={link.href}
-                    href={link.href}
-                    onClick={onClose}
-                    className="group flex items-center justify-between rounded px-2 py-1.5 text-[15px] font-medium text-dc-muted hover:bg-[var(--dc-mod-hover)] hover:text-[var(--dc-header-primary)] transition"
-                  >
-                    <span className="flex items-center gap-2 min-w-0">
-                      <SidebarHashIcon />
-                      <span className="truncate">{link.label}</span>
-                    </span>
-                    {link.badge && (
-                      <span
-                        className={`rounded px-1.5 py-0.5 text-[10px] font-bold leading-none ${
-                          link.badge === 'LIVE'
-                            ? 'bg-dc-blurple text-white'
-                            : 'bg-dc-lowest text-dc-muted'
+          {groups.map((group) => {
+            const links = DOC_ROUTES.filter((r) => r.group === group.key);
+            return (
+              <div key={group.key} className="mb-5">
+                <div className="px-2 pb-1.5 text-[11px] font-bold uppercase tracking-wider text-dc-muted">
+                  {group.title}
+                </div>
+                <div className="space-y-0.5">
+                  {links.map((link) => {
+                    const active = currentPath === link.href;
+                    return (
+                      <Link
+                        key={link.href}
+                        href={link.href}
+                        onClick={onClose}
+                        aria-current={active ? 'page' : undefined}
+                        className={`group flex items-center justify-between rounded px-2 py-1.5 text-[15px] transition ${
+                          active
+                            ? 'bg-[var(--dc-mod-hover)] text-[var(--dc-header-primary)] font-semibold'
+                            : 'font-medium text-dc-muted hover:bg-[var(--dc-mod-hover)] hover:text-[var(--dc-header-primary)]'
                         }`}
                       >
-                        {link.badge}
-                      </span>
-                    )}
-                  </a>
-                ))}
+                        <span className="flex items-center gap-2 min-w-0">
+                          <SidebarHashIcon active={active} />
+                          <span className="truncate">{t[link.labelKey]}</span>
+                        </span>
+                        {link.badge && (
+                          <span
+                            className={`rounded px-1.5 py-0.5 text-[10px] font-bold leading-none ${
+                              link.badge === 'LIVE'
+                                ? 'bg-dc-blurple text-white'
+                                : active
+                                  ? 'bg-dc-blurple/25 text-dc-blurpleSoft'
+                                  : 'bg-dc-lowest text-dc-muted'
+                            }`}
+                          >
+                            {link.badge}
+                          </span>
+                        )}
+                      </Link>
+                    );
+                  })}
+                </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
 
         {/* Discord-style User / Bot Panel */}

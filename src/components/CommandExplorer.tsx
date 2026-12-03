@@ -2,16 +2,10 @@
 
 import { useState } from 'react';
 import botData from '@/data/botData.json';
-import { LangCode, UiStrings } from '@/i18n/uiTranslations';
+import { useDocs } from '@/context/DocsContext';
 
-interface CommandExplorerProps {
-  lang: LangCode;
-  searchQuery: string;
-  onSearchChange: (q: string) => void;
-  t: UiStrings;
-}
-
-export function CommandExplorer({ lang, searchQuery, onSearchChange, t }: CommandExplorerProps) {
+export function CommandExplorer() {
+  const { lang, searchQuery, setSearchQuery, t } = useDocs();
   const [category, setCategory] = useState<string>('all');
 
   const q = searchQuery.trim().toLowerCase();
@@ -41,12 +35,12 @@ export function CommandExplorer({ lang, searchQuery, onSearchChange, t }: Comman
   ];
 
   return (
-    <section id="commands" className="py-12 border-b border-[var(--dc-border-subtle)]">
+    <section>
       <div className="flex flex-wrap items-end justify-between gap-4 mb-5">
         <div>
-          <h2 className="text-2xl font-bold text-[var(--dc-header-primary)] mb-1.5">
+          <h1 className="text-3xl font-extrabold text-[var(--dc-header-primary)] mb-1.5">
             {t.commandsTitle}
-          </h2>
+          </h1>
           <p className="text-dc-muted text-sm">{t.commandsDesc}</p>
         </div>
         <span className="rounded bg-dc-blurple/20 px-3 py-1 text-xs font-bold text-dc-blurpleSoft">
@@ -75,7 +69,7 @@ export function CommandExplorer({ lang, searchQuery, onSearchChange, t }: Comman
         <input
           type="search"
           value={searchQuery}
-          onChange={(e) => onSearchChange(e.target.value)}
+          onChange={(e) => setSearchQuery(e.target.value)}
           placeholder={t.filterPlaceholder}
           className="w-full sm:w-64 rounded border border-[var(--dc-border-subtle)] bg-dc-lowest px-3 py-1.5 text-sm text-[var(--dc-header-primary)] placeholder:text-dc-muted focus:outline-none focus:border-dc-blurple"
         />
