@@ -1,0 +1,4156 @@
+{
+  "commands": [
+    {
+      "name": "adminrole",
+      "category": "utility",
+      "descriptions": {
+        "en": "Allows you to display all administrator roles of the server",
+        "fr": "Permet d'afficher tous les rôles administrateur du serveur",
+        "es": "Permite mostrar todos los roles de administrador del servidor",
+        "de": "Ermöglicht das Anzeigen aller Administratorrollen des Servers",
+        "it": "Consente di visualizzare tutti i ruoli di amministratore del server",
+        "pt": "Permite exibir todos os papéis de administrador do servidor",
+        "ru": "Позволяет отображать все роли администратора сервера",
+        "ja": "サーバーのすべての管理者ロールを表示することができます",
+        "zh": "允许显示服务器的所有管理员角色",
+        "ar": "يتيح لك عرض جميع أدوار المسؤول في الخادم"
+      },
+      "usage": "adminrole",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks",
+        "UseExternalEmojis"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": false,
+      "options": []
+    },
+    {
+      "name": "alladmin",
+      "category": "utility",
+      "descriptions": {
+        "en": "Allows you to display all members (excluding bots) with the server administrator permission",
+        "fr": "Permet d'afficher tous les membres (hors bots) disposant de la permission administrateur du serveur",
+        "es": "Permite mostrar todos los miembros (excluyendo los bots) con el permiso de administrador del servidor",
+        "de": "Ermöglicht das Anzeigen aller Mitglieder (außer Bots) mit der Administratorberechtigung des Servers",
+        "it": "Consente di visualizzare tutti i membri (esclusi i bot) con il permesso di amministratore del server",
+        "pt": "Permite exibir todos os membros (exceto bots) com permissão de administrador no servidor",
+        "ru": "Позволяет отображать всех участников (кроме ботов), имеющих разрешение администратора сервера",
+        "ja": "サーバーの管理者権限を持つすべてのメンバー（ボットを除く）を表示します",
+        "zh": "允许显示所有具有服务器管理员权限的成员（不包括机器人）",
+        "ar": "يتيح لك عرض جميع الأعضاء (باستثناء الروبوتات) الذين لديهم إذن المسؤول في الخادم"
+      },
+      "usage": "alladmin",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks",
+        "UseExternalEmojis"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": false,
+      "options": []
+    },
+    {
+      "name": "allbot",
+      "category": "utility",
+      "descriptions": {
+        "en": "Displays all bots on the server",
+        "fr": "Permet d'afficher tous les bots du serveur",
+        "es": "Muestra todos los bots en el servidor",
+        "de": "Zeigt alle Bots auf dem Server an",
+        "it": "Mostra tutti i bot sul server",
+        "pt": "Exibe todos os bots no servidor",
+        "ru": "Отображает всех ботов на сервере",
+        "ja": "サーバー上のすべてのボットを表示します",
+        "zh": "显示服务器上的所有机器人",
+        "ar": "يعرض جميع البوتات على الخادم"
+      },
+      "usage": "allbot",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks",
+        "UseExternalEmojis"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": false,
+      "options": []
+    },
+    {
+      "name": "avatar",
+      "category": "utility",
+      "descriptions": {
+        "en": "Displays a user's avatar",
+        "fr": "Permet d'afficher l'avatar d'un utilisateur",
+        "es": "Muestra el avatar de un usuario",
+        "de": "Zeigt das Avatar eines Benutzers an",
+        "it": "Mostra l'avatar di un utente",
+        "pt": "Exibe o avatar de um usuário",
+        "ru": "Отображает аватар пользователя",
+        "ja": "ユーザーのアバターを表示する",
+        "zh": "显示用户的头像",
+        "ar": "يعرض صورة المستخدم الرمزية"
+      },
+      "usage": "avatar [user]",
+      "aliases": [
+        "pic",
+        "av",
+        "pp"
+      ],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks"
+      ],
+      "perm": [
+        "public",
+        "ownerlist"
+      ],
+      "context": true,
+      "dm": false,
+      "options": [
+        {
+          "name": "user",
+          "required": false,
+          "type": 6
+        }
+      ]
+    },
+    {
+      "name": "banner",
+      "category": "utility",
+      "descriptions": {
+        "en": "Displays a user's banner",
+        "fr": "Permet d'afficher la bannière d'un utilisateur",
+        "es": "Muestra el banner de un usuario",
+        "de": "Zeigt das Banner eines Benutzers an",
+        "it": "Mostra il banner di un utente",
+        "pt": "Exibe o banner de um usuário",
+        "ru": "Отображает баннер пользователя",
+        "ja": "ユーザーのバナーを表示する",
+        "zh": "显示用户的横幅",
+        "ar": "يعرض لافتة المستخدم"
+      },
+      "usage": "banner [user]",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks"
+      ],
+      "perm": [
+        "public",
+        "ownerlist"
+      ],
+      "context": true,
+      "dm": false,
+      "options": [
+        {
+          "name": "user",
+          "required": false,
+          "type": 6
+        }
+      ]
+    },
+    {
+      "name": "booster",
+      "category": "utility",
+      "descriptions": {
+        "en": "Allows you to display all members boosting the server",
+        "fr": "Permet d'afficher tous les membres boostant le serveur",
+        "es": "Permite mostrar todos los miembros que están potenciando el servidor",
+        "de": "Ermöglicht das Anzeigen aller Mitglieder, die den Server boosten",
+        "it": "Consente di visualizzare tutti i membri che potenziano il server",
+        "pt": "Permite exibir todos os membros que estão impulsionando o servidor",
+        "ru": "Позволяет отображать всех участников, которые поддерживают сервер",
+        "ja": "サーバーをブーストしているすべてのメンバーを表示します",
+        "zh": "允许显示所有支持服务器的成员",
+        "ar": "يتيح لك عرض جميع الأعضاء الذين يعززون الخادم"
+      },
+      "usage": "booster",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks",
+        "UseExternalEmojis"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": false,
+      "options": []
+    },
+    {
+      "name": "botadmin",
+      "category": "utility",
+      "descriptions": {
+        "en": "Allows you to display all bots with administrator permissions on the server",
+        "fr": "Permet d'afficher tous les bots disposant de la permission administrateur du serveur",
+        "es": "Permite mostrar todos los bots con permisos de administrador en el servidor",
+        "de": "Ermöglicht das Anzeigen aller Bots mit Administratorrechten auf dem Server",
+        "it": "Consente di visualizzare tutti i bot con permessi di amministratore nel server",
+        "pt": "Permite exibir todos os bots com permissões de administrador no servidor",
+        "ru": "Позволяет отображать всех ботов с правами администратора на сервере",
+        "ja": "サーバーで管理者権限を持つすべてのボットを表示できます",
+        "zh": "允许显示所有具有管理员权限的机器人",
+        "ar": "يسمح بعرض جميع الروبوتات التي تمتلك صلاحيات المسؤول على الخادم"
+      },
+      "usage": "botadmin",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks",
+        "UseExternalEmojis"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": false,
+      "options": []
+    },
+    {
+      "name": "calc",
+      "category": "utility",
+      "descriptions": {
+        "en": "Allows solving calculations or equations",
+        "fr": "Permet de résoudre des calculs ou des équations",
+        "es": "Permite resolver cálculos o ecuaciones",
+        "de": "Ermöglicht das Lösen von Berechnungen oder Gleichungen",
+        "it": "Permette di risolvere calcoli o equazioni",
+        "pt": "Permite resolver cálculos ou equações",
+        "ru": "Позволяет решать вычисления или уравнения",
+        "ja": "計算や方程式を解くことができます",
+        "zh": "允许解决计算或方程",
+        "ar": "يسمح بحل العمليات الحسابية أو المعادلات"
+      },
+      "usage": "calcul",
+      "aliases": [
+        "calcul"
+      ],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": false,
+      "options": []
+    },
+    {
+      "name": "channel",
+      "category": "utility",
+      "descriptions": {
+        "en": "Displays information about a channel",
+        "fr": "Permet d'afficher les informations d'un salon",
+        "es": "Muestra información sobre un canal",
+        "de": "Zeigt Informationen zu einem Kanal an",
+        "it": "Mostra informazioni su un canale",
+        "pt": "Exibe informações sobre um canal",
+        "ru": "Отображает информацию о канале",
+        "ja": "チャンネルの情報を表示",
+        "zh": "显示有关频道的信息",
+        "ar": "يعرض معلومات حول قناة"
+      },
+      "usage": "channel [channel]",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": false,
+      "options": [
+        {
+          "name": "channel",
+          "required": false,
+          "type": 7
+        }
+      ]
+    },
+    {
+      "name": "emoji",
+      "category": "utility",
+      "descriptions": {
+        "en": "Displays information about an emoji",
+        "fr": "Permet d'afficher les informations d'un émoji",
+        "es": "Muestra información sobre un emoji",
+        "de": "Zeigt Informationen über ein Emoji an",
+        "it": "Mostra informazioni su un'emoji",
+        "pt": "Exibe informações sobre um emoji",
+        "ru": "Отображает информацию об эмодзи",
+        "ja": "絵文字の情報を表示します",
+        "zh": "显示有关表情符号的信息",
+        "ar": "يعرض معلومات عن رمز تعبيري"
+      },
+      "usage": "emoji [emoji]",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks"
+      ],
+      "perm": [
+        "public",
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": false,
+      "options": [
+        {
+          "name": "emoji",
+          "required": true,
+          "type": 3
+        }
+      ]
+    },
+    {
+      "name": "help",
+      "category": "utility",
+      "descriptions": {
+        "en": "Display the list of available bot commands",
+        "fr": "Display the list of available bot commands",
+        "es": "Display the list of available bot commands",
+        "de": "Display the list of available bot commands",
+        "it": "Display the list of available bot commands",
+        "pt": "Display the list of available bot commands",
+        "ru": "Display the list of available bot commands",
+        "ja": "Display the list of available bot commands",
+        "zh": "Display the list of available bot commands",
+        "ar": "Display the list of available bot commands"
+      },
+      "usage": "help",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks"
+      ],
+      "perm": [
+        "public",
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": true,
+      "options": []
+    },
+    {
+      "name": "invite",
+      "category": "utility",
+      "descriptions": {
+        "en": "Allows you to display the information of an invitation",
+        "fr": "Permet d'afficher les informations d'une invitation",
+        "es": "Permite mostrar la información de una invitación",
+        "de": "Ermöglicht das Anzeigen von Einladungsinformationen",
+        "it": "Consente di visualizzare le informazioni di un invito",
+        "pt": "Permite exibir as informações de um convite",
+        "ru": "Позволяет отображать информацию о приглашении",
+        "ja": "招待情報を表示できます",
+        "zh": "允许显示邀请信息",
+        "ar": "يسمح بعرض معلومات الدعوة"
+      },
+      "usage": "invite [invitation]",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": false,
+      "options": [
+        {
+          "name": "invit",
+          "required": true,
+          "type": 3
+        }
+      ]
+    },
+    {
+      "name": "ping",
+      "category": "utility",
+      "descriptions": {
+        "en": "Displays the latency of the API and the bot",
+        "fr": "Permet d'afficher la latence de l'API et du bot",
+        "es": "Muestra la latencia de la API y el bot",
+        "de": "Zeigt die Latenz der API und des Bots an",
+        "it": "Mostra la latenza dell'API e del bot",
+        "pt": "Exibe a latência da API e do bot",
+        "ru": "Отображает задержку API и бота",
+        "ja": "APIとボットのレイテンシを表示します",
+        "zh": "显示API和机器人的延迟",
+        "ar": "يعرض تأخير واجهة برمجة التطبيقات (API) والروبوت"
+      },
+      "usage": "ping",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": true,
+      "dm": false,
+      "options": []
+    },
+    {
+      "name": "role",
+      "category": "utility",
+      "descriptions": {
+        "en": "Allows you to display the information of a role",
+        "fr": "Permet d'afficher les informations d'un rôle",
+        "es": "Permite mostrar la información de un rol",
+        "de": "Ermöglicht das Anzeigen von Rollendaten",
+        "it": "Consente di visualizzare le informazioni di un ruolo",
+        "pt": "Permite exibir as informações de um papel",
+        "ru": "Позволяет отображать информацию о роли",
+        "ja": "ロールの情報を表示できます",
+        "zh": "允许显示角色信息",
+        "ar": "يسمح بعرض معلومات دور"
+      },
+      "usage": "role [role]",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": false,
+      "options": [
+        {
+          "name": "role",
+          "required": true,
+          "type": 8
+        }
+      ]
+    },
+    {
+      "name": "serverbanner",
+      "category": "utility",
+      "descriptions": {
+        "en": "Displays the server's banner",
+        "fr": "Permet d'afficher la bannière du serveur",
+        "es": "Muestra el banner del servidor",
+        "de": "Zeigt das Server-Banner an",
+        "it": "Mostra il banner del server",
+        "pt": "Exibe o banner do servidor",
+        "ru": "Отображает баннер сервера",
+        "ja": "サーバーのバナーを表示する",
+        "zh": "显示服务器的横幅",
+        "ar": "يعرض لافتة الخادم"
+      },
+      "usage": "serverbanner",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks"
+      ],
+      "perm": [
+        "public",
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": false,
+      "options": []
+    },
+    {
+      "name": "servericon",
+      "category": "utility",
+      "descriptions": {
+        "en": "Allows you to display the server icon",
+        "fr": "Permet d'afficher l'icône du serveur",
+        "es": "Permite mostrar el ícono del servidor",
+        "de": "Ermöglicht die Anzeige des Server-Symbols",
+        "it": "Consente di visualizzare l'icona del server",
+        "pt": "Permite exibir o ícone do servidor",
+        "ru": "Позволяет отображать значок сервера",
+        "ja": "サーバーアイコンを表示できます",
+        "zh": "允许显示服务器图标",
+        "ar": "يسمح لك بعرض أيقونة الخادم"
+      },
+      "usage": "servericon",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks"
+      ],
+      "perm": [
+        "public",
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": false,
+      "options": []
+    },
+    {
+      "name": "user",
+      "category": "utility",
+      "descriptions": {
+        "en": "Allows you to display user information",
+        "fr": "Permet d'afficher les informations d'un utilisateur",
+        "es": "Permite mostrar la información del usuario",
+        "de": "Ermöglicht das Anzeigen von Benutzerinformationen",
+        "it": "Consente di visualizzare le informazioni dell'utente",
+        "pt": "Permite exibir informações do usuário",
+        "ru": "Позволяет отображать информацию о пользователе",
+        "ja": "ユーザー情報を表示できます",
+        "zh": "允许显示用户信息",
+        "ar": "يسمح بعرض معلومات المستخدم"
+      },
+      "usage": "user [user]",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": true,
+      "dm": false,
+      "options": [
+        {
+          "name": "user",
+          "required": false,
+          "type": 6
+        }
+      ]
+    },
+    {
+      "name": "vocinfo",
+      "category": "utility",
+      "descriptions": {
+        "en": "Displays information about the server's voice activity",
+        "fr": "Permet d'afficher les informations relatives à l'activité vocale du serveur",
+        "es": "Muestra información sobre la actividad de voz del servidor",
+        "de": "Zeigt Informationen über die Sprachaktivität des Servers an",
+        "it": "Mostra informazioni sull'attività vocale del server",
+        "pt": "Exibe informações sobre a atividade de voz do servidor",
+        "ru": "Отображает информацию о голосовой активности сервера",
+        "ja": "サーバーのボイスアクティビティに関する情報を表示します",
+        "zh": "显示有关服务器语音活动的信息",
+        "ar": "يعرض معلومات حول النشاط الصوتي في الخادم"
+      },
+      "usage": "vocinfo",
+      "aliases": [
+        "vc"
+      ],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": false,
+      "options": []
+    },
+    {
+      "name": "addrole",
+      "category": "moderator",
+      "descriptions": {
+        "en": "Allows adding a role to a server member",
+        "fr": "Permet d'ajouter un rôle à un membre du serveur",
+        "es": "Permite añadir un rol a un miembro del servidor",
+        "de": "Ermöglicht das Hinzufügen einer Rolle zu einem Servermitglied",
+        "it": "Permette di aggiungere un ruolo a un membro del server",
+        "pt": "Permite adicionar um cargo a um membro do servidor",
+        "ru": "Позволяет добавить роль участнику сервера",
+        "ja": "サーバーメンバーにロールを追加できます",
+        "zh": "允许为服务器成员添加角色",
+        "ar": "يسمح بإضافة دور إلى أحد أعضاء الخادم"
+      },
+      "usage": "addrole [role] [user] <reason>",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks",
+        "ManageRoles"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": false,
+      "options": [
+        {
+          "name": "role",
+          "required": true,
+          "type": 8
+        },
+        {
+          "name": "user",
+          "required": true,
+          "type": 6
+        },
+        {
+          "name": "reason",
+          "required": false,
+          "type": 3
+        }
+      ]
+    },
+    {
+      "name": "ban",
+      "category": "moderator",
+      "descriptions": {
+        "en": "Allows you to ban a member from the server",
+        "fr": "Permet de bannir un membre du serveur",
+        "es": "Permite banear a un miembro del servidor",
+        "de": "Ermöglicht das Bannen eines Mitglieds vom Server",
+        "it": "Permette di bannare un membro dal server",
+        "pt": "Permite banir um membro do servidor",
+        "ru": "Позволяет забанить участника с сервера",
+        "ja": "サーバーからメンバーをバンすることができます",
+        "zh": "允许您将成员从服务器中禁用",
+        "ar": "يتيح لك حظر عضو من الخادم"
+      },
+      "usage": "ban [user] <reason>",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks",
+        "BanMembers"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": true,
+      "dm": false,
+      "options": [
+        {
+          "name": "user",
+          "required": true,
+          "type": 6
+        },
+        {
+          "name": "reason",
+          "required": false,
+          "type": 3
+        }
+      ]
+    },
+    {
+      "name": "baninfo",
+      "category": "moderator",
+      "descriptions": {
+        "en": "Displays information about a user's ban",
+        "fr": "Permet d'afficher les informations concernant le bannissement d'un utilisateur",
+        "es": "Muestra información sobre el baneo de un usuario",
+        "de": "Zeigt Informationen über die Sperrung eines Benutzers an",
+        "it": "Visualizza informazioni sul ban di un utente",
+        "pt": "Exibe informações sobre o banimento de um usuário",
+        "ru": "Отображает информацию о бане пользователя",
+        "ja": "ユーザーの禁止に関する情報を表示します",
+        "zh": "显示关于用户禁令的信息",
+        "ar": "يعرض معلومات حول حظر المستخدم"
+      },
+      "usage": "baninfo [user]",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks",
+        "BanMembers",
+        "UseExternalEmojis",
+        "ViewAuditLog"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": false,
+      "options": [
+        {
+          "name": "user",
+          "required": false,
+          "type": 6
+        }
+      ]
+    },
+    {
+      "name": "banlist",
+      "category": "moderator",
+      "descriptions": {
+        "en": "Displays all bans on the server",
+        "fr": "Permet d'afficher tous les bannissements du serveur",
+        "es": "Muestra todas las prohibiciones del servidor",
+        "de": "Zeigt alle Banns auf dem Server an",
+        "it": "Mostra tutti i ban sul server",
+        "pt": "Exibe todas as proibições no servidor",
+        "ru": "Отображает все баны на сервере",
+        "ja": "サーバー上のすべてのBANを表示",
+        "zh": "显示服务器上的所有封禁",
+        "ar": "يعرض جميع الحظر على الخادم"
+      },
+      "usage": "banlist",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks",
+        "BanMembers",
+        "UseExternalEmojis"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": false,
+      "options": []
+    },
+    {
+      "name": "clear",
+      "category": "moderator",
+      "descriptions": {
+        "en": "Allows deleting a number of messages in the current channel, or only those from a specific member.",
+        "fr": "Permet de supprimer un nombre de messages dans le salon actuel, ou uniquement ceux d'un membre.",
+        "es": "Permite eliminar un número de mensajes en el canal actual o solo los de un miembro específico.",
+        "de": "Ermöglicht das Löschen einer Anzahl von Nachrichten im aktuellen Kanal oder nur die eines bestimmten Mitglieds.",
+        "it": "Consente di eliminare un numero di messaggi nel canale attuale o solo quelli di un membro specifico.",
+        "pt": "Permite excluir um número de mensagens no canal atual ou apenas as de um membro específico.",
+        "ru": "Позволяет удалить определенное количество сообщений в текущем канале или только сообщения определенного участника.",
+        "ja": "現在のチャンネル内で、指定された数のメッセージ、または特定のメンバーのメッセージのみを削除できます。",
+        "zh": "允许删除当前频道中的一定数量的消息，或仅删除特定成员的消息。",
+        "ar": "يتيح حذف عدد معين من الرسائل في القناة الحالية، أو فقط تلك الخاصة بعضو معين."
+      },
+      "usage": "clear [amount] <user>",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks",
+        "ReadMessageHistory",
+        "ManageMessages"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": false,
+      "options": [
+        {
+          "name": "amount",
+          "required": false,
+          "type": 4
+        },
+        {
+          "name": "user",
+          "required": false,
+          "type": 6
+        }
+      ]
+    },
+    {
+      "name": "delrole",
+      "category": "moderator",
+      "descriptions": {
+        "en": "Allows you to remove a role from a server member",
+        "fr": "Permet de retirer un rôle à un membre du serveur",
+        "es": "Permite quitar un rol a un miembro del servidor",
+        "de": "Ermöglicht das Entfernen einer Rolle von einem Servermitglied",
+        "it": "Permette di rimuovere un ruolo da un membro del server",
+        "pt": "Permite remover um cargo de um membro do servidor",
+        "ru": "Позволяет снять роль с участника сервера",
+        "ja": "サーバーのメンバーから役職を削除できます",
+        "zh": "允许您从服务器成员中删除角色",
+        "ar": "يتيح لك إزالة دور من عضو في الخادم"
+      },
+      "usage": "delrole [role] [user] <reason>",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks",
+        "ManageRoles"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": false,
+      "options": [
+        {
+          "name": "role",
+          "required": true,
+          "type": 8
+        },
+        {
+          "name": "user",
+          "required": true,
+          "type": 6
+        },
+        {
+          "name": "reason",
+          "required": false,
+          "type": 3
+        }
+      ]
+    },
+    {
+      "name": "derank",
+      "category": "moderator",
+      "descriptions": {
+        "en": "Allows to remove all roles from a server member",
+        "fr": "Permet de supprimer tous les rôles à un membre du serveur",
+        "es": "Permite eliminar todos los roles de un miembro del servidor",
+        "de": "Ermöglicht es, alle Rollen von einem Servermitglied zu entfernen",
+        "it": "Permette di rimuovere tutti i ruoli da un membro del server",
+        "pt": "Permite remover todos os papéis de um membro do servidor",
+        "ru": "Позволяет удалить все роли у участника сервера",
+        "ja": "サーバーのメンバーからすべての役職を削除できます",
+        "zh": "允许从服务器成员中删除所有角色",
+        "ar": "يسمح بحذف جميع الأدوار من عضو في الخادم"
+      },
+      "usage": "derank [user]",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks",
+        "ManageRoles"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": true,
+      "dm": false,
+      "options": [
+        {
+          "name": "user",
+          "required": true,
+          "type": 6
+        },
+        {
+          "name": "reason",
+          "required": false,
+          "type": 3
+        }
+      ]
+    },
+    {
+      "name": "find",
+      "category": "moderator",
+      "descriptions": {
+        "en": "Allows you to indicate which channel a user is in.",
+        "fr": "Permet d'indiquer dans quel salon un utilisateur se trouve.",
+        "es": "Permite indicar en qué canal se encuentra un usuario.",
+        "de": "Ermöglicht anzuzeigen, in welchem Kanal sich ein Benutzer befindet.",
+        "it": "Permette di indicare in quale canale si trova un utente.",
+        "pt": "Permite indicar em qual canal um usuário está.",
+        "ru": "Позволяет указать, в каком канале находится пользователь.",
+        "ja": "ユーザーがどのチャンネルにいるかを示すことができます。",
+        "zh": "允许指示用户所在的频道。",
+        "ar": "يسمح بتحديد في أي قناة يوجد المستخدم."
+      },
+      "usage": "find [user]",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": true,
+      "dm": false,
+      "options": [
+        {
+          "name": "user",
+          "required": true,
+          "type": 6
+        }
+      ]
+    },
+    {
+      "name": "hide",
+      "category": "moderator",
+      "descriptions": {
+        "en": "Allows hiding a channel for @everyone",
+        "fr": "Permet de masquer un salon pour @everyone",
+        "es": "Permite ocultar un canal para @everyone",
+        "de": "Ermöglicht das Verstecken eines Kanals für @everyone",
+        "it": "Permette di nascondere un canale per @everyone",
+        "pt": "Permite ocultar um canal para @everyone",
+        "ru": "Позволяет скрыть канал для @everyone",
+        "ja": "@everyone に対してチャンネルを非表示にできます",
+        "zh": "允许为 @everyone 隐藏频道",
+        "ar": "يسمح بإخفاء القناة لـ @everyone"
+      },
+      "usage": "hide [channel/all]",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks",
+        "ManageChannels",
+        "ManageMessages"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": false,
+      "options": [
+        {
+          "name": "type",
+          "required": false,
+          "type": 3
+        },
+        {
+          "name": "channel",
+          "required": false,
+          "type": 7
+        }
+      ]
+    },
+    {
+      "name": "kick",
+      "category": "moderator",
+      "descriptions": {
+        "en": "Allows to kick a member from the server.",
+        "fr": "Permet d'expulser un membre du serveur.",
+        "es": "Permite expulsar a un miembro del servidor.",
+        "de": "Erlaubt es, ein Mitglied vom Server zu kicken.",
+        "it": "Permette di espellere un membro dal server.",
+        "pt": "Permite expulsar um membro do servidor.",
+        "ru": "Позволяет выгнать участника с сервера.",
+        "ja": "サーバーからメンバーを追放することができます。",
+        "zh": "允许将成员踢出服务器。",
+        "ar": "يسمح بطرد عضو من الخادم."
+      },
+      "usage": "kick [user] <reason>",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks",
+        "KickMembers"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": true,
+      "dm": false,
+      "options": [
+        {
+          "name": "user",
+          "required": true,
+          "type": 6
+        },
+        {
+          "name": "reason",
+          "required": false,
+          "type": 3
+        }
+      ]
+    },
+    {
+      "name": "kickinfo",
+      "category": "moderator",
+      "descriptions": {
+        "en": "Displays information about a user's kick",
+        "fr": "Permet d'afficher les informations concernant l'expulsion d'un utilisateur",
+        "es": "Muestra información sobre la expulsión de un usuario",
+        "de": "Zeigt Informationen über die Ausweisung eines Benutzers an",
+        "it": "Visualizza informazioni sull'espulsione di un utente",
+        "pt": "Exibe informações sobre a expulsão de um usuário",
+        "ru": "Отображает информацию о исключении пользователя",
+        "ja": "ユーザーのキックに関する情報を表示します",
+        "zh": "显示关于用户踢出的信息",
+        "ar": "يعرض معلومات حول طرد المستخدم"
+      },
+      "usage": "kickinfo [user]",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks",
+        "KickMembers",
+        "UseExternalEmojis",
+        "ViewAuditLog"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": false,
+      "options": [
+        {
+          "name": "user",
+          "required": false,
+          "type": 6
+        }
+      ]
+    },
+    {
+      "name": "lock",
+      "category": "moderator",
+      "descriptions": {
+        "en": "Allows locking a channel for @everyone",
+        "fr": "Permet de verrouiller un salon pour @everyone",
+        "es": "Permite bloquear un canal para @everyone",
+        "de": "Ermöglicht das Sperren eines Kanals für @everyone",
+        "it": "Permette di bloccare un canale per @everyone",
+        "pt": "Permite bloquear um canal para @everyone",
+        "ru": "Позволяет заблокировать канал для @everyone",
+        "ja": "@everyone に対してチャンネルをロックできます",
+        "zh": "允许为 @everyone 锁定频道",
+        "ar": "يسمح بقفل القناة لـ @everyone"
+      },
+      "usage": "lock [channel/all]",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks",
+        "ManageChannels",
+        "ManageMessages"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": false,
+      "options": [
+        {
+          "name": "type",
+          "required": false,
+          "type": 3
+        },
+        {
+          "name": "channel",
+          "required": false,
+          "type": 7
+        }
+      ]
+    },
+    {
+      "name": "nick",
+      "category": "moderator",
+      "descriptions": {
+        "en": "Allows changing the nickname of a member on the server.",
+        "fr": "Permet de changer le surnom à un membre du serveur.",
+        "es": "Permite cambiar el apodo de un miembro en el servidor.",
+        "de": "Erlaubt es, den Spitznamen eines Mitglieds auf dem Server zu ändern.",
+        "it": "Permette di cambiare il soprannome di un membro sul server.",
+        "pt": "Permite alterar o apelido de um membro no servidor.",
+        "ru": "Позволяет изменить никнейм участника на сервере.",
+        "ja": "サーバー上のメンバーのニックネームを変更できます。",
+        "zh": "允许更改服务器中成员的昵称。",
+        "ar": "يسمح بتغيير اسم العضو على الخادم."
+      },
+      "usage": "nick [user] [name]",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks",
+        "ManageNicknames"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": false,
+      "options": [
+        {
+          "name": "user",
+          "required": true,
+          "type": 6
+        },
+        {
+          "name": "name",
+          "required": true,
+          "type": 3
+        },
+        {
+          "name": "reason",
+          "required": false,
+          "type": 3
+        }
+      ]
+    },
+    {
+      "name": "renew",
+      "category": "moderator",
+      "descriptions": {
+        "en": "Allows you to delete and recreate a channel",
+        "fr": "Permet de supprimer et recréer un salon",
+        "es": "Permite eliminar y recrear un canal",
+        "de": "Ermöglicht das Löschen und Neuerstellen eines Kanals",
+        "it": "Permette di eliminare e ricreare un canale",
+        "pt": "Permite excluir e recriar um canal",
+        "ru": "Позволяет удалить и воссоздать канал",
+        "ja": "チャンネルを削除して再作成することができます",
+        "zh": "允许删除并重新创建频道",
+        "ar": "يتيح لك حذف وإعادة إنشاء قناة"
+      },
+      "usage": "renew [channel]",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks",
+        "ManageChannels",
+        "ManageMessages"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": false,
+      "options": [
+        {
+          "name": "channel",
+          "required": false,
+          "type": 7
+        }
+      ]
+    },
+    {
+      "name": "slowmode",
+      "category": "moderator",
+      "descriptions": {
+        "en": "Allows managing the duration of slow mode (time between each message) in a channel.",
+        "fr": "Permet de gérer la durée du mode lent (temps entre chaque message) sur un salon.",
+        "es": "Permite gestionar la duración del modo lento (tiempo entre cada mensaje) en un canal.",
+        "de": "Ermöglicht die Verwaltung der Dauer des Slow-Modes (Zeit zwischen jeder Nachricht) in einem Kanal.",
+        "it": "Permette di gestire la durata della modalità lenta (tempo tra ogni messaggio) in un canale.",
+        "pt": "Permite gerenciar a duração do modo lento (tempo entre cada mensagem) em um canal.",
+        "ru": "Позволяет управлять продолжительностью режима замедления (время между каждым сообщением) в канале.",
+        "ja": "チャンネルのスローモードの時間（各メッセージ間の間隔）を管理できます。",
+        "zh": "允许管理频道的慢速模式持续时间（每条消息之间的时间）。",
+        "ar": "يسمح بإدارة مدة الوضع البطيء (الوقت بين كل رسالة) في القناة."
+      },
+      "usage": "slowmode [channel/all] [time]",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks",
+        "ManageChannels",
+        "ManageMessages"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": false,
+      "options": [
+        {
+          "name": "type",
+          "required": false,
+          "type": 3
+        },
+        {
+          "name": "channel",
+          "required": false,
+          "type": 7
+        },
+        {
+          "name": "time",
+          "required": false,
+          "type": 3
+        }
+      ]
+    },
+    {
+      "name": "timeout",
+      "category": "moderator",
+      "descriptions": {
+        "en": "Allows you to temporarily exclude a member from the server",
+        "fr": "Permet d'exclure temporairement un membre du serveur",
+        "es": "Permite excluir temporalmente a un miembro del servidor",
+        "de": "Ermöglicht es, ein Mitglied vorübergehend vom Server auszuschließen",
+        "it": "Permette di escludere temporaneamente un membro dal server",
+        "pt": "Permite excluir temporariamente um membro do servidor",
+        "ru": "Позволяет временно исключить участника с сервера",
+        "ja": "サーバーからメンバーを一時的に除外することができます",
+        "zh": "允许您将成员暂时排除在服务器之外",
+        "ar": "يسمح لك بإبعاد عضو مؤقتًا عن الخادم"
+      },
+      "usage": "timeout [user] [time] <reason>",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks",
+        "ModerateMembers"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": true,
+      "dm": false,
+      "options": [
+        {
+          "name": "user",
+          "required": true,
+          "type": 6
+        },
+        {
+          "name": "time",
+          "required": false,
+          "type": 3
+        },
+        {
+          "name": "reason",
+          "required": false,
+          "type": 3
+        }
+      ]
+    },
+    {
+      "name": "timeoutinfo",
+      "category": "moderator",
+      "descriptions": {
+        "en": "Displays information about a member's temporary exclusions",
+        "fr": "Permet d'afficher les informations concernant les exclusions temporaires d'un membre",
+        "es": "Muestra información sobre las exclusiones temporales de un miembro",
+        "de": "Zeigt Informationen zu den vorübergehenden Ausschlüssen eines Mitglieds an",
+        "it": "Visualizza informazioni sulle esclusioni temporanee di un membro",
+        "pt": "Exibe informações sobre as exclusões temporárias de um membro",
+        "ru": "Отображает информацию о временных исключениях участника",
+        "ja": "メンバーの一時的な除外に関する情報を表示します",
+        "zh": "显示有关成员临时排除的信息",
+        "ar": "يعرض معلومات حول استبعاد الأعضاء المؤقت"
+      },
+      "usage": "timeoutinfo [user]",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks",
+        "ModerateMembers",
+        "UseExternalEmojis",
+        "ViewAuditLog"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": false,
+      "options": [
+        {
+          "name": "user",
+          "required": false,
+          "type": 6
+        }
+      ]
+    },
+    {
+      "name": "timeoutlist",
+      "category": "moderator",
+      "descriptions": {
+        "en": "Allows you to display all members temporarily excluded from the server.",
+        "fr": "Permet d'afficher tous les membres temporairement exclus du serveur.",
+        "es": "Permite mostrar todos los miembros temporalmente excluidos del servidor.",
+        "de": "Ermöglicht es, alle vorübergehend vom Server ausgeschlossenen Mitglieder anzuzeigen.",
+        "it": "Consente di visualizzare tutti i membri temporaneamente esclusi dal server.",
+        "pt": "Permite exibir todos os membros temporariamente excluídos do servidor.",
+        "ru": "Позволяет отобразить всех участников, временно исключённых с сервера.",
+        "ja": "サーバーから一時的に除外されたすべてのメンバーを表示できます。",
+        "zh": "允许显示所有被暂时排除出服务器的成员。",
+        "ar": "يسمح لك بعرض جميع الأعضاء المستبعدين مؤقتًا من الخادم."
+      },
+      "usage": "timeoutlist",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks",
+        "ModerateMembers",
+        "UseExternalEmojis"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": false,
+      "options": []
+    },
+    {
+      "name": "unban",
+      "category": "moderator",
+      "descriptions": {
+        "en": "Allows you to revoke a member's ban from the server.",
+        "fr": "Permet de révoquer le bannissement d'un membre du serveur.",
+        "es": "Permite revocar el baneo de un miembro del servidor.",
+        "de": "Ermöglicht das Aufheben der Sperrung eines Servermitglieds.",
+        "it": "Consente di revocare il ban di un membro del server.",
+        "pt": "Permite revogar o banimento de um membro do servidor.",
+        "ru": "Позволяет отменить бан участника сервера.",
+        "ja": "サーバーのメンバーのBANを解除できます。",
+        "zh": "允许撤销服务器成员的封禁。",
+        "ar": "يسمح لك بإلغاء حظر أحد أعضاء الخادم."
+      },
+      "usage": "unban [user/all] <reason>",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks",
+        "BanMembers"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": true,
+      "dm": false,
+      "options": [
+        {
+          "name": "type",
+          "required": false,
+          "type": 3
+        },
+        {
+          "name": "user",
+          "required": false,
+          "type": 6
+        },
+        {
+          "name": "reason",
+          "required": false,
+          "type": 3
+        }
+      ]
+    },
+    {
+      "name": "unhide",
+      "category": "moderator",
+      "descriptions": {
+        "en": "Allows making a channel visible for @everyone",
+        "fr": "Permet d'afficher un salon pour @everyone",
+        "es": "Permite hacer visible un canal para @everyone",
+        "de": "Ermöglicht das Sichtbarmachen eines Kanals für @everyone",
+        "it": "Permette di rendere visibile un canale per @everyone",
+        "pt": "Permite tornar um canal visível para @everyone",
+        "ru": "Позволяет сделать канал видимым для @everyone",
+        "ja": "@everyone に対してチャンネルを表示できます",
+        "zh": "允许为 @everyone 显示频道",
+        "ar": "يسمح بجعل القناة مرئية لـ @everyone"
+      },
+      "usage": "unhide [channel/all]",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks",
+        "ManageChannels",
+        "ManageMessages"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": false,
+      "options": [
+        {
+          "name": "type",
+          "required": false,
+          "type": 3
+        },
+        {
+          "name": "channel",
+          "required": false,
+          "type": 7
+        }
+      ]
+    },
+    {
+      "name": "unlock",
+      "category": "moderator",
+      "descriptions": {
+        "en": "Allows unlocking a channel for @everyone",
+        "fr": "Permet de déverrouiller un salon pour @everyone",
+        "es": "Permite desbloquear un canal para @everyone",
+        "de": "Ermöglicht das Entsperren eines Kanals für @everyone",
+        "it": "Permette di sbloccare un canale per @everyone",
+        "pt": "Permite desbloquear um canal para @everyone",
+        "ru": "Позволяет разблокировать канал для @everyone",
+        "ja": "@everyone に対してチャンネルのロックを解除できます",
+        "zh": "允许为 @everyone 解锁频道",
+        "ar": "يسمح بفتح القناة لـ @everyone"
+      },
+      "usage": "unlock [channel/all]",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks",
+        "ManageChannels",
+        "ManageMessages"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": false,
+      "options": [
+        {
+          "name": "type",
+          "required": false,
+          "type": 3
+        },
+        {
+          "name": "channel",
+          "required": false,
+          "type": 7
+        }
+      ]
+    },
+    {
+      "name": "untimeout",
+      "category": "moderator",
+      "descriptions": {
+        "en": "Allows the removal of a member's temporary timeout from the server.",
+        "fr": "Permet le retrait de l'exclusion temporaire d'un membre du serveur.",
+        "es": "Permite la eliminación del tiempo de espera temporal de un miembro del servidor.",
+        "de": "Ermöglicht das Entfernen einer temporären Auszeit eines Mitglieds vom Server.",
+        "it": "Permette la rimozione del timeout temporaneo di un membro dal server.",
+        "pt": "Permite a remoção do tempo limite temporário de um membro do servidor.",
+        "ru": "Позволяет снять временное исключение пользователя с сервера.",
+        "ja": "サーバーからメンバーの一時的なタイムアウトを解除できます。",
+        "zh": "允许从服务器中移除成员的临时超时。",
+        "ar": "يسمح بإزالة الإقصاء المؤقت لأحد الأعضاء من الخادم."
+      },
+      "usage": "untimeout [user/all] <reason>",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks",
+        "ModerateMembers"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": true,
+      "dm": false,
+      "options": [
+        {
+          "name": "user",
+          "required": false,
+          "type": 6
+        },
+        {
+          "name": "type",
+          "required": false,
+          "type": 3
+        },
+        {
+          "name": "reason",
+          "required": false,
+          "type": 3
+        }
+      ]
+    },
+    {
+      "name": "warnlist",
+      "category": "moderator",
+      "descriptions": {
+        "en": "Allows managing a member's warnings on the server",
+        "fr": "Permet de gérer les avertissements d'un membre du serveur",
+        "es": "Permite gestionar las advertencias de un miembro del servidor",
+        "de": "Ermöglicht die Verwaltung der Verwarnungen eines Mitglieds auf dem Server",
+        "it": "Permette di gestire gli avvertimenti di un membro del server",
+        "pt": "Permite gerenciar os avisos de um membro do servidor",
+        "ru": "Позволяет управлять предупреждениями участника сервера",
+        "ja": "サーバー内のメンバーの警告を管理できます",
+        "zh": "允许管理服务器成员的警告",
+        "ar": "يسمح بإدارة تحذيرات أحد الأعضاء على الخادم"
+      },
+      "usage": "warnlist [user]",
+      "aliases": [
+        "warn",
+        "warns",
+        "warnlists"
+      ],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks",
+        "ManageRoles"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": false,
+      "options": [
+        {
+          "name": "user",
+          "required": false,
+          "type": 6
+        }
+      ]
+    },
+    {
+      "name": "action",
+      "category": "administrator",
+      "descriptions": {
+        "en": "Allows viewing the action history of a user or the server.",
+        "fr": "Permet d'afficher l'historique des actions d'un utilisateur ou du serveur.",
+        "es": "Permite ver el historial de acciones de un usuario o del servidor.",
+        "de": "Ermöglicht das Anzeigen des Aktionsverlaufs eines Benutzers oder des Servers.",
+        "it": "Consente di visualizzare la cronologia delle azioni di un utente o del server.",
+        "pt": "Permite visualizar o histórico de ações de um usuário ou do servidor.",
+        "ru": "Позволяет просматривать историю действий пользователя или сервера.",
+        "ja": "ユーザーまたはサーバーのアクション履歴を表示できます。",
+        "zh": "允许查看用户或服务器的操作历史记录。",
+        "ar": "يسمح بعرض سجل الإجراءات لمستخدم أو الخادم."
+      },
+      "usage": "action <user>",
+      "aliases": [
+        "actions"
+      ],
+      "permission": [
+        "Administrator"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": true,
+      "dm": false,
+      "options": [
+        {
+          "name": "user",
+          "required": false,
+          "type": 6
+        }
+      ]
+    },
+    {
+      "name": "blacklist",
+      "category": "administrator",
+      "descriptions": {
+        "en": "Allows managing the server's blacklist (bl).",
+        "fr": "Permet de gérer la liste noire du serveur (bl).",
+        "es": "Permite gestionar la lista negra del servidor (bl).",
+        "de": "Ermöglicht die Verwaltung der Blacklist des Servers (bl).",
+        "it": "Consente di gestire la lista nera del server (bl).",
+        "pt": "Permite gerenciar a lista negra do servidor (bl).",
+        "ru": "Позволяет управлять черным списком сервера (bl).",
+        "ja": "サーバーのブラックリスト（bl）を管理できます。",
+        "zh": "允许管理服务器的黑名单（bl）。",
+        "ar": "يسمح بإدارة القائمة السوداء للخادم (bl)."
+      },
+      "usage": "blacklist [user]",
+      "aliases": [
+        "bl",
+        "blacklistrank"
+      ],
+      "permission": [
+        "Administrator"
+      ],
+      "perm": [],
+      "context": true,
+      "dm": false,
+      "options": []
+    },
+    {
+      "name": "blacklistrank",
+      "category": "administrator",
+      "descriptions": {
+        "en": "Allows managing the server's blacklist of roles (blr).",
+        "fr": "Permet de gérer la liste noire des rangs du serveur (blr).",
+        "es": "Permite gestionar la lista negra de roles del servidor (blr).",
+        "de": "Ermöglicht die Verwaltung der Blacklist der Rollen auf dem Server (blr).",
+        "it": "Consente di gestire la lista nera dei ruoli del server (blr).",
+        "pt": "Permite gerenciar a lista negra de cargos do servidor (blr).",
+        "ru": "Позволяет управлять черным списком ролей на сервере (blr).",
+        "ja": "サーバーのロールのブラックリスト（blr）を管理できます。",
+        "zh": "允许管理服务器的角色黑名单（blr）。",
+        "ar": "يسمح بإدارة القائمة السوداء لأدوار الخادم (blr)."
+      },
+      "usage": "blacklistrank [user]",
+      "aliases": [
+        "blr",
+        "blrank",
+        "blacklistr",
+        "blacklistrank"
+      ],
+      "permission": [
+        "Administrator"
+      ],
+      "perm": [],
+      "context": true,
+      "dm": false,
+      "options": []
+    },
+    {
+      "name": "embed",
+      "category": "administrator",
+      "descriptions": {
+        "en": "Allows you to create and manage embeds",
+        "fr": "Permet de créer et gérer des embeds",
+        "es": "Permite crear y gestionar embebidos",
+        "de": "Ermöglicht das Erstellen und Verwalten von Embeds",
+        "it": "Consente di creare e gestire gli embed",
+        "pt": "Permite criar e gerenciar embeds",
+        "ru": "Позволяет создавать и управлять встраиваемыми сообщениями",
+        "ja": "埋め込みを作成して管理することができます",
+        "zh": "允许创建和管理嵌入",
+        "ar": "يتيح لك إنشاء وإدارة الاندماجات"
+      },
+      "usage": "embed",
+      "aliases": [],
+      "permission": [
+        "Administrator"
+      ],
+      "perm": [],
+      "context": false,
+      "dm": false,
+      "options": []
+    },
+    {
+      "name": "image",
+      "category": "administrator",
+      "descriptions": {
+        "en": "Allows you to create and manage images",
+        "fr": "Permet de créer et gérer des images",
+        "es": "Permite crear y gestionar imágenes",
+        "de": "Ermöglicht das Erstellen und Verwalten von Bildern",
+        "it": "Consente di creare e gestire immagini",
+        "pt": "Permite criar e gerenciar imagens",
+        "ru": "Позволяет создавать и управлять изображениями",
+        "ja": "画像の作成と管理ができます",
+        "zh": "允许创建和管理图像",
+        "ar": "يسمح بإنشاء وإدارة الصور"
+      },
+      "usage": "image",
+      "aliases": [],
+      "permission": [
+        "Administrator"
+      ],
+      "perm": [],
+      "context": false,
+      "dm": false,
+      "options": []
+    },
+    {
+      "name": "join",
+      "category": "administrator",
+      "descriptions": {
+        "en": "Allows you to manage settings when a member joins the server",
+        "fr": "Permet de gérer les paramètres lorsqu'un membre rejoint le serveur",
+        "es": "Permite gestionar la configuración cuando un miembro se une al servidor",
+        "de": "Ermöglicht die Verwaltung von Einstellungen, wenn ein Mitglied dem Server beitritt",
+        "it": "Consente di gestire le impostazioni quando un membro si unisce al server",
+        "pt": "Permite gerenciar as configurações quando um membro entra no servidor",
+        "ru": "Позволяет управлять настройками при входе участника на сервер",
+        "ja": "メンバーがサーバーに参加したときの設定を管理できます",
+        "zh": "允许在成员加入服务器时管理设置",
+        "ar": "يسمح لك بإدارة الإعدادات عند انضمام عضو إلى الخادم"
+      },
+      "usage": "join",
+      "aliases": [
+        "joins"
+      ],
+      "permission": [
+        "Administrator"
+      ],
+      "perm": [],
+      "context": false,
+      "dm": false,
+      "options": []
+    },
+    {
+      "name": "ownerlist",
+      "category": "administrator",
+      "descriptions": {
+        "en": "Allows you to manage the server's owner list (ow)",
+        "fr": "Permet de gérer la liste des créateurs du serveur (ow)",
+        "es": "Permite gestionar la lista de propietarios del servidor (ow)",
+        "de": "Ermöglicht die Verwaltung der Besitzerliste des Servers (ow)",
+        "it": "Permette di gestire la lista dei proprietari del server (ow)",
+        "pt": "Permite gerenciar a lista de proprietários do servidor (ow)",
+        "ru": "Позволяет управлять списком владельцев сервера (ow)",
+        "ja": "サーバーのオーナーリスト（ow）を管理できます",
+        "zh": "允许管理服务器的所有者列表 (ow)",
+        "ar": "يتيح لك إدارة قائمة مالكي الخادم (ow)"
+      },
+      "usage": "ownerlist [user]",
+      "aliases": [
+        "ow"
+      ],
+      "permission": [
+        "Administrator"
+      ],
+      "perm": [],
+      "context": true,
+      "dm": false,
+      "options": []
+    },
+    {
+      "name": "panel",
+      "category": "administrator",
+      "descriptions": {
+        "en": "Allows you to manage the server protection modules",
+        "fr": "Permet de gérer les modules de protection du serveur",
+        "es": "Permite gestionar los módulos de protección del servidor",
+        "de": "Ermöglicht das Verwalten der Schutzmodule des Servers",
+        "it": "Consente di gestire i moduli di protezione del server",
+        "pt": "Permite gerenciar os módulos de proteção do servidor",
+        "ru": "Позволяет управлять модулями защиты сервера",
+        "ja": "サーバー保護モジュールを管理することができます",
+        "zh": "允许管理服务器保护模块",
+        "ar": "يتيح لك إدارة وحدات حماية الخادم"
+      },
+      "usage": "panel",
+      "aliases": [],
+      "permission": [
+        "Administrator"
+      ],
+      "perm": [],
+      "context": false,
+      "dm": false,
+      "options": []
+    },
+    {
+      "name": "setting",
+      "category": "administrator",
+      "descriptions": {
+        "en": "Allows you to manage the server settings",
+        "fr": "Permet de gérer les paramètres du serveur",
+        "es": "Permite gestionar la configuración del servidor",
+        "de": "Ermöglicht die Verwaltung der Servereinstellungen",
+        "it": "Permette di gestire le impostazioni del server",
+        "pt": "Permite gerenciar as configurações do servidor",
+        "ru": "Позволяет управлять настройками сервера",
+        "ja": "サーバーの設定を管理できます",
+        "zh": "允许管理服务器设置",
+        "ar": "يسمح لك بإدارة إعدادات الخادم"
+      },
+      "usage": "setting",
+      "aliases": [
+        "settings"
+      ],
+      "permission": [
+        "Administrator"
+      ],
+      "perm": [],
+      "context": false,
+      "dm": false,
+      "options": []
+    },
+    {
+      "name": "tempvoc",
+      "category": "administrator",
+      "descriptions": {
+        "en": "Allows configuring temporary voice channels for the server",
+        "fr": "Permet de configurer les vocaux temporaires du serveur",
+        "es": "Permite configurar los canales de voz temporales del servidor",
+        "de": "Ermöglicht das Konfigurieren temporärer Sprachkanäle für den Server",
+        "it": "Permette di configurare i canali vocali temporanei del server",
+        "pt": "Permite configurar os canais de voz temporários do servidor",
+        "ru": "Позволяет настраивать временные голосовые каналы на сервере",
+        "ja": "サーバーの一時的なボイスチャンネルを設定できます",
+        "zh": "允许配置服务器的临时语音频道",
+        "ar": "يسمح بتكوين القنوات الصوتية المؤقتة للخادم"
+      },
+      "usage": "tempvoc",
+      "aliases": [],
+      "permission": [
+        "Administrator"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": false,
+      "options": []
+    },
+    {
+      "name": "variable",
+      "category": "administrator",
+      "descriptions": {
+        "en": "Allows to display the list of bot variables",
+        "fr": "Permet d'afficher la liste des variables du bot",
+        "es": "Permite mostrar la lista de variables del bot",
+        "de": "Ermöglicht die Anzeige der Liste der Bot-Variablen",
+        "it": "Consente di visualizzare l'elenco delle variabili del bot",
+        "pt": "Permite exibir a lista de variáveis do bot",
+        "ru": "Позволяет отображать список переменных бота",
+        "ja": "ボットの変数リストを表示できます",
+        "zh": "允许显示机器人变量列表",
+        "ar": "يسمح بعرض قائمة متغيرات البوت"
+      },
+      "usage": "variable",
+      "aliases": [
+        "variables"
+      ],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": true,
+      "options": []
+    },
+    {
+      "name": "whitelist",
+      "category": "administrator",
+      "descriptions": {
+        "en": "Allows you to manage the server's whitelist (wl)",
+        "fr": "Permet de gérer la liste blanche du serveur (wl)",
+        "es": "Permite gestionar la lista blanca del servidor (wl)",
+        "de": "Ermöglicht die Verwaltung der Whitelist des Servers (wl)",
+        "it": "Permette di gestire la lista bianca del server (wl)",
+        "pt": "Permite gerenciar a lista branca do servidor (wl)",
+        "ru": "Позволяет управлять белым списком сервера (wl)",
+        "ja": "サーバーのホワイトリスト（wl）を管理できます",
+        "zh": "允许管理服务器的白名单 (wl)",
+        "ar": "يتيح لك إدارة القائمة البيضاء للخادم (wl)"
+      },
+      "usage": "whitelist [user]",
+      "aliases": [
+        "wl"
+      ],
+      "permission": [
+        "Administrator"
+      ],
+      "perm": [
+        "ownerlist"
+      ],
+      "context": true,
+      "dm": false,
+      "options": []
+    },
+    {
+      "name": "backup",
+      "category": "owner",
+      "descriptions": {
+        "en": "Allows you to manage backups",
+        "fr": "Permet de gérer les sauvegardes",
+        "es": "Permite gestionar las copias de seguridad",
+        "de": "Ermöglicht die Verwaltung von Backups",
+        "it": "Consente di gestire i backup",
+        "pt": "Permite gerenciar backups",
+        "ru": "Позволяет управлять резервными копиями",
+        "ja": "バックアップを管理できます",
+        "zh": "允许管理备份",
+        "ar": "يسمح لك بإدارة النسخ الاحتياطية"
+      },
+      "usage": "backup",
+      "aliases": [],
+      "permission": [
+        "Administrator"
+      ],
+      "perm": [],
+      "context": false,
+      "dm": false,
+      "options": []
+    },
+    {
+      "name": "changelog",
+      "category": "owner",
+      "descriptions": {
+        "en": "Displays the bot's changelog",
+        "fr": "Permet d'afficher les journaux des modifications du bot",
+        "es": "Muestra el registro de cambios del bot",
+        "de": "Zeigt das Änderungsprotokoll des Bots an",
+        "it": "Visualizza il changelog del bot",
+        "pt": "Exibe o changelog do bot",
+        "ru": "Отображает журнал изменений бота",
+        "ja": "ボットの変更履歴を表示します",
+        "zh": "显示机器人的更新日志",
+        "ar": "يُظهر سجل التغييرات للبوت"
+      },
+      "usage": "changelog",
+      "aliases": [],
+      "permission": [
+        "Administrator"
+      ],
+      "perm": [
+        "administrator",
+        "ownerlist"
+      ],
+      "context": false,
+      "dm": false,
+      "options": []
+    },
+    {
+      "name": "config",
+      "category": "owner",
+      "descriptions": {
+        "en": "Allows you to configure the bot's modules",
+        "fr": "Permet de configurer les modules du bot",
+        "es": "Permite configurar los módulos del bot",
+        "de": "Ermöglicht das Konfigurieren der Bot-Module",
+        "it": "Permette di configurare i moduli del bot",
+        "pt": "Permite configurar os módulos do bot",
+        "ru": "Позволяет настроить модули бота",
+        "ja": "ボットのモジュールを設定することができます",
+        "zh": "允许配置机器人的模块",
+        "ar": "يتيح لك تكوين وحدات البوت"
+      },
+      "usage": "config",
+      "aliases": [],
+      "permission": [
+        "Administrator"
+      ],
+      "perm": [],
+      "context": false,
+      "dm": false,
+      "options": []
+    },
+    {
+      "name": "perm",
+      "category": "owner",
+      "descriptions": {
+        "en": "Allows managing command permissions on the server",
+        "fr": "Permet de gérer les permissions des commandes sur le serveur",
+        "es": "Permite gestionar los permisos de los comandos en el servidor",
+        "de": "Ermöglicht die Verwaltung von Befehlserlaubnissen auf dem Server",
+        "it": "Permette di gestire i permessi dei comandi sul server",
+        "pt": "Permite gerenciar as permissões dos comandos no servidor",
+        "ru": "Позволяет управлять разрешениями команд на сервере",
+        "ja": "サーバー上でコマンドの権限を管理することができます",
+        "zh": "允许管理服务器上的命令权限",
+        "ar": "يسمح بإدارة أذونات الأوامر على الخادم"
+      },
+      "usage": "perm",
+      "aliases": [
+        "perms"
+      ],
+      "permission": [
+        "Administrator"
+      ],
+      "perm": [],
+      "context": false,
+      "dm": false,
+      "options": []
+    },
+    {
+      "name": "reset",
+      "category": "owner",
+      "descriptions": {
+        "en": "Allows resetting the settings (irreversible action)",
+        "fr": "Permet de réinitialiser les paramètres (action irréversible)",
+        "es": "Permite restablecer la configuración (acción irreversible)",
+        "de": "Ermöglicht das Zurücksetzen der Einstellungen (unwiderrufliche Aktion)",
+        "it": "Consente di reimpostare le impostazioni (azione irreversibile)",
+        "pt": "Permite redefinir as configurações (ação irreversível)",
+        "ru": "Позволяет сбросить настройки (необратимое действие)",
+        "ja": "設定をリセットできます（不可逆的な操作）",
+        "zh": "允许重置设置（不可逆操作）",
+        "ar": "يتيح إعادة تعيين الإعدادات (إجراء غير قابل للعكس)"
+      },
+      "usage": "reset",
+      "aliases": [],
+      "permission": [
+        "ViewChannel",
+        "SendMessages",
+        "EmbedLinks",
+        "ManageRoles"
+      ],
+      "perm": [],
+      "context": false,
+      "dm": false,
+      "options": []
+    },
+    {
+      "name": "setupemojis",
+      "category": "owner",
+      "descriptions": {
+        "en": "Upload all custom bot emojis to a server and save their IDs for reuse",
+        "fr": "Charge tous les emojis personnalisés du bot sur un serveur et enregistre leurs IDs",
+        "es": "Sube todos los emojis personalizados del bot a un servidor y guarda sus IDs",
+        "de": "Lädt alle benutzerdefinierten Bot-Emojis auf einen Server hoch und speichert ihre IDs",
+        "it": "Carica tutte le emoji personalizzate del bot su un server e salva i loro ID",
+        "pt": "Envia todos os emojis personalizados do bot para um servidor e salva os IDs",
+        "ru": "Загружает все пользовательские эмодзи бота на сервер и сохраняет их ID",
+        "ja": "ボットのカスタム絵文字をサーバーにアップロードし、IDを保存して再利用します",
+        "zh": "将所有自定义机器人表情上传到服务器并保存其 ID 以便复用",
+        "ar": "رفع جميع الرموز التعبيرية المخصصة للبوت إلى خادم وحفظ معرفاتها لإعادة الاستخدام"
+      },
+      "usage": "setupemojis [server|application]",
+      "aliases": [
+        "loademojis",
+        "emojis-setup"
+      ],
+      "permission": [
+        "Administrator"
+      ],
+      "perm": [],
+      "context": false,
+      "dm": false,
+      "options": [
+        {
+          "name": "target",
+          "required": false,
+          "type": 3
+        }
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "id": "antiban",
+      "labels": {
+        "en": "Member ban",
+        "fr": "Bannissement d'un membre",
+        "es": "Baneo de miembro",
+        "de": "Mitglied Bann",
+        "it": "Bannimento del membro",
+        "pt": "Banimento de membro",
+        "ru": "Бан участника",
+        "ja": "メンバーバン",
+        "zh": "禁赛成员",
+        "ar": "حظر عضو"
+      }
+    },
+    {
+      "id": "antibot",
+      "labels": {
+        "en": "Adding a bot",
+        "fr": "Ajout d'un bot",
+        "es": "Añadir un bot",
+        "de": "Bot hinzufügen",
+        "it": "Aggiunta di un bot",
+        "pt": "Adicionar um bot",
+        "ru": "Добавление бота",
+        "ja": "ボットの追加",
+        "zh": "添加一个机器人",
+        "ar": "إضافة بوت"
+      }
+    },
+    {
+      "id": "antichannelcreate",
+      "labels": {
+        "en": "Channel creation",
+        "fr": "Création d'un salon",
+        "es": "Creación de canal",
+        "de": "Kanal erstellen",
+        "it": "Creazione di un canale",
+        "pt": "Criação de canal",
+        "ru": "Создание канала",
+        "ja": "チャンネルの作成",
+        "zh": "创建频道",
+        "ar": "إنشاء قناة"
+      }
+    },
+    {
+      "id": "antichanneldelete",
+      "labels": {
+        "en": "Channel deletion",
+        "fr": "Suppression d'un salon",
+        "es": "Eliminación de canal",
+        "de": "Kanal löschen",
+        "it": "Eliminazione del canale",
+        "pt": "Exclusão de canal",
+        "ru": "Удаление канала",
+        "ja": "チャンネルの削除",
+        "zh": "删除频道",
+        "ar": "حذف قناة"
+      }
+    },
+    {
+      "id": "antichannelupdate",
+      "labels": {
+        "en": "Channel modification",
+        "fr": "Modification d'un salon",
+        "es": "Modificación de canal",
+        "de": "Kanaländerung",
+        "it": "Modifica del canale",
+        "pt": "Modificação de canal",
+        "ru": "Изменение канала",
+        "ja": "チャンネルの変更",
+        "zh": "频道修改",
+        "ar": "تعديل قناة"
+      }
+    },
+    {
+      "id": "antichannelupdatepermission",
+      "labels": {
+        "en": "Modification of a channel's permissions",
+        "fr": "Modification des permissions d'un salon",
+        "es": "Modificación de los permisos de un canal",
+        "de": "Änderung der Berechtigungen eines Kanals",
+        "it": "Modifica delle autorizzazioni di un canale",
+        "pt": "Modificação das permissões de um canal",
+        "ru": "Изменение разрешений канала",
+        "ja": "チャンネルの権限の変更",
+        "zh": "修改频道权限",
+        "ar": "تعديل أذونات القناة"
+      }
+    },
+    {
+      "id": "antideafen",
+      "labels": {
+        "en": "Member deafen",
+        "fr": "Mise en sourdine d'un membre",
+        "es": "Silenciar a un miembro",
+        "de": "Mitglied stummschalten",
+        "it": "Mettere in silenzioso un membro",
+        "pt": "Silenciar membro",
+        "ru": "Заглушение участника",
+        "ja": "メンバーをミュート",
+        "zh": "成员静音",
+        "ar": "كتم عضو"
+      }
+    },
+    {
+      "id": "antideco",
+      "labels": {
+        "en": "Member disconnect",
+        "fr": "Déconnexion d'un membre",
+        "es": "Desconexión de miembro",
+        "de": "Mitglied trennen",
+        "it": "Disconnessione del membro",
+        "pt": "Desconexão de membro",
+        "ru": "Отключение участника",
+        "ja": "メンバーの切断",
+        "zh": "成员断开连接",
+        "ar": "فصل عضو"
+      }
+    },
+    {
+      "id": "antiguild",
+      "labels": {
+        "en": "antiguild",
+        "fr": "antiguild",
+        "es": "antiguild",
+        "de": "antiguild",
+        "it": "antiguild",
+        "pt": "antiguild",
+        "ru": "antiguild",
+        "ja": "antiguild",
+        "zh": "antiguild",
+        "ar": "antiguild"
+      }
+    },
+    {
+      "id": "antikick",
+      "labels": {
+        "en": "Member kick",
+        "fr": "Expulsion d'un membre",
+        "es": "Expulsión de miembro",
+        "de": "Mitglied Kicken",
+        "it": "Espulsione del membro",
+        "pt": "Expulsão de membro",
+        "ru": "Изгнание участника",
+        "ja": "メンバーキック",
+        "zh": "踢出成员",
+        "ar": "طرد عضو"
+      }
+    },
+    {
+      "id": "antilink",
+      "labels": {
+        "en": "Message containing a link",
+        "fr": "Message contenant un lien",
+        "es": "Mensaje con un enlace",
+        "de": "Nachricht mit Link",
+        "it": "Messaggio contenente un link",
+        "pt": "Mensagem contendo um link",
+        "ru": "Сообщение с ссылкой",
+        "ja": "リンクを含むメッセージ",
+        "zh": "包含链接的消息",
+        "ar": "رسالة تحتوي على رابط"
+      }
+    },
+    {
+      "id": "antimove",
+      "labels": {
+        "en": "Member move",
+        "fr": "Déplacement d'un membre",
+        "es": "Movimiento de miembro",
+        "de": "Mitglied verschieben",
+        "it": "Spostamento del membro",
+        "pt": "Movimento de membro",
+        "ru": "Перемещение участника",
+        "ja": "メンバー移動",
+        "zh": "成员移动",
+        "ar": "نقل عضو"
+      }
+    },
+    {
+      "id": "antimute",
+      "labels": {
+        "en": "Member mute",
+        "fr": "Mise en mute d'un membre",
+        "es": "Silenciar a un miembro",
+        "de": "Mitglied stummschalten",
+        "it": "Mettere in mute un membro",
+        "pt": "Mutar membro",
+        "ru": "Отключение звука участника",
+        "ja": "メンバーをミュート",
+        "zh": "成员禁音",
+        "ar": "كتم عضو"
+      }
+    },
+    {
+      "id": "antiroleadd",
+      "labels": {
+        "en": "Adding role to a member",
+        "fr": "Ajout d'un rôle à un membre",
+        "es": "Añadir rol a un miembro",
+        "de": "Rolle einem Mitglied zuweisen",
+        "it": "Aggiungere un ruolo a un membro",
+        "pt": "Adicionar cargo a um membro",
+        "ru": "Добавление роли участнику",
+        "ja": "メンバーに役職を追加",
+        "zh": "为成员添加角色",
+        "ar": "إضافة دور إلى عضو"
+      }
+    },
+    {
+      "id": "antirolecreate",
+      "labels": {
+        "en": "Role creation",
+        "fr": "Création d'un rôle",
+        "es": "Creación de rol",
+        "de": "Rollen erstellen",
+        "it": "Creazione di un ruolo",
+        "pt": "Criação de cargo",
+        "ru": "Создание роли",
+        "ja": "役職の作成",
+        "zh": "创建角色",
+        "ar": "إنشاء دور"
+      }
+    },
+    {
+      "id": "antiroledelete",
+      "labels": {
+        "en": "Role deletion",
+        "fr": "Suppression d'un rôle",
+        "es": "Eliminación de rol",
+        "de": "Rollenlöschung",
+        "it": "Eliminazione del ruolo",
+        "pt": "Exclusão de cargo",
+        "ru": "Удаление роли",
+        "ja": "役職の削除",
+        "zh": "删除角色",
+        "ar": "حذف دور"
+      }
+    },
+    {
+      "id": "antiroleremove",
+      "labels": {
+        "en": "Removing role from a member",
+        "fr": "Retrait d'un rôle à un membre",
+        "es": "Eliminar rol de un miembro",
+        "de": "Rolle von einem Mitglied entfernen",
+        "it": "Rimuovere un ruolo da un membro",
+        "pt": "Remover cargo de um membro",
+        "ru": "Удаление роли у участника",
+        "ja": "メンバーから役職を削除",
+        "zh": "从成员删除角色",
+        "ar": "إزالة دور من عضو"
+      }
+    },
+    {
+      "id": "antiroleupdate",
+      "labels": {
+        "en": "Role modification",
+        "fr": "Modification d'un rôle",
+        "es": "Modificación de rol",
+        "de": "Rollenänderung",
+        "it": "Modifica del ruolo",
+        "pt": "Modificação de cargo",
+        "ru": "Изменение роли",
+        "ja": "役職の変更",
+        "zh": "角色修改",
+        "ar": "تعديل دور"
+      }
+    },
+    {
+      "id": "antispam",
+      "labels": {
+        "en": "Messages sent too quickly",
+        "fr": "Messages envoyés trop rapidement",
+        "es": "Mensajes enviados demasiado rápido",
+        "de": "Nachrichten zu schnell gesendet",
+        "it": "Messaggi inviati troppo velocemente",
+        "pt": "Mensagens enviadas muito rapidamente",
+        "ru": "Сообщения отправляются слишком быстро",
+        "ja": "メッセージが速すぎる",
+        "zh": "消息发送过快",
+        "ar": "الرسائل المرسلة بسرعة كبيرة"
+      }
+    },
+    {
+      "id": "antithreadcreate",
+      "labels": {
+        "en": "Thread creation",
+        "fr": "Création d'un fil de discussion",
+        "es": "Creación de hilo",
+        "de": "Thread erstellen",
+        "it": "Creazione di un thread",
+        "pt": "Criação de tópico",
+        "ru": "Создание темы",
+        "ja": "スレッドの作成",
+        "zh": "创建话题",
+        "ar": "إنشاء موضوع"
+      }
+    },
+    {
+      "id": "antithreaddelete",
+      "labels": {
+        "en": "Thread deletion",
+        "fr": "Suppression d'un fil de discussion",
+        "es": "Eliminación de hilo",
+        "de": "Themen löschen",
+        "it": "Eliminazione del thread",
+        "pt": "Exclusão de tópico",
+        "ru": "Удаление темы",
+        "ja": "スレッドの削除",
+        "zh": "删除话题",
+        "ar": "حذف موضوع"
+      }
+    },
+    {
+      "id": "antitimeout",
+      "labels": {
+        "en": "Member timeout",
+        "fr": "Exclusion temporaire d'un membre",
+        "es": "Tiempo de espera de miembro",
+        "de": "Mitglied Timeout",
+        "it": "Timeout del membro",
+        "pt": "Timeout do membro",
+        "ru": "Время ожидания участника",
+        "ja": "メンバータイムアウト",
+        "zh": "成员超时",
+        "ar": "إيقاف مؤقت للعضو"
+      }
+    },
+    {
+      "id": "antiunban",
+      "labels": {
+        "en": "User unban",
+        "fr": "Débannissement d'un utilisateur",
+        "es": "Desbaneo de usuario",
+        "de": "Benutzer Entbannen",
+        "it": "Sbanimento utente",
+        "pt": "Desbanimento de usuário",
+        "ru": "Разбан пользователя",
+        "ja": "ユーザーのアンバン",
+        "zh": "解除用户禁令",
+        "ar": "إلغاء حظر المستخدم"
+      }
+    },
+    {
+      "id": "antiwebhook",
+      "labels": {
+        "en": "antiwebhook",
+        "fr": "antiwebhook",
+        "es": "antiwebhook",
+        "de": "antiwebhook",
+        "it": "antiwebhook",
+        "pt": "antiwebhook",
+        "ru": "antiwebhook",
+        "ja": "antiwebhook",
+        "zh": "antiwebhook",
+        "ar": "antiwebhook"
+      }
+    },
+    {
+      "id": "blacklist",
+      "labels": {
+        "en": "blacklist",
+        "fr": "blacklist",
+        "es": "blacklist",
+        "de": "blacklist",
+        "it": "blacklist",
+        "pt": "blacklist",
+        "ru": "blacklist",
+        "ja": "blacklist",
+        "zh": "blacklist",
+        "ar": "blacklist"
+      }
+    },
+    {
+      "id": "blacklistrank",
+      "labels": {
+        "en": "blacklistrank",
+        "fr": "blacklistrank",
+        "es": "blacklistrank",
+        "de": "blacklistrank",
+        "it": "blacklistrank",
+        "pt": "blacklistrank",
+        "ru": "blacklistrank",
+        "ja": "blacklistrank",
+        "zh": "blacklistrank",
+        "ar": "blacklistrank"
+      }
+    }
+  ],
+  "tempVoice": {
+    "channel": [
+      "block",
+      "delete",
+      "private",
+      "public",
+      "rename",
+      "unblock"
+    ],
+    "user": [
+      "add",
+      "claim",
+      "disconnect",
+      "limit",
+      "remove",
+      "transfer"
+    ]
+  },
+  "botLocales": {
+    "en": {
+      "helpCategories": {
+        "utility": "Utility",
+        "moderator": "Moderation",
+        "administrator": "Management",
+        "owner": "Server owner",
+        "game": "Game"
+      },
+      "helpEmbed": {
+        "description": "The parameters between [`[...]`](<https://discord.gg/qBdFH8BT2W>) are mandatory, while the parameters between [`<...>`](<https://discord.gg/qBdFH8BT2W>) are optional. If you need help, use:",
+        "command": "Command",
+        "server": "Usable only on a server",
+        "mp": "Usable in direct message",
+        "permissions": "Permissions required for UwUhq",
+        "aliases": "Available aliases for this command",
+        "bio": "Command description"
+      },
+      "panelModule": {
+        "antibot": "Adding a bot",
+        "antiguildupdate": "Server update",
+        "antiroleupdate": "Role modification",
+        "antiroledelete": "Role deletion",
+        "antirolecreate": "Role creation",
+        "antichannelupdate": "Channel modification",
+        "antichannelupdatepermission": "Modification of a channel's permissions",
+        "antiroleupdatepermission": "Modification of a role's permissions",
+        "antichanneldelete": "Channel deletion",
+        "antichannelcreate": "Channel creation",
+        "antithreaddelete": "Thread deletion",
+        "antithreadcreate": "Thread creation",
+        "antitimeout": "Member timeout",
+        "antiuntimeout": "Removal of member timeout",
+        "antikick": "Member kick",
+        "antiban": "Member ban",
+        "antiunban": "User unban",
+        "antideco": "Member disconnect",
+        "antimove": "Member move",
+        "antideafen": "Member deafen",
+        "antimute": "Member mute",
+        "antiwebhookupdate": "Webhook modification",
+        "antiroleadd": "Adding role to a member",
+        "antiroleremove": "Removing role from a member",
+        "antilink": "Message containing a link",
+        "antispam": "Messages sent too quickly",
+        "antiping": "Message containing a mention"
+      },
+      "panelFields": {
+        "cmd": "Command: <cmd>",
+        "context": "Context: <context>",
+        "state": "State: <state>",
+        "permission": "Permission: <state>",
+        "alert": "Alert: <state>",
+        "automod": "Automod: <state>",
+        "sanction": "Sanction: <statut>",
+        "action": "Action: <react>",
+        "allow": "Allowed: <allow>",
+        "time": "Interval: <time>",
+        "ignored": "Ignored: <channel>",
+        "included": "Included: <set>",
+        "duration": "Duration"
+      },
+      "panelSanction": {
+        "PUBLIC": "All members of the server",
+        "ROLE": "All users with roles (<count>)",
+        "BAN": "Banning of the author",
+        "TIMEOUT": "Timeout of the author",
+        "KICK": "Kick of the author",
+        "DERANK": "Removal of all roles of the author",
+        "WARN": "Warning for the author",
+        "STRIKE": "Warning with gradual sanctions for the author",
+        "NONE": "None",
+        "DISCORD": "Containing a Discord invite",
+        "OTHER": "Containing a general link",
+        "IMAGE": "Containing an image",
+        "EVERYONE": "Containing an @everyone mention",
+        "HERE": "Containing an @here mention",
+        "USER": "Containing a user mention",
+        "ROLEE": "Containing a role mention",
+        "OWNERLIST": "User in the server ownerlist (<count>)",
+        "SYSTEMLIST": "User in the bot systemlist (<count>)",
+        "WHITELIST": "User in the server whitelist (<count>)",
+        "INDEPENDENT": "Independent user (<count>)",
+        "NONEUSER": "No user"
+      },
+      "panelStateBtn": {
+        "disable": "Disable",
+        "enable": "Enable"
+      },
+      "panelPermBtn": "Permission",
+      "panelLogsBtn": "Logs",
+      "panelCount": {
+        "antiban": "Ban",
+        "antitimeout": "Timeout",
+        "antideco": "Disconnect",
+        "antikick": "Kick",
+        "antispam": "Message",
+        "antimove": "Move",
+        "antideafen": "Deafen",
+        "antimute": "Mute",
+        "antiping": "Mention",
+        "owner": "Server Owner",
+        "channel": "channel",
+        "channels": "s"
+      },
+      "tempvocMenuChannel": {
+        "placeholder": "Manage the channel",
+        "lock": "Lock the channel",
+        "unlock": "Unlock the channel",
+        "private": "Make the channel private",
+        "public": "Make the channel public",
+        "rename": "Rename the channel",
+        "delete": "Delete the channel"
+      },
+      "tempvocMenuUser": {
+        "placeholder": "Manage members",
+        "claim": "Claim ownership",
+        "transfer": "Transfer ownership",
+        "add": "Allow a member to join",
+        "remove": "Prevent a member from joining",
+        "limit": "Member limit",
+        "disconnect": "Disconnect a member"
+      },
+      "tempvocEmbed": {
+        "title": "Temporary voice channels",
+        "description": "You can restrict or manage access to your channel. If no modifications are made, default settings will be applied based on the selected configuration.",
+        "fields": {
+          "value": {
+            "creator": "Owner"
+          }
+        }
+      },
+      "permList": {
+        "CreateInstantInvite": "create invites",
+        "KickMembers": "kick members",
+        "BanMembers": "ban members",
+        "Administrator": "administrator",
+        "ManageChannels": "manage channels",
+        "ManageGuild": "manage server",
+        "ManageRoles": "manage roles",
+        "ManageWebhooks": "manage webhooks",
+        "ManageMessages": "manage messages",
+        "ManageEmojisAndStickers": "manage emojis and stickers",
+        "SendMessages": "send messages in this channel",
+        "SendMessagesInThreads": "send messages in threads",
+        "StartEmbeddedActivities": "start embedded activities",
+        "ViewChannel": "view this channel",
+        "ViewAuditLog": "view the audit log",
+        "ReadMessageHistory": "read message history",
+        "MentionEveryone": "mention everyone",
+        "UseExternalEmojis": "use external emojis",
+        "UseApplicationCommands": "use application commands",
+        "EmbedLinks": "embed links",
+        "AttachFiles": "attach files",
+        "AddReactions": "add reactions",
+        "PrioritySpeaker": "priority speaker",
+        "Stream": "stream",
+        "UseVAD": "use voice activity detection",
+        "Connect": "connect to voice",
+        "Speak": "speak in voice channel",
+        "MuteMembers": "mute members",
+        "DeafenMembers": "deafen members",
+        "MoveMembers": "move members",
+        "UseExternalStickers": "use external stickers",
+        "ManageThreads": "manage threads",
+        "CreatePublicThreads": "create public threads",
+        "CreatePrivateThreads": "create private threads",
+        "ManageEvents": "manage events",
+        "ModerateMembers": "moderate members",
+        "ViewGuildInsights": "view server insights"
+      }
+    },
+    "fr": {
+      "helpCategories": {
+        "utility": "Utilitaire",
+        "moderator": "Modération",
+        "administrator": "Gestion",
+        "owner": "Propriétaire du serveur",
+        "game": "Jeu"
+      },
+      "helpEmbed": {
+        "description": "Les paramètres entre [`[...]`](<https://discord.gg/qBdFH8BT2W>) sont obligatoires, alors que les paramètres entre [`<...>`](<https://discord.gg/qBdFH8BT2W>) sont facultatifs. Si tu as besoin d'aide, utilise:",
+        "command": "Commande",
+        "server": "Utilisable uniquement sur un serveur",
+        "mp": "Utilisable en message privé",
+        "permissions": "Permissions nécessaires pour UwUhq",
+        "aliases": "Aliases disponibles pour cette commande",
+        "bio": "Description de la commande"
+      },
+      "panelModule": {
+        "antibot": "Ajout d'un bot",
+        "antiguildupdate": "Mise à jour du serveur",
+        "antiroleupdate": "Modification d'un rôle",
+        "antiroledelete": "Suppression d'un rôle",
+        "antirolecreate": "Création d'un rôle",
+        "antichannelupdate": "Modification d'un salon",
+        "antichannelupdatepermission": "Modification des permissions d'un salon",
+        "antiroleupdatepermission": "Modification des permissions d'un rôle",
+        "antichanneldelete": "Suppression d'un salon",
+        "antichannelcreate": "Création d'un salon",
+        "antithreaddelete": "Suppression d'un fil de discussion",
+        "antithreadcreate": "Création d'un fil de discussion",
+        "antitimeout": "Exclusion temporaire d'un membre",
+        "antiuntimeout": "Retrait de l'exclusion temporaire d'un membre",
+        "antikick": "Expulsion d'un membre",
+        "antiban": "Bannissement d'un membre",
+        "antiunban": "Débannissement d'un utilisateur",
+        "antideco": "Déconnexion d'un membre",
+        "antimove": "Déplacement d'un membre",
+        "antideafen": "Mise en sourdine d'un membre",
+        "antimute": "Mise en mute d'un membre",
+        "antiwebhookupdate": "Modification d'un webhook",
+        "antiroleadd": "Ajout d'un rôle à un membre",
+        "antiroleremove": "Retrait d'un rôle à un membre",
+        "antilink": "Message contenant un lien",
+        "antispam": "Messages envoyés trop rapidement",
+        "antiping": "Message contenant une mention"
+      },
+      "panelFields": {
+        "cmd": "Commande: <cmd>",
+        "context": "Contexte: <context>",
+        "state": "État: <state>",
+        "permission": "Permission: <state>",
+        "alert": "Alerter: <state>",
+        "automod": "Automod: <state>",
+        "sanction": "Sanction: <statut>",
+        "action": "Action: <react>",
+        "allow": "Autorisé: <allow>",
+        "time": "Intervalle: <time>",
+        "ignored": "Ignorer: <channel>",
+        "included": "Inclus: <set>",
+        "duration": "Durée"
+      },
+      "panelSanction": {
+        "PUBLIC": "Tous les membres du serveur",
+        "ROLE": "Tous les utilisateurs possédant des rôles (<count>)",
+        "BAN": "Bannissement de l'auteur",
+        "TIMEOUT": "Exclusion temporaire de l'auteur",
+        "KICK": "Expulsion de l'auteur",
+        "DERANK": "Suppression de tous les rôles de l'auteur",
+        "WARN": "Avertissement pour l'auteur",
+        "STRIKE": "Avertissement avec sanctions graduelles pour l'auteur",
+        "NONE": "Aucune",
+        "DISCORD": "Contenant une invitation Discord",
+        "OTHER": "Contenant un lien en général",
+        "IMAGE": "Contenant une image",
+        "EVERYONE": "Contenant une mention everyone",
+        "HERE": "Contenant une mention here",
+        "USER": "Contenant une mention d'utilisateur",
+        "ROLEE": "Contenant une mention d'un rôle",
+        "OWNERLIST": "Utilisateur dans la liste des créateurs du serveur (<count>)",
+        "SYSTEMLIST": "Utilisateur dans la liste administrateur système du bot (<count>)",
+        "WHITELIST": "Utilisateur dans la liste blanche du serveur (<count>)",
+        "INDEPENDENT": "Utilisateur indépendant (<count>)",
+        "NONEUSER": "Aucun utilisateur"
+      },
+      "panelStateBtn": {
+        "disable": "Désactiver",
+        "enable": "Activer"
+      },
+      "panelPermBtn": "Permission",
+      "panelLogsBtn": "Logs",
+      "panelCount": {
+        "antiban": "Bannissement",
+        "antitimeout": "Exclusion",
+        "antideco": "Déconnexion",
+        "antikick": "Expulsion",
+        "antispam": "Message",
+        "antimove": "Déplacement",
+        "antideafen": "Sourdine",
+        "antimute": "Muet",
+        "antiping": "Mention",
+        "owner": "Propriétaire du serveur",
+        "channel": "salon",
+        "channels": "s"
+      },
+      "tempvocMenuChannel": {
+        "placeholder": "Gérer le salon",
+        "lock": "Verrouiller le salon",
+        "unlock": "Déverrouiller le salon",
+        "private": "Rendre le salon privé",
+        "public": "Rendre le salon public",
+        "rename": "Renommer le salon",
+        "delete": "Supprimer le salon"
+      },
+      "tempvocMenuUser": {
+        "placeholder": "Gérer les membres",
+        "claim": "Réclamer la propriété",
+        "transfer": "Transférer la propriété",
+        "add": "Permettre à un membre de rejoindre",
+        "remove": "Empêcher un membre de rejoindre",
+        "limit": "Limite de membres",
+        "disconnect": "Déconnecter un membre"
+      },
+      "tempvocEmbed": {
+        "title": "Vocaux temporaires",
+        "description": "Vous pouvez restreindre ou gérer l'accès à votre salon. Si aucune modification n'est effectuée, les paramètres par défaut seront appliqués en fonction de la configuration choisie.",
+        "fields": {
+          "value": {
+            "creator": "Propriétaire"
+          }
+        }
+      },
+      "permList": {
+        "CreateInstantInvite": "créer des invitations",
+        "KickMembers": "expulser des membres",
+        "BanMembers": "bannir des membres",
+        "Administrator": "administrateur",
+        "ManageChannels": "gérer les salons",
+        "ManageGuild": "gérer le serveur",
+        "ManageRoles": "gérer les rôles",
+        "ManageWebhooks": "gérer les webhooks",
+        "ManageMessages": "gérer les messages",
+        "ManageEmojisAndStickers": "gérer les emojis et les autocollants",
+        "SendMessages": "d'envoyer des contextes dans ce salon",
+        "SendMessagesInThreads": "d'envoyer des contextes dans les fils",
+        "StartEmbeddedActivities": "démarrer des activités intégrées",
+        "ViewChannel": "de voir ce salon",
+        "ViewAuditLog": "voir le journal des audits",
+        "ReadMessageHistory": "lire l'historique des contexts",
+        "MentionEveryone": "mentionner tout le monde",
+        "UseExternalEmojis": "d'utiliser des emojis externes",
+        "UseApplicationCommands": "d'utiliser des commandes d'application",
+        "EmbedLinks": "d'intégrer des liens",
+        "AttachFiles": "d'attacher des fichiers",
+        "AddReactions": "d'ajouter des réactions",
+        "PrioritySpeaker": "parler en priorité",
+        "Stream": "diffuser",
+        "UseVAD": "d'utiliser l'activation vocale",
+        "Connect": "se connecter à la voix",
+        "Speak": "parler dans le salon vocal",
+        "MuteMembers": "réduire le volume des membres",
+        "DeafenMembers": "rendre les membres sourds",
+        "MoveMembers": "déplacer des membres",
+        "UseExternalStickers": "d'utiliser des autocollants externes",
+        "ManageThreads": "gérer les fils",
+        "CreatePublicThreads": "créer des fils publics",
+        "CreatePrivateThreads": "créer des fils privés",
+        "ManageEvents": "gérer les événements",
+        "ModerateMembers": "modérer les membres",
+        "ViewGuildInsights": "voir l'aperçu du serveur"
+      }
+    },
+    "es": {
+      "helpCategories": {
+        "utility": "Utilidad",
+        "moderator": "Moderación",
+        "administrator": "Gestión",
+        "owner": "Propietario del servidor",
+        "game": "Juego"
+      },
+      "helpEmbed": {
+        "description": "Los parámetros entre [`[...]`](<https://discord.gg/qBdFH8BT2W>) son obligatorios, mientras que los parámetros entre [`<...>`](<https://discord.gg/qBdFH8BT2W>) son opcionales. Si necesitas ayuda, usa:",
+        "command": "Comando",
+        "server": "Utilizable solo en un servidor",
+        "mp": "Utilizable en mensaje privado",
+        "permissions": "Permisos necesarios para UwUhq",
+        "aliases": "Alias disponibles para este comando",
+        "bio": "Descripción del comando"
+      },
+      "panelModule": {
+        "antibot": "Añadir un bot",
+        "antiguildupdate": "Actualización del servidor",
+        "antiroleupdate": "Modificación de rol",
+        "antiroledelete": "Eliminación de rol",
+        "antirolecreate": "Creación de rol",
+        "antichannelupdate": "Modificación de canal",
+        "antichannelupdatepermission": "Modificación de los permisos de un canal",
+        "antiroleupdatepermission": "Modificación de los permisos de un rol",
+        "antichanneldelete": "Eliminación de canal",
+        "antichannelcreate": "Creación de canal",
+        "antithreaddelete": "Eliminación de hilo",
+        "antithreadcreate": "Creación de hilo",
+        "antitimeout": "Tiempo de espera de miembro",
+        "antiuntimeout": "Eliminación del tiempo de espera de un miembro",
+        "antikick": "Expulsión de miembro",
+        "antiban": "Baneo de miembro",
+        "antiunban": "Desbaneo de usuario",
+        "antideco": "Desconexión de miembro",
+        "antimove": "Movimiento de miembro",
+        "antideafen": "Silenciar a un miembro",
+        "antimute": "Silenciar a un miembro",
+        "antiwebhookupdate": "Modificación de webhook",
+        "antiroleadd": "Añadir rol a un miembro",
+        "antiroleremove": "Eliminar rol de un miembro",
+        "antilink": "Mensaje con un enlace",
+        "antispam": "Mensajes enviados demasiado rápido",
+        "antiping": "Mensaje que contiene una mención"
+      },
+      "panelFields": {
+        "cmd": "Comando: <cmd>",
+        "context": "Contexto: <context>",
+        "state": "Estado: <state>",
+        "permission": "Permiso: <state>",
+        "alert": "Alerta: <state>",
+        "automod": "Automod: <state>",
+        "sanction": "Sanción: <statut>",
+        "action": "Acción: <react>",
+        "allow": "Permitido: <allow>",
+        "time": "Intervalo: <time>",
+        "ignored": "Ignorado: <channel>",
+        "included": "Incluido: <set>",
+        "duration": "Duración"
+      },
+      "panelSanction": {
+        "PUBLIC": "Todos los miembros del servidor",
+        "ROLE": "Todos los usuarios con roles (<count>)",
+        "BAN": "Baneo del autor",
+        "TIMEOUT": "Tiempo de espera del autor",
+        "KICK": "Expulsión del autor",
+        "DERANK": "Eliminación de todos los roles del autor",
+        "WARN": "Advertencia para el autor",
+        "STRIKE": "Advertencia con sanciones graduales para el autor",
+        "NONE": "Ninguno",
+        "DISCORD": "Conteniendo una invitación de Discord",
+        "OTHER": "Conteniendo un enlace en general",
+        "IMAGE": "Conteniendo una imagen",
+        "EVERYONE": "Conteniendo una mención @everyone",
+        "HERE": "Conteniendo una mención @here",
+        "USER": "Conteniendo una mención de usuario",
+        "ROLEE": "Conteniendo una mención de rol",
+        "OWNERLIST": "Usuario en la lista de propietarios del servidor (<count>)",
+        "SYSTEMLIST": "Usuario en la lista de administradores del sistema del bot (<count>)",
+        "WHITELIST": "Usuario en la lista blanca del servidor (<count>)",
+        "INDEPENDENT": "Usuario independiente (<count>)",
+        "NONEUSER": "Ningún usuario"
+      },
+      "panelStateBtn": {
+        "disable": "Desactivar",
+        "enable": "Activar"
+      },
+      "panelPermBtn": "Permiso",
+      "panelLogsBtn": "Registros",
+      "panelCount": {
+        "antiban": "Baneo",
+        "antitimeout": "Tiempo de espera",
+        "antideco": "Desconexión",
+        "antikick": "Expulsión",
+        "antispam": "Mensaje",
+        "antimove": "Movimiento",
+        "antideafen": "Sordera",
+        "antimute": "Silencio",
+        "antiping": "Mención",
+        "owner": "Propietario del servidor",
+        "channel": "canal",
+        "channels": "s"
+      },
+      "tempvocMenuChannel": {
+        "placeholder": "Gestionar el canal",
+        "lock": "Bloquear el canal",
+        "unlock": "Desbloquear el canal",
+        "private": "Hacer el canal privado",
+        "public": "Hacer el canal público",
+        "rename": "Renombrar el canal",
+        "delete": "Eliminar el canal"
+      },
+      "tempvocMenuUser": {
+        "placeholder": "Gestionar miembros",
+        "claim": "Reclamar la propiedad",
+        "transfer": "Transferir la propiedad",
+        "add": "Permitir a un miembro unirse",
+        "remove": "Impedir que un miembro se una",
+        "limit": "Límite de miembros",
+        "disconnect": "Desconectar a un miembro"
+      },
+      "tempvocEmbed": {
+        "title": "Canales de voz temporales",
+        "description": "Puede restringir o gestionar el acceso a su canal. Si no se realizan modificaciones, se aplicarán los ajustes predeterminados según la configuración seleccionada.",
+        "fields": {
+          "value": {
+            "creator": "Propietario"
+          }
+        }
+      },
+      "permList": {
+        "CreateInstantInvite": "crear invitaciones",
+        "KickMembers": "expulsar miembros",
+        "BanMembers": "prohibir miembros",
+        "Administrator": "administrador",
+        "ManageChannels": "gestionar canales",
+        "ManageGuild": "gestionar servidor",
+        "ManageRoles": "gestionar roles",
+        "ManageWebhooks": "gestionar webhooks",
+        "ManageMessages": "gestionar mensajes",
+        "ManageEmojisAndStickers": "gestionar emojis y pegatinas",
+        "SendMessages": "enviar mensajes en este canal",
+        "SendMessagesInThreads": "enviar mensajes en hilos",
+        "StartEmbeddedActivities": "iniciar actividades integradas",
+        "ViewChannel": "ver este canal",
+        "ViewAuditLog": "ver el registro de auditoría",
+        "ReadMessageHistory": "leer el historial de mensajes",
+        "MentionEveryone": "mencionar a todos",
+        "UseExternalEmojis": "usar emojis externos",
+        "UseApplicationCommands": "usar comandos de aplicación",
+        "EmbedLinks": "incrustar enlaces",
+        "AttachFiles": "adjuntar archivos",
+        "AddReactions": "agregar reacciones",
+        "PrioritySpeaker": "hablante prioritario",
+        "Stream": "transmitir",
+        "UseVAD": "usar detección de actividad de voz",
+        "Connect": "conectarse a voz",
+        "Speak": "hablar en canal de voz",
+        "MuteMembers": "silenciar miembros",
+        "DeafenMembers": "atontar a miembros",
+        "MoveMembers": "mover miembros",
+        "UseExternalStickers": "usar pegatinas externas",
+        "ManageThreads": "gestionar hilos",
+        "CreatePublicThreads": "crear hilos públicos",
+        "CreatePrivateThreads": "crear hilos privados",
+        "ManageEvents": "gestionar eventos",
+        "ModerateMembers": "moderar miembros",
+        "ViewGuildInsights": "ver estadísticas del servidor"
+      }
+    },
+    "de": {
+      "helpCategories": {
+        "utility": "Dienstprogramm",
+        "moderator": "Moderation",
+        "administrator": "Verwaltung",
+        "owner": "Serverbesitzer",
+        "game": "Spiel"
+      },
+      "helpEmbed": {
+        "description": "Die Parameter zwischen [`[...]`](<https://discord.gg/qBdFH8BT2W>) sind obligatorisch, während die Parameter zwischen [`<...>`](<https://discord.gg/qBdFH8BT2W>) optional sind. Wenn du Hilfe benötigst, benutze:",
+        "command": "Befehl",
+        "server": "Nur auf einem Server verwendbar",
+        "mp": "In Direktnachrichten verwendbar",
+        "permissions": "Berechtigungen erforderlich für UwUhq",
+        "aliases": "Verfügbare Aliase für diesen Befehl",
+        "bio": "Befehlsbeschreibung"
+      },
+      "panelModule": {
+        "antibot": "Bot hinzufügen",
+        "antiguildupdate": "Server-Update",
+        "antiroleupdate": "Rollenänderung",
+        "antiroledelete": "Rollenlöschung",
+        "antirolecreate": "Rollen erstellen",
+        "antichannelupdate": "Kanaländerung",
+        "antichannelupdatepermission": "Änderung der Berechtigungen eines Kanals",
+        "antiroleupdatepermission": "Änderung der Berechtigungen einer Rolle",
+        "antichanneldelete": "Kanal löschen",
+        "antichannelcreate": "Kanal erstellen",
+        "antithreaddelete": "Themen löschen",
+        "antithreadcreate": "Thread erstellen",
+        "antitimeout": "Mitglied Timeout",
+        "antiuntimeout": "Aufhebung des Mitglieds-Timeouts",
+        "antikick": "Mitglied Kicken",
+        "antiban": "Mitglied Bann",
+        "antiunban": "Benutzer Entbannen",
+        "antideco": "Mitglied trennen",
+        "antimove": "Mitglied verschieben",
+        "antideafen": "Mitglied stummschalten",
+        "antimute": "Mitglied stummschalten",
+        "antiwebhookupdate": "Webhook ändern",
+        "antiroleadd": "Rolle einem Mitglied zuweisen",
+        "antiroleremove": "Rolle von einem Mitglied entfernen",
+        "antilink": "Nachricht mit Link",
+        "antispam": "Nachrichten zu schnell gesendet",
+        "antiping": "Nachricht mit Erwähnung"
+      },
+      "panelFields": {
+        "cmd": "Befehl: <cmd>",
+        "context": "Kontext: <context>",
+        "state": "Status: <state>",
+        "permission": "Berechtigung: <state>",
+        "alert": "Alarm: <state>",
+        "automod": "Automod: <state>",
+        "sanction": "Sanktion: <statut>",
+        "action": "Aktion: <react>",
+        "allow": "Erlaubt: <allow>",
+        "time": "Intervall: <time>",
+        "ignored": "Ignoriert: <channel>",
+        "included": "Enthalten: <set>",
+        "duration": "Dauer"
+      },
+      "panelSanction": {
+        "PUBLIC": "Alle Mitglieder des Servers",
+        "ROLE": "Alle Benutzer mit Rollen (<count>)",
+        "BAN": "Bannung des Autors",
+        "TIMEOUT": "Timeout des Autors",
+        "KICK": "Ausweisung des Autors",
+        "DERANK": "Entfernung aller Rollen des Autors",
+        "WARN": "Warnung für den Autor",
+        "STRIKE": "Warnung mit schrittweisen Sanktionen für den Autor",
+        "NONE": "Keine",
+        "DISCORD": "Enthält eine Discord-Einladung",
+        "OTHER": "Enthält einen allgemeinen Link",
+        "IMAGE": "Enthält ein Bild",
+        "EVERYONE": "Enthält eine @everyone-Erwähnung",
+        "HERE": "Enthält eine @here-Erwähnung",
+        "USER": "Enthält eine Benutzererwähnung",
+        "ROLEE": "Enthält eine Rollen-Erwähnung",
+        "OWNERLIST": "Benutzer in der Liste der Serverbesitzer (<count>)",
+        "SYSTEMLIST": "Benutzer in der Liste der Systemadministratoren des Bots (<count>)",
+        "WHITELIST": "Benutzer in der Whitelist des Servers (<count>)",
+        "INDEPENDENT": "Unabhängiger Benutzer (<count>)",
+        "NONEUSER": "Kein Benutzer"
+      },
+      "panelStateBtn": {
+        "disable": "Deaktivieren",
+        "enable": "Aktivieren"
+      },
+      "panelPermBtn": "Berechtigung",
+      "panelLogsBtn": "Protokolle",
+      "panelCount": {
+        "antiban": "Bann",
+        "antitimeout": "Timeout",
+        "antideco": "Trennen",
+        "antikick": "Kicken",
+        "antispam": "Nachricht",
+        "antimove": "Bewegung",
+        "antideafen": "Stummschaltung",
+        "antimute": "Stummschalten",
+        "antiping": "Erwähnung",
+        "owner": "Serverbesitzer",
+        "channel": "Kanal",
+        "channels": "e"
+      },
+      "tempvocMenuChannel": {
+        "placeholder": "Kanal verwalten",
+        "lock": "Kanal sperren",
+        "unlock": "Kanal entsperren",
+        "private": "Kanal privat machen",
+        "public": "Kanal öffentlich machen",
+        "rename": "Kanal umbenennen",
+        "delete": "Kanal löschen"
+      },
+      "tempvocMenuUser": {
+        "placeholder": "Mitglieder verwalten",
+        "claim": "Eigentum beanspruchen",
+        "transfer": "Eigentum übertragen",
+        "add": "Einem Mitglied beitreten erlauben",
+        "remove": "Ein Mitglied am Beitritt hindern",
+        "limit": "Mitgliederbegrenzung",
+        "disconnect": "Ein Mitglied trennen"
+      },
+      "tempvocEmbed": {
+        "title": "Temporäre Sprachkanäle",
+        "description": "Sie können den Zugang zu Ihrem Kanal einschränken oder verwalten. Wenn keine Änderungen vorgenommen werden, werden die Standardeinstellungen basierend auf der ausgewählten Konfiguration angewendet.",
+        "fields": {
+          "value": {
+            "creator": "Eigentümer"
+          }
+        }
+      },
+      "permList": {
+        "CreateInstantInvite": "Einladungen erstellen",
+        "KickMembers": "Mitglieder kicken",
+        "BanMembers": "Mitglieder bannen",
+        "Administrator": "Administrator",
+        "ManageChannels": "Kanäle verwalten",
+        "ManageGuild": "Server verwalten",
+        "ManageRoles": "Rollen verwalten",
+        "ManageWebhooks": "Webhooks verwalten",
+        "ManageMessages": "Nachrichten verwalten",
+        "ManageEmojisAndStickers": "Emojis und Sticker verwalten",
+        "SendMessages": "Nachrichten in diesem Kanal senden",
+        "SendMessagesInThreads": "Nachrichten in Threads senden",
+        "StartEmbeddedActivities": "eingebettete Aktivitäten starten",
+        "ViewChannel": "diesen Kanal anzeigen",
+        "ViewAuditLog": "Auditprotokoll anzeigen",
+        "ReadMessageHistory": "Nachrichtenverlauf lesen",
+        "MentionEveryone": "alle erwähnen",
+        "UseExternalEmojis": "externe Emojis verwenden",
+        "UseApplicationCommands": "Anwendungsbefehle verwenden",
+        "EmbedLinks": "Links einbetten",
+        "AttachFiles": "Dateien anhängen",
+        "AddReactions": "Reaktionen hinzufügen",
+        "PrioritySpeaker": "Prioritätssprecher",
+        "Stream": "streamen",
+        "UseVAD": "Sprachaktivitätserkennung verwenden",
+        "Connect": "mit der Stimme verbinden",
+        "Speak": "im Sprachkanal sprechen",
+        "MuteMembers": "Mitglieder stummschalten",
+        "DeafenMembers": "Mitglieder stummschalten",
+        "MoveMembers": "Mitglieder verschieben",
+        "UseExternalStickers": "externe Sticker verwenden",
+        "ManageThreads": "Threads verwalten",
+        "CreatePublicThreads": "öffentliche Threads erstellen",
+        "CreatePrivateThreads": "private Threads erstellen",
+        "ManageEvents": "Veranstaltungen verwalten",
+        "ModerateMembers": "Mitglieder moderieren",
+        "ViewGuildInsights": "server-einblicke anzeigen"
+      }
+    },
+    "it": {
+      "helpCategories": {
+        "utility": "Utilità",
+        "moderator": "Moderazione",
+        "administrator": "Gestione",
+        "owner": "Proprietario del server",
+        "game": "Gioco"
+      },
+      "helpEmbed": {
+        "description": "I parametri tra [`[...]`](<https://discord.gg/qBdFH8BT2W>) sono obbligatori, mentre i parametri tra [`<...>`](<https://discord.gg/qBdFH8BT2W>) sono facoltativi. Se hai bisogno di aiuto, usa:",
+        "command": "Comando",
+        "server": "Utilizzabile solo su un server",
+        "mp": "Utilizzabile nei messaggi privati",
+        "permissions": "Autorizzazioni richieste per UwUhq",
+        "aliases": "Alias disponibili per questo comando",
+        "bio": "Descrizione del comando"
+      },
+      "panelModule": {
+        "antibot": "Aggiunta di un bot",
+        "antiguildupdate": "Aggiornamento del server",
+        "antiroleupdate": "Modifica del ruolo",
+        "antiroledelete": "Eliminazione del ruolo",
+        "antirolecreate": "Creazione di un ruolo",
+        "antichannelupdate": "Modifica del canale",
+        "antichannelupdatepermission": "Modifica delle autorizzazioni di un canale",
+        "antiroleupdatepermission": "Modifica delle autorizzazioni di un ruolo",
+        "antichanneldelete": "Eliminazione del canale",
+        "antichannelcreate": "Creazione di un canale",
+        "antithreaddelete": "Eliminazione del thread",
+        "antithreadcreate": "Creazione di un thread",
+        "antitimeout": "Timeout del membro",
+        "antiuntimeout": "Rimozione del timeout del membro",
+        "antikick": "Espulsione del membro",
+        "antiban": "Bannimento del membro",
+        "antiunban": "Sbanimento utente",
+        "antideco": "Disconnessione del membro",
+        "antimove": "Spostamento del membro",
+        "antideafen": "Mettere in silenzioso un membro",
+        "antimute": "Mettere in mute un membro",
+        "antiwebhookupdate": "Modifica del webhook",
+        "antiroleadd": "Aggiungere un ruolo a un membro",
+        "antiroleremove": "Rimuovere un ruolo da un membro",
+        "antilink": "Messaggio contenente un link",
+        "antispam": "Messaggi inviati troppo velocemente",
+        "antiping": "Messaggio contenente una menzione"
+      },
+      "panelFields": {
+        "cmd": "Comando: <cmd>",
+        "context": "Contesto: <context>",
+        "state": "Stato: <state>",
+        "permission": "Permesso: <state>",
+        "alert": "Allerta: <state>",
+        "automod": "Automod: <state>",
+        "sanction": "Sanzione: <statut>",
+        "action": "Azione: <react>",
+        "allow": "Consentito: <allow>",
+        "time": "Intervallo: <time>",
+        "ignored": "Ignorato: <channel>",
+        "included": "Incluso: <set>",
+        "duration": "Durata"
+      },
+      "panelSanction": {
+        "PUBLIC": "Tutti i membri del server",
+        "ROLE": "Tutti gli utenti con ruoli (<count>)",
+        "BAN": "Bannimento dell'autore",
+        "TIMEOUT": "Timeout dell'autore",
+        "KICK": "Espulsione dell'autore",
+        "DERANK": "Rimozione di tutti i ruoli dell'autore",
+        "WARN": "Avvertimento per l'autore",
+        "STRIKE": "Avvertimento con sanzioni graduali per l'autore",
+        "NONE": "Nessuna",
+        "DISCORD": "Contenente un invito Discord",
+        "OTHER": "Contenente un link generico",
+        "IMAGE": "Contenente un'immagine",
+        "EVERYONE": "Contenente una menzione @everyone",
+        "HERE": "Contenente una menzione @here",
+        "USER": "Contenente una menzione utente",
+        "ROLEE": "Contenente una menzione di ruolo",
+        "OWNERLIST": "Utente nella lista dei proprietari del server (<count>)",
+        "SYSTEMLIST": "Utente nella lista degli amministratori di sistema del bot (<count>)",
+        "WHITELIST": "Utente nella whitelist del server (<count>)",
+        "INDEPENDENT": "Utente indipendente (<count>)",
+        "NONEUSER": "Nessun utente"
+      },
+      "panelStateBtn": {
+        "disable": "Disabilitare",
+        "enable": "Abilitare"
+      },
+      "panelPermBtn": "Permesso",
+      "panelLogsBtn": "Registri",
+      "panelCount": {
+        "antiban": "Bannimento",
+        "antitimeout": "Timeout",
+        "antideco": "Disconnessione",
+        "antikick": "Espulsione",
+        "antispam": "Messaggio",
+        "antimove": "Spostamento",
+        "antideafen": "Disattivare",
+        "antimute": "Silenzioso",
+        "antiping": "Menzione",
+        "owner": "Proprietario del server",
+        "channel": "canale",
+        "channels": "i"
+      },
+      "tempvocMenuChannel": {
+        "placeholder": "Gestire il canale",
+        "lock": "Bloccare il canale",
+        "unlock": "Sbloccare il canale",
+        "private": "Rendere il canale privato",
+        "public": "Rendere il canale pubblico",
+        "rename": "Rinomina il canale",
+        "delete": "Eliminare il canale"
+      },
+      "tempvocMenuUser": {
+        "placeholder": "Gestire i membri",
+        "claim": "Rivendicare la proprietà",
+        "transfer": "Trasferire la proprietà",
+        "add": "Consentire a un membro di unirsi",
+        "remove": "Impedire a un membro di unirsi",
+        "limit": "Limite di membri",
+        "disconnect": "Disconnettere un membro"
+      },
+      "tempvocEmbed": {
+        "title": "Canali vocali temporanei",
+        "description": "Puoi limitare o gestire l'accesso al tuo canale. Se non vengono apportate modifiche, le impostazioni predefinite verranno applicate in base alla configurazione selezionata.",
+        "fields": {
+          "value": {
+            "creator": "Proprietario"
+          }
+        }
+      },
+      "permList": {
+        "CreateInstantInvite": "creare inviti",
+        "KickMembers": "espellere membri",
+        "BanMembers": "bannare membri",
+        "Administrator": "amministratore",
+        "ManageChannels": "gestire i canali",
+        "ManageGuild": "gestire il server",
+        "ManageRoles": "gestire i ruoli",
+        "ManageWebhooks": "gestire i webhook",
+        "ManageMessages": "gestire i messaggi",
+        "ManageEmojisAndStickers": "gestire emoji e adesivi",
+        "SendMessages": "inviare messaggi in questo canale",
+        "SendMessagesInThreads": "inviare messaggi nei thread",
+        "StartEmbeddedActivities": "avviare attività integrate",
+        "ViewChannel": "visualizzare questo canale",
+        "ViewAuditLog": "visualizzare il registro delle attività",
+        "ReadMessageHistory": "leggere la cronologia dei messaggi",
+        "MentionEveryone": "menzionare tutti",
+        "UseExternalEmojis": "usare emoji esterni",
+        "UseApplicationCommands": "usare comandi dell'applicazione",
+        "EmbedLinks": "incorporare link",
+        "AttachFiles": "allegare file",
+        "AddReactions": "aggiungere reazioni",
+        "PrioritySpeaker": "parlatore prioritario",
+        "Stream": "trasmettere",
+        "UseVAD": "utilizzare il rilevamento dell'attività vocale",
+        "Connect": "connettersi alla voce",
+        "Speak": "parlare nel canale vocale",
+        "MuteMembers": "mutare membri",
+        "DeafenMembers": "rendere i membri sordi",
+        "MoveMembers": "spostare membri",
+        "UseExternalStickers": "usare adesivi esterni",
+        "ManageThreads": "gestire i thread",
+        "CreatePublicThreads": "creare thread pubblici",
+        "CreatePrivateThreads": "creare thread privati",
+        "ManageEvents": "gestire gli eventi",
+        "ModerateMembers": "moderare i membri",
+        "ViewGuildInsights": "visualizza le statistiche del server"
+      }
+    },
+    "pt": {
+      "helpCategories": {
+        "utility": "Utilitário",
+        "moderator": "Moderação",
+        "administrator": "Gestão",
+        "owner": "Proprietário do servidor",
+        "game": "Jogo"
+      },
+      "helpEmbed": {
+        "description": "Os parâmetros entre [`[...]`](<https://discord.gg/qBdFH8BT2W>) são obrigatórios, enquanto os parâmetros entre [`<...>`](<https://discord.gg/qBdFH8BT2W>) são opcionais. Se você precisar de ajuda, use:",
+        "command": "Comando",
+        "server": "Usável apenas em um servidor",
+        "mp": "Usável em mensagem privada",
+        "permissions": "Permissões necessárias para UwUhq",
+        "aliases": "Apelidos disponíveis para este comando",
+        "bio": "Descrição do comando"
+      },
+      "panelModule": {
+        "antibot": "Adicionar um bot",
+        "antiguildupdate": "Atualização do servidor",
+        "antiroleupdate": "Modificação de cargo",
+        "antiroledelete": "Exclusão de cargo",
+        "antirolecreate": "Criação de cargo",
+        "antichannelupdate": "Modificação de canal",
+        "antichannelupdatepermission": "Modificação das permissões de um canal",
+        "antiroleupdatepermission": "Modificação das permissões de um cargo",
+        "antichanneldelete": "Exclusão de canal",
+        "antichannelcreate": "Criação de canal",
+        "antithreaddelete": "Exclusão de tópico",
+        "antithreadcreate": "Criação de tópico",
+        "antitimeout": "Timeout do membro",
+        "antiuntimeout": "Remoção do timeout do membro",
+        "antikick": "Expulsão de membro",
+        "antiban": "Banimento de membro",
+        "antiunban": "Desbanimento de usuário",
+        "antideco": "Desconexão de membro",
+        "antimove": "Movimento de membro",
+        "antideafen": "Silenciar membro",
+        "antimute": "Mutar membro",
+        "antiwebhookupdate": "Modificação de webhook",
+        "antiroleadd": "Adicionar cargo a um membro",
+        "antiroleremove": "Remover cargo de um membro",
+        "antilink": "Mensagem contendo um link",
+        "antispam": "Mensagens enviadas muito rapidamente",
+        "antiping": "Mensagem contendo uma menção"
+      },
+      "panelFields": {
+        "cmd": "Comando: <cmd>",
+        "context": "Contexto: <context>",
+        "state": "Estado: <state>",
+        "permission": "Permissão: <state>",
+        "alert": "Alerta: <state>",
+        "automod": "Automod: <state>",
+        "sanction": "Sanção: <statut>",
+        "action": "Ação: <react>",
+        "allow": "Permitido: <allow>",
+        "time": "Intervalo: <time>",
+        "ignored": "Ignorado: <channel>",
+        "included": "Incluído: <set>",
+        "duration": "Duração"
+      },
+      "panelSanction": {
+        "PUBLIC": "Todos os membros do servidor",
+        "ROLE": "Todos os usuários com papéis (<count>)",
+        "BAN": "Banimento do autor",
+        "TIMEOUT": "Timeout do autor",
+        "KICK": "Expulsão do autor",
+        "DERANK": "Remoção de todos os papéis do autor",
+        "WARN": "Aviso para o autor",
+        "STRIKE": "Aviso com sanções graduais para o autor",
+        "NONE": "Nenhuma",
+        "DISCORD": "Contendo um convite do Discord",
+        "OTHER": "Contendo um link geral",
+        "IMAGE": "Contendo uma imagem",
+        "EVERYONE": "Contendo uma menção @everyone",
+        "HERE": "Contendo uma menção @here",
+        "USER": "Contendo uma menção a um usuário",
+        "ROLEE": "Contendo uma menção a um cargo",
+        "OWNERLIST": "Usuário na lista de proprietários do servidor (<count>)",
+        "SYSTEMLIST": "Usuário na lista de administradores do sistema do bot (<count>)",
+        "WHITELIST": "Usuário na lista de permissões do servidor (<count>)",
+        "INDEPENDENT": "Usuário independente (<count>)",
+        "NONEUSER": "Nenhum usuário"
+      },
+      "panelStateBtn": {
+        "disable": "Desativar",
+        "enable": "Ativar"
+      },
+      "panelPermBtn": "Permissão",
+      "panelLogsBtn": "Registros",
+      "panelCount": {
+        "antiban": "Banimento",
+        "antitimeout": "Timeout",
+        "antideco": "Desconexão",
+        "antikick": "Expulsão",
+        "antispam": "Mensagem",
+        "antimove": "Movimento",
+        "antideafen": "Silenciar",
+        "antimute": "Mudo",
+        "antiping": "Menção",
+        "owner": "Proprietário do servidor",
+        "channel": "canal",
+        "channels": "s"
+      },
+      "tempvocMenuChannel": {
+        "placeholder": "Gerenciar o canal",
+        "lock": "Bloquear o canal",
+        "unlock": "Desbloquear o canal",
+        "private": "Tornar o canal privado",
+        "public": "Tornar o canal público",
+        "rename": "Renomear o canal",
+        "delete": "Excluir o canal"
+      },
+      "tempvocMenuUser": {
+        "placeholder": "Gerenciar membros",
+        "claim": "Reivindicar a propriedade",
+        "transfer": "Transferir a propriedade",
+        "add": "Permitir que um membro entre",
+        "remove": "Impedir que um membro entre",
+        "limit": "Limite de membros",
+        "disconnect": "Desconectar um membro"
+      },
+      "tempvocEmbed": {
+        "title": "Canais de voz temporários",
+        "description": "Você pode restringir ou gerenciar o acesso ao seu canal. Se nenhuma modificação for feita, as configurações padrão serão aplicadas com base na configuração selecionada.",
+        "fields": {
+          "value": {
+            "creator": "Proprietário"
+          }
+        }
+      },
+      "permList": {
+        "CreateInstantInvite": "criar convites",
+        "KickMembers": "expulsar membros",
+        "BanMembers": "banir membros",
+        "Administrator": "administrador",
+        "ManageChannels": "gerenciar canais",
+        "ManageGuild": "gerenciar servidor",
+        "ManageRoles": "gerenciar cargos",
+        "ManageWebhooks": "gerenciar webhooks",
+        "ManageMessages": "gerenciar mensagens",
+        "ManageEmojisAndStickers": "gerenciar emojis e adesivos",
+        "SendMessages": "enviar mensagens neste canal",
+        "SendMessagesInThreads": "enviar mensagens em tópicos",
+        "StartEmbeddedActivities": "iniciar atividades integradas",
+        "ViewChannel": "ver este canal",
+        "ViewAuditLog": "ver o registro de auditoria",
+        "ReadMessageHistory": "ler o histórico de mensagens",
+        "MentionEveryone": "mencionar todos",
+        "UseExternalEmojis": "usar emojis externos",
+        "UseApplicationCommands": "usar comandos de aplicativo",
+        "EmbedLinks": "incorporar links",
+        "AttachFiles": "anexar arquivos",
+        "AddReactions": "adicionar reações",
+        "PrioritySpeaker": "falante prioritário",
+        "Stream": "transmitir",
+        "UseVAD": "usar detecção de atividade de voz",
+        "Connect": "conectar ao voz",
+        "Speak": "falar no canal de voz",
+        "MuteMembers": "silenciar membros",
+        "DeafenMembers": "deafonar membros",
+        "MoveMembers": "mover membros",
+        "UseExternalStickers": "usar adesivos externos",
+        "ManageThreads": "gerenciar tópicos",
+        "CreatePublicThreads": "criar tópicos públicos",
+        "CreatePrivateThreads": "criar tópicos privados",
+        "ManageEvents": "gerenciar eventos",
+        "ModerateMembers": "moderar membros",
+        "ViewGuildInsights": "ver informações do servidor"
+      }
+    },
+    "ru": {
+      "helpCategories": {
+        "utility": "Утилита",
+        "moderator": "Модерация",
+        "administrator": "Управление",
+        "owner": "Владелец сервера",
+        "game": "Игра"
+      },
+      "helpEmbed": {
+        "description": "Параметры между [`[...]`](<https://discord.gg/qBdFH8BT2W>) обязательны, в то время как параметры между [`<...>`](<https://discord.gg/qBdFH8BT2W>) являются необязательными. Если вам нужна помощь, используйте:",
+        "command": "Команда",
+        "server": "Используется только на сервере",
+        "mp": "Используется в личных сообщениях",
+        "permissions": "Необходимые разрешения для UwUhq",
+        "aliases": "Доступные псевдонимы для этой команды",
+        "bio": "Описание команды"
+      },
+      "panelModule": {
+        "antibot": "Добавление бота",
+        "antiguildupdate": "Обновление сервера",
+        "antiroleupdate": "Изменение роли",
+        "antiroledelete": "Удаление роли",
+        "antirolecreate": "Создание роли",
+        "antichannelupdate": "Изменение канала",
+        "antichannelupdatepermission": "Изменение разрешений канала",
+        "antiroleupdatepermission": "Изменение разрешений роли",
+        "antichanneldelete": "Удаление канала",
+        "antichannelcreate": "Создание канала",
+        "antithreaddelete": "Удаление темы",
+        "antithreadcreate": "Создание темы",
+        "antitimeout": "Время ожидания участника",
+        "antiuntimeout": "Снятие тайм-аута участника",
+        "antikick": "Изгнание участника",
+        "antiban": "Бан участника",
+        "antiunban": "Разбан пользователя",
+        "antideco": "Отключение участника",
+        "antimove": "Перемещение участника",
+        "antideafen": "Заглушение участника",
+        "antimute": "Отключение звука участника",
+        "antiwebhookupdate": "Изменение вебхука",
+        "antiroleadd": "Добавление роли участнику",
+        "antiroleremove": "Удаление роли у участника",
+        "antilink": "Сообщение с ссылкой",
+        "antispam": "Сообщения отправляются слишком быстро",
+        "antiping": "Сообщение с упоминанием"
+      },
+      "panelFields": {
+        "cmd": "Команда: <cmd>",
+        "context": "Контекст: <context>",
+        "state": "Состояние: <state>",
+        "permission": "Разрешение: <state>",
+        "alert": "Оповещение: <state>",
+        "automod": "Автомодерация: <state>",
+        "sanction": "Наказание: <statut>",
+        "action": "Действие: <react>",
+        "allow": "Разрешено: <allow>",
+        "time": "Интервал: <time>",
+        "ignored": "Игнорируется: <channel>",
+        "included": "Включено: <set>",
+        "duration": "Продолжительность"
+      },
+      "panelSanction": {
+        "PUBLIC": "Все члены сервера",
+        "ROLE": "Все пользователи с ролями (<count>)",
+        "BAN": "Бан автора",
+        "TIMEOUT": "Тайм-аут автора",
+        "KICK": "Исключение автора",
+        "DERANK": "Удаление всех ролей автора",
+        "WARN": "Предупреждение для автора",
+        "STRIKE": "Предупреждение с постепенными санкциями для автора",
+        "NONE": "Нет",
+        "DISCORD": "Содержащий приглашение в Discord",
+        "OTHER": "Содержащий общую ссылку",
+        "IMAGE": "Содержащий изображение",
+        "EVERYONE": "Содержащий упоминание @everyone",
+        "HERE": "Содержащий упоминание @here",
+        "USER": "Содержащий упоминание пользователя",
+        "ROLEE": "Содержащий упоминание роли",
+        "OWNERLIST": "Пользователь в списке владельцев сервера (<count>)",
+        "SYSTEMLIST": "Пользователь в списке системных администраторов бота (<count>)",
+        "WHITELIST": "Пользователь в белом списке сервера (<count>)",
+        "INDEPENDENT": "Независимый пользователь (<count>)",
+        "NONEUSER": "Нет пользователя"
+      },
+      "panelStateBtn": {
+        "disable": "Отключить",
+        "enable": "Включить"
+      },
+      "panelPermBtn": "Разрешение",
+      "panelLogsBtn": "Журналы",
+      "panelCount": {
+        "antiban": "Бан",
+        "antitimeout": "Тайм-аут",
+        "antideco": "Отключение",
+        "antikick": "Изгнание",
+        "antispam": "Сообщение",
+        "antimove": "Перемещение",
+        "antideafen": "Оглушение",
+        "antimute": "Мут",
+        "antiping": "Упоминание",
+        "owner": "Владелец сервера",
+        "channel": "канал",
+        "channels": "и"
+      },
+      "tempvocMenuChannel": {
+        "placeholder": "Управление каналом",
+        "lock": "Заблокировать канал",
+        "unlock": "Разблокировать канал",
+        "private": "Сделать канал приватным",
+        "public": "Сделать канал публичным",
+        "rename": "Переименовать канал",
+        "delete": "Удалить канал"
+      },
+      "tempvocMenuUser": {
+        "placeholder": "Управление участниками",
+        "claim": "Заявить права на владение",
+        "transfer": "Передать владение",
+        "add": "Разрешить участнику присоединиться",
+        "remove": "Запретить участнику присоединяться",
+        "limit": "Лимит участников",
+        "disconnect": "Отключить участника"
+      },
+      "tempvocEmbed": {
+        "title": "Временные голосовые каналы",
+        "description": "Вы можете ограничить или управлять доступом к вашему каналу. Если изменения не будут внесены, будут применены настройки по умолчанию в зависимости от выбранной конфигурации.",
+        "fields": {
+          "value": {
+            "creator": "Владелец"
+          }
+        }
+      },
+      "permList": {
+        "CreateInstantInvite": "создавать приглашения",
+        "KickMembers": "исключать участников",
+        "BanMembers": "банить участников",
+        "Administrator": "администратор",
+        "ManageChannels": "управлять каналами",
+        "ManageGuild": "управлять сервером",
+        "ManageRoles": "управлять ролями",
+        "ManageWebhooks": "управлять вебхуками",
+        "ManageMessages": "управлять сообщениями",
+        "ManageEmojisAndStickers": "управлять эмодзи и наклейками",
+        "SendMessages": "отправлять сообщения в этом канале",
+        "SendMessagesInThreads": "отправлять сообщения в темах",
+        "StartEmbeddedActivities": "запускать встроенные активности",
+        "ViewChannel": "просматривать этот канал",
+        "ViewAuditLog": "просматривать журнал аудита",
+        "ReadMessageHistory": "чтение истории сообщений",
+        "MentionEveryone": "упомянуть всех",
+        "UseExternalEmojis": "использовать внешние эмодзи",
+        "UseApplicationCommands": "использовать команды приложения",
+        "EmbedLinks": "встраивать ссылки",
+        "AttachFiles": "прикреплять файлы",
+        "AddReactions": "добавлять реакции",
+        "PrioritySpeaker": "приоритетный спикер",
+        "Stream": "трансляция",
+        "UseVAD": "использовать детекцию голосовой активности",
+        "Connect": "подключиться к голосу",
+        "Speak": "говорить в голосовом канале",
+        "MuteMembers": "отключить звук участников",
+        "DeafenMembers": "оглушить участников",
+        "MoveMembers": "перемещать участников",
+        "UseExternalStickers": "использовать внешние наклейки",
+        "ManageThreads": "управлять темами",
+        "CreatePublicThreads": "создавать публичные темы",
+        "CreatePrivateThreads": "создавать приватные темы",
+        "ManageEvents": "управлять событиями",
+        "ModerateMembers": "модерировать участников",
+        "ViewGuildInsights": "просмотр аналитики сервера"
+      }
+    },
+    "ja": {
+      "helpCategories": {
+        "utility": "ユーティリティ",
+        "moderator": "モデレーション",
+        "administrator": "管理",
+        "owner": "サーバーオーナー",
+        "game": "ゲーム"
+      },
+      "helpEmbed": {
+        "description": "[`[...]`](<https://discord.gg/qBdFH8BT2W>) 内のパラメーターは必須であり、[`<...>`](<https://discord.gg/qBdFH8BT2W>) 内のパラメーターはオプションです。助けが必要な場合は、次を使用してください:",
+        "command": "コマンド",
+        "server": "サーバーでのみ使用可能",
+        "mp": "ダイレクトメッセージで使用可能",
+        "permissions": "UwUhq に必要な権限",
+        "aliases": "このコマンドで使用可能な別名",
+        "bio": "コマンドの説明"
+      },
+      "panelModule": {
+        "antibot": "ボットの追加",
+        "antiguildupdate": "サーバーの更新",
+        "antiroleupdate": "役職の変更",
+        "antiroledelete": "役職の削除",
+        "antirolecreate": "役職の作成",
+        "antichannelupdate": "チャンネルの変更",
+        "antichannelupdatepermission": "チャンネルの権限の変更",
+        "antiroleupdatepermission": "ロールの権限の変更",
+        "antichanneldelete": "チャンネルの削除",
+        "antichannelcreate": "チャンネルの作成",
+        "antithreaddelete": "スレッドの削除",
+        "antithreadcreate": "スレッドの作成",
+        "antitimeout": "メンバータイムアウト",
+        "antiuntimeout": "メンバータイムアウトの解除",
+        "antikick": "メンバーキック",
+        "antiban": "メンバーバン",
+        "antiunban": "ユーザーのアンバン",
+        "antideco": "メンバーの切断",
+        "antimove": "メンバー移動",
+        "antideafen": "メンバーをミュート",
+        "antimute": "メンバーをミュート",
+        "antiwebhookupdate": "Webhookの変更",
+        "antiroleadd": "メンバーに役職を追加",
+        "antiroleremove": "メンバーから役職を削除",
+        "antilink": "リンクを含むメッセージ",
+        "antispam": "メッセージが速すぎる",
+        "antiping": "メンションを含むメッセージ"
+      },
+      "panelFields": {
+        "cmd": "コマンド: <cmd>",
+        "context": "コンテキスト: <context>",
+        "state": "状態: <state>",
+        "permission": "許可: <state>",
+        "alert": "アラート: <state>",
+        "automod": "自動モデレーション: <state>",
+        "sanction": "制裁: <statut>",
+        "action": "アクション: <react>",
+        "allow": "許可: <allow>",
+        "time": "間隔: <time>",
+        "ignored": "無視: <channel>",
+        "included": "含む: <set>",
+        "duration": "期間"
+      },
+      "panelSanction": {
+        "PUBLIC": "サーバーの全メンバー",
+        "ROLE": "役割を持つすべてのユーザー (<count>)",
+        "BAN": "作者のバン",
+        "TIMEOUT": "著者のタイムアウト",
+        "KICK": "著者の追放",
+        "DERANK": "著者のすべての役職の削除",
+        "WARN": "著者への警告",
+        "STRIKE": "著者への段階的な制裁を伴う警告",
+        "NONE": "なし",
+        "DISCORD": "Discordの招待を含む",
+        "OTHER": "一般的なリンクを含む",
+        "IMAGE": "画像を含む",
+        "EVERYONE": "@everyoneのメンションを含む",
+        "HERE": "@hereのメンションを含む",
+        "USER": "ユーザーメンションを含む",
+        "ROLEE": "ロールメンションを含む",
+        "OWNERLIST": "サーバー所有者リスト内のユーザー (<count>)",
+        "SYSTEMLIST": "ボットのシステム管理者リスト内のユーザー (<count>)",
+        "WHITELIST": "サーバーのホワイトリスト内のユーザー (<count>)",
+        "INDEPENDENT": "独立したユーザー (<count>)",
+        "NONEUSER": "ユーザーなし"
+      },
+      "panelStateBtn": {
+        "disable": "無効にする",
+        "enable": "有効にする"
+      },
+      "panelPermBtn": "権限",
+      "panelLogsBtn": "ログ",
+      "panelCount": {
+        "antiban": "バン",
+        "antitimeout": "タイムアウト",
+        "antideco": "切断",
+        "antikick": "キック",
+        "antispam": "メッセージ",
+        "antimove": "移動",
+        "antideafen": "ミュート",
+        "antimute": "ミュート",
+        "antiping": "メンション",
+        "owner": "サーバー所有者",
+        "channel": "チャンネル",
+        "channels": ""
+      },
+      "tempvocMenuChannel": {
+        "placeholder": "チャンネルを管理する",
+        "lock": "チャンネルをロック",
+        "unlock": "チャンネルのロック解除",
+        "private": "チャンネルをプライベートにする",
+        "public": "チャンネルを公開する",
+        "rename": "チャンネル名を変更",
+        "delete": "チャンネルを削除"
+      },
+      "tempvocMenuUser": {
+        "placeholder": "メンバーを管理する",
+        "claim": "所有権を主張する",
+        "transfer": "所有権を譲渡する",
+        "add": "メンバーの参加を許可する",
+        "remove": "メンバーの参加を禁止する",
+        "limit": "メンバー制限",
+        "disconnect": "メンバーを切断する"
+      },
+      "tempvocEmbed": {
+        "title": "一時的なボイスチャンネル",
+        "description": "チャンネルへのアクセスを制限または管理できます。変更が行われない場合、選択した設定に基づいてデフォルトの設定が適用されます。",
+        "fields": {
+          "value": {
+            "creator": "所有者"
+          }
+        }
+      },
+      "permList": {
+        "CreateInstantInvite": "招待を作成",
+        "KickMembers": "メンバーをキック",
+        "BanMembers": "メンバーをBAN",
+        "Administrator": "管理者",
+        "ManageChannels": "チャンネルを管理",
+        "ManageGuild": "サーバーを管理",
+        "ManageRoles": "ロールを管理",
+        "ManageWebhooks": "Webhookを管理",
+        "ManageMessages": "メッセージを管理",
+        "ManageEmojisAndStickers": "絵文字とステッカーを管理",
+        "SendMessages": "このチャンネルでメッセージを送信",
+        "SendMessagesInThreads": "スレッドでメッセージを送信",
+        "StartEmbeddedActivities": "組み込みのアクティビティを開始",
+        "ViewChannel": "このチャンネルを見る",
+        "ViewAuditLog": "監査ログを見る",
+        "ReadMessageHistory": "メッセージ履歴を読む",
+        "MentionEveryone": "全員をメンションする",
+        "UseExternalEmojis": "外部絵文字を使う",
+        "UseApplicationCommands": "アプリケーションコマンドを使用する",
+        "EmbedLinks": "リンクを埋め込む",
+        "AttachFiles": "ファイルを添付する",
+        "AddReactions": "リアクションを追加する",
+        "PrioritySpeaker": "優先スピーカー",
+        "Stream": "ストリーミング",
+        "UseVAD": "音声活動検出を使用",
+        "Connect": "ボイスに接続する",
+        "Speak": "ボイスチャンネルで話す",
+        "MuteMembers": "メンバーをミュートする",
+        "DeafenMembers": "メンバーを耳を聞こえなくする",
+        "MoveMembers": "メンバーを移動する",
+        "UseExternalStickers": "外部ステッカーを使用する",
+        "ManageThreads": "スレッドを管理する",
+        "CreatePublicThreads": "公開スレッドを作成する",
+        "CreatePrivateThreads": "プライベートスレッドを作成する",
+        "ManageEvents": "イベントを管理する",
+        "ModerateMembers": "メンバーをモデレートする",
+        "ViewGuildInsights": "サーバーインサイトを見る"
+      }
+    },
+    "zh": {
+      "helpCategories": {
+        "utility": "工具",
+        "moderator": "版主",
+        "administrator": "管理",
+        "owner": "服务器所有者",
+        "game": "游戏"
+      },
+      "helpEmbed": {
+        "description": "[`[...]`](<https://discord.gg/qBdFH8BT2W>) 之间的参数是必需的，而[`<...>`](<https://discord.gg/qBdFH8BT2W>) 之间的参数是可选的。如果您需要帮助，请使用：",
+        "command": "命令",
+        "server": "仅可在服务器上使用",
+        "mp": "可在私人消息中使用",
+        "permissions": "UwUhq 所需权限",
+        "aliases": "此指令的可用别名",
+        "bio": "指令说明"
+      },
+      "panelModule": {
+        "antibot": "添加一个机器人",
+        "antiguildupdate": "服务器更新",
+        "antiroleupdate": "角色修改",
+        "antiroledelete": "删除角色",
+        "antirolecreate": "创建角色",
+        "antichannelupdate": "频道修改",
+        "antichannelupdatepermission": "修改频道权限",
+        "antiroleupdatepermission": "修改角色权限",
+        "antichanneldelete": "删除频道",
+        "antichannelcreate": "创建频道",
+        "antithreaddelete": "删除话题",
+        "antithreadcreate": "创建话题",
+        "antitimeout": "成员超时",
+        "antiuntimeout": "取消成员超时",
+        "antikick": "踢出成员",
+        "antiban": "禁赛成员",
+        "antiunban": "解除用户禁令",
+        "antideco": "成员断开连接",
+        "antimove": "成员移动",
+        "antideafen": "成员静音",
+        "antimute": "成员禁音",
+        "antiwebhookupdate": "修改Webhook",
+        "antiroleadd": "为成员添加角色",
+        "antiroleremove": "从成员删除角色",
+        "antilink": "包含链接的消息",
+        "antispam": "消息发送过快",
+        "antiping": "包含提及的消息"
+      },
+      "panelFields": {
+        "cmd": "命令: <cmd>",
+        "context": "上下文: <context>",
+        "state": "状态: <state>",
+        "permission": "权限: <state>",
+        "alert": "警报: <state>",
+        "automod": "自动审核: <state>",
+        "sanction": "制裁: <statut>",
+        "action": "操作: <react>",
+        "allow": "允许: <allow>",
+        "time": "间隔: <time>",
+        "ignored": "忽略: <channel>",
+        "included": "包含: <set>",
+        "duration": "持续时间"
+      },
+      "panelSanction": {
+        "PUBLIC": "服务器的所有成员",
+        "ROLE": "所有拥有角色的用户 (<count>)",
+        "BAN": "作者的封禁",
+        "TIMEOUT": "作者的超时",
+        "KICK": "作者的驱逐",
+        "DERANK": "删除作者的所有角色",
+        "WARN": "给作者的警告",
+        "STRIKE": "给作者的逐步制裁警告",
+        "NONE": "无",
+        "DISCORD": "包含 Discord 邀请",
+        "OTHER": "包含普通链接",
+        "IMAGE": "包含图片",
+        "EVERYONE": "包含 @everyone 提及",
+        "HERE": "包含 @here 提及",
+        "USER": "包含用户提及",
+        "ROLEE": "包含角色提及",
+        "OWNERLIST": "服务器所有者列表中的用户 (<count>)",
+        "SYSTEMLIST": "机器人系统管理员列表中的用户 (<count>)",
+        "WHITELIST": "服务器白名单中的用户 (<count>)",
+        "INDEPENDENT": "独立用户 (<count>)",
+        "NONEUSER": "没有用户"
+      },
+      "panelStateBtn": {
+        "disable": "禁用",
+        "enable": "启用"
+      },
+      "panelPermBtn": "权限",
+      "panelLogsBtn": "日志",
+      "panelCount": {
+        "antiban": "封禁",
+        "antitimeout": "超时",
+        "antideco": "断开连接",
+        "antikick": "踢出",
+        "antispam": "信息",
+        "antimove": "移动",
+        "antideafen": "静音",
+        "antimute": "静音",
+        "antiping": "提及",
+        "owner": "服务器所有者",
+        "channel": "频道",
+        "channels": ""
+      },
+      "tempvocMenuChannel": {
+        "placeholder": "管理频道",
+        "lock": "锁定频道",
+        "unlock": "解锁频道",
+        "private": "将频道设为私密",
+        "public": "将频道设为公开",
+        "rename": "重命名频道",
+        "delete": "删除频道"
+      },
+      "tempvocMenuUser": {
+        "placeholder": "管理成员",
+        "claim": "申请所有权",
+        "transfer": "转让所有权",
+        "add": "允许成员加入",
+        "remove": "阻止成员加入",
+        "limit": "成员限制",
+        "disconnect": "断开成员连接"
+      },
+      "tempvocEmbed": {
+        "title": "临时语音频道",
+        "description": "您可以限制或管理对频道的访问。如果没有进行修改，将根据选择的配置应用默认设置。",
+        "fields": {
+          "value": {
+            "creator": "所有者"
+          }
+        }
+      },
+      "permList": {
+        "CreateInstantInvite": "创建邀请",
+        "KickMembers": "踢出成员",
+        "BanMembers": "封禁成员",
+        "Administrator": "管理员",
+        "ManageChannels": "管理频道",
+        "ManageGuild": "管理服务器",
+        "ManageRoles": "管理角色",
+        "ManageWebhooks": "管理 Webhooks",
+        "ManageMessages": "管理消息",
+        "ManageEmojisAndStickers": "管理表情符号和贴纸",
+        "SendMessages": "在这个频道发送消息",
+        "SendMessagesInThreads": "在线程中发送消息",
+        "StartEmbeddedActivities": "启动嵌入式活动",
+        "ViewChannel": "查看此频道",
+        "ViewAuditLog": "查看审计日志",
+        "ReadMessageHistory": "查看消息历史",
+        "MentionEveryone": "提及所有人",
+        "UseExternalEmojis": "使用外部表情符号",
+        "UseApplicationCommands": "使用应用程序命令",
+        "EmbedLinks": "嵌入链接",
+        "AttachFiles": "附加文件",
+        "AddReactions": "添加反应",
+        "PrioritySpeaker": "优先发言",
+        "Stream": "直播",
+        "UseVAD": "使用语音活动检测",
+        "Connect": "连接到语音",
+        "Speak": "在语音频道中讲话",
+        "MuteMembers": "静音成员",
+        "DeafenMembers": "让成员无法听到",
+        "MoveMembers": "移动成员",
+        "UseExternalStickers": "使用外部贴纸",
+        "ManageThreads": "管理线程",
+        "CreatePublicThreads": "创建公开线程",
+        "CreatePrivateThreads": "创建私人线程",
+        "ManageEvents": "管理活动",
+        "ModerateMembers": "管理成员",
+        "ViewGuildInsights": "查看服务器分析"
+      }
+    },
+    "ar": {
+      "helpCategories": {
+        "utility": "أداة",
+        "moderator": "الاعتدال",
+        "administrator": "الإدارة",
+        "owner": "مالك الخادم",
+        "game": "لعبة"
+      },
+      "helpEmbed": {
+        "description": "المعلمات بين [`[...]`](<https://discord.gg/qBdFH8BT2W>) إلزامية ، بينما المعلمات بين [`<...>`](<https://discord.gg/qBdFH8BT2W>) اختيارية. إذا كنت بحاجة إلى المساعدة ، استخدم:",
+        "command": "أمر",
+        "server": "قابل للاستخدام فقط على الخادم",
+        "mp": "قابل للاستخدام في الرسائل الخاصة",
+        "permissions": "الأذونات المطلوبة لـ UwUhq",
+        "aliases": "الأسماء المستعارة المتاحة لهذا الأمر",
+        "bio": "وصف الأمر"
+      },
+      "panelModule": {
+        "antibot": "إضافة بوت",
+        "antiguildupdate": "تحديث الخادم",
+        "antiroleupdate": "تعديل دور",
+        "antiroledelete": "حذف دور",
+        "antirolecreate": "إنشاء دور",
+        "antichannelupdate": "تعديل قناة",
+        "antichannelupdatepermission": "تعديل أذونات القناة",
+        "antiroleupdatepermission": "تعديل أذونات الدور",
+        "antichanneldelete": "حذف قناة",
+        "antichannelcreate": "إنشاء قناة",
+        "antithreaddelete": "حذف موضوع",
+        "antithreadcreate": "إنشاء موضوع",
+        "antitimeout": "إيقاف مؤقت للعضو",
+        "antiuntimeout": "إلغاء الإيقاف المؤقت للعضو",
+        "antikick": "طرد عضو",
+        "antiban": "حظر عضو",
+        "antiunban": "إلغاء حظر المستخدم",
+        "antideco": "فصل عضو",
+        "antimove": "نقل عضو",
+        "antideafen": "كتم عضو",
+        "antimute": "كتم عضو",
+        "antiwebhookupdate": "تعديل الويب هوك",
+        "antiroleadd": "إضافة دور إلى عضو",
+        "antiroleremove": "إزالة دور من عضو",
+        "antilink": "رسالة تحتوي على رابط",
+        "antispam": "الرسائل المرسلة بسرعة كبيرة",
+        "antiping": "رسالة تحتوي على ذكر"
+      },
+      "panelFields": {
+        "cmd": "الأمر: <cmd>",
+        "context": "السياق: <context>",
+        "state": "الحالة: <state>",
+        "permission": "الإذن: <state>",
+        "alert": "تنبيه: <state>",
+        "automod": "التعديل التلقائي: <state>",
+        "sanction": "العقوبة: <statut>",
+        "action": "إجراء: <react>",
+        "allow": "مسموح: <allow>",
+        "time": "الفاصل الزمني: <time>",
+        "ignored": "تم التجاهل: <channel>",
+        "included": "مشمول: <set>",
+        "duration": "المدة"
+      },
+      "panelSanction": {
+        "PUBLIC": "جميع أعضاء الخادم",
+        "ROLE": "جميع المستخدمين الذين يمتلكون أدوارًا (<count>)",
+        "BAN": "حظر المؤلف",
+        "TIMEOUT": "الوقت المحدد للمؤلف",
+        "KICK": "طرد المؤلف",
+        "DERANK": "إزالة جميع أدوار المؤلف",
+        "WARN": "تحذير للمؤلف",
+        "STRIKE": "تحذير مع عقوبات تدريجية للمؤلف",
+        "NONE": "لا شيء",
+        "DISCORD": "يحتوي على دعوة Discord",
+        "OTHER": "يحتوي على رابط عام",
+        "IMAGE": "يحتوي على صورة",
+        "EVERYONE": "يحتوي على إشارة @everyone",
+        "HERE": "يحتوي على إشارة @here",
+        "USER": "يحتوي على إشارة لمستخدم",
+        "ROLEE": "يحتوي على إشارة لدور",
+        "OWNERLIST": "المستخدم في قائمة مالكي الخادم (<count>)",
+        "SYSTEMLIST": "المستخدم في قائمة مسؤولي نظام البوت (<count>)",
+        "WHITELIST": "المستخدم في القائمة البيضاء للخادم (<count>)",
+        "INDEPENDENT": "مستخدم مستقل (<count>)",
+        "NONEUSER": "لا يوجد مستخدم"
+      },
+      "panelStateBtn": {
+        "disable": "تعطيل",
+        "enable": "تفعيل"
+      },
+      "panelPermBtn": "إذن",
+      "panelLogsBtn": "السجلات",
+      "panelCount": {
+        "antiban": "حظر",
+        "antitimeout": "إيقاف مؤقت",
+        "antideco": "فصل",
+        "antikick": "طرد",
+        "antispam": "رسالة",
+        "antimove": "تحريك",
+        "antideafen": "كتم الصوت",
+        "antimute": "كتم",
+        "antiping": "إشارة",
+        "owner": "مالك الخادم",
+        "channel": "قناة",
+        "channels": "ات"
+      },
+      "tempvocMenuChannel": {
+        "placeholder": "إدارة القناة",
+        "lock": "قفل القناة",
+        "unlock": "فتح القناة",
+        "private": "جعل القناة خاصة",
+        "public": "جعل القناة عامة",
+        "rename": "إعادة تسمية القناة",
+        "delete": "حذف القناة"
+      },
+      "tempvocMenuUser": {
+        "placeholder": "إدارة الأعضاء",
+        "claim": "المطالبة بالملكية",
+        "transfer": "نقل الملكية",
+        "add": "السماح لعضو بالانضمام",
+        "remove": "منع عضو من الانضمام",
+        "limit": "حد الأعضاء",
+        "disconnect": "قطع اتصال عضو"
+      },
+      "tempvocEmbed": {
+        "title": "قنوات صوتية مؤقتة",
+        "description": "يمكنك تقييد أو إدارة الوصول إلى قناتك. إذا لم يتم إجراء أي تعديلات، سيتم تطبيق الإعدادات الافتراضية استنادًا إلى التكوين المحدد.",
+        "fields": {
+          "value": {
+            "creator": "المالك"
+          }
+        }
+      },
+      "permList": {
+        "CreateInstantInvite": "إنشاء دعوات",
+        "KickMembers": "طرد الأعضاء",
+        "BanMembers": "حظر الأعضاء",
+        "Administrator": "المسؤول",
+        "ManageChannels": "إدارة القنوات",
+        "ManageGuild": "إدارة الخادم",
+        "ManageRoles": "إدارة الأدوار",
+        "ManageWebhooks": "إدارة الويب هوك",
+        "ManageMessages": "إدارة الرسائل",
+        "ManageEmojisAndStickers": "إدارة الرموز التعبيرية والملصقات",
+        "SendMessages": "إرسال الرسائل في هذه القناة",
+        "SendMessagesInThreads": "إرسال الرسائل في المواضيع",
+        "StartEmbeddedActivities": "بدء الأنشطة المدمجة",
+        "ViewChannel": "عرض هذه القناة",
+        "ViewAuditLog": "عرض سجل التدقيق",
+        "ReadMessageHistory": "قراءة تاريخ الرسائل",
+        "MentionEveryone": "ذكر الجميع",
+        "UseExternalEmojis": "استخدام الرموز التعبيرية الخارجية",
+        "UseApplicationCommands": "استخدام أوامر التطبيق",
+        "EmbedLinks": "دمج الروابط",
+        "AttachFiles": "إرفاق الملفات",
+        "AddReactions": "إضافة ردود الفعل",
+        "PrioritySpeaker": "المتحدث الأولوية",
+        "Stream": "بث",
+        "UseVAD": "استخدام اكتشاف النشاط الصوتي",
+        "Connect": "الاتصال بالصوت",
+        "Speak": "التحدث في قناة الصوت",
+        "MuteMembers": "كتم الأعضاء",
+        "DeafenMembers": "إصمات الأعضاء",
+        "MoveMembers": "نقل الأعضاء",
+        "UseExternalStickers": "استخدام الملصقات الخارجية",
+        "ManageThreads": "إدارة المواضيع",
+        "CreatePublicThreads": "إنشاء المواضيع العامة",
+        "CreatePrivateThreads": "إنشاء المواضيع الخاصة",
+        "ManageEvents": "إدارة الأحداث",
+        "ModerateMembers": "مراقبة الأعضاء",
+        "ViewGuildInsights": "عرض تحليلات الخادم"
+      }
+    }
+  }
+}
